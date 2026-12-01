@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import SiteShell from "@/components/SiteShell";
 import ArticleView from "@/components/generated/ArticleView";
+import ProfileArticle from "@/components/ProfileArticle";
 import MoreToRead from "@/components/MoreToRead";
 import { allArticles, getArticle } from "@/lib/articles";
 import { metadataFor, JsonLd } from "@/lib/seo";
@@ -25,7 +26,7 @@ export default async function ArticlePage({ params }) {
   return (
     <SiteShell topFooter>
       <JsonLd route={a.route} />
-      <ArticleView a={a} />
+      {a.layout === "profile" ? <ProfileArticle a={a} /> : <ArticleView a={a} />}
       <TopicHubBox pillars={pillarsForArticle(a.route)} />
       <MoreToRead a={a} />
     </SiteShell>

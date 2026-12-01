@@ -1,0 +1,8 @@
+{
+  "_help": "Ad creatives. slot names used in code: leaderboard (wide banner, desktop+mobile), sidebar. Add {id, slot, image, width, height, href, alt, sponsored}. Leave 'sponsored' true for paid ads (adds rel=sponsored). Empty list = no ad boxes are rendered.",
+  "ads": [
+    { "id": "house-leaderboard-1", "slot": "leaderboard", "image": "/img/ads/banner-1.webp", "width": 1456, "height": 180, "href": "/advertising-policy", "alt": "Advertise with JournoPulse", "sponsored": false },
+    { "id": "house-leaderboard-2", "slot": "leaderboard", "image": "/img/ads/banner-2.webp", "width": 1456, "height": 180, "href": "/advertising-policy", "alt": "Advertise with JournoPulse", "sponsored": false },
+    { "id": "house-sidebar-1", "slot": "sidebar", "image": "/img/ads/sponsor.webp", "width": 420, "height": 280, "href": "/advertising-policy", "alt": "Advertise with JournoPulse", "sponsored": false }
+  ]
+}

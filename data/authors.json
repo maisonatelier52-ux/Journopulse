@@ -1,0 +1,17 @@
+{
+  "_help": "Author profiles. Fill in the social links (full https:// URLs); empty ones are hidden automatically. Add a new author by adding a key that matches the author slug used in articles.json. 'cover' is an optional wide image under /public.",
+  "ryan-sillers": {
+    "bio": "Ryan Sillers covers breaking news, politics, business, and major global developments for JournoPulse. Known for clear, fact-driven reporting, he focuses on delivering timely news and meaningful context that helps readers understand the stories shaping the world today.",
+    "location": "",
+    "beats": ["Politics", "Business", "World"],
+    "email": "",
+    "social": { "x": "", "linkedin": "", "facebook": "", "instagram": "", "youtube": "", "threads": "", "substack": "", "medium": "", "website": "" }
+  },
+  "jeremy-sodergren": {
+    "bio": "",
+    "location": "",
+    "beats": [],
+    "email": "",
+    "social": { "x": "", "linkedin": "", "facebook": "", "instagram": "", "youtube": "", "threads": "", "substack": "", "medium": "", "website": "" }
+  }
+}

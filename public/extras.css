@@ -9,9 +9,9 @@
 
 /* ===== Category / card grids ===== */
 .cat-sec-grid-layout-image { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; display: block; }
-.cat-sec-grid-layout-title { overflow-wrap: anywhere; }
+.cat-sec-grid-layout-title { overflow-wrap: anywhere;font-size: 16px !important; }
 .cat-sec-grid-layout-meta { flex-wrap: wrap; gap: 8px; }
-.cat-sec-grid-layout-name { color: inherit; text-decoration: none; }
+.cat-sec-grid-layout-name { color: inherit; text-decoration: none;font-size: 12px; }
 .cat-sec-grid-layout-name:hover { text-decoration: underline; }
 .cate-sec-long-time-card { background-size: contain; background-position: center; }
 
@@ -24,7 +24,7 @@
 .more-to-read { max-width: 1200px; margin: 56px auto 40px; padding: 0 20px; }
 .more-to-read-head { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 26px; padding-bottom: 14px; border-bottom: 2px solid #111; }
 .more-to-read-business { font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #fff; background: #6bb36b; padding: 5px 12px; text-decoration: none; }
-.more-to-read-title { margin: 0; font-family: "Playfair", serif; font-size: 28px; font-weight: 700; flex: 1 1 auto; }
+.more-to-read-title { margin: 0; font-family: "Playfair", serif; font-size: 16px; font-weight: 700; flex: 1 1 auto; }
 .more-to-read-explore { font-weight: 700; font-size: 14px; color: #ff2b4a; text-decoration: none; white-space: nowrap; }
 .more-to-read-explore i { margin-left: 4px; font-size: 12px; }
 .more-to-read-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
@@ -97,3 +97,103 @@
 .article-sources ul{margin:0;padding-left:1.2em}
 .article-source-type{opacity:.7;font-size:.9em}
 .home-latest{margin-top:1.5rem}
+
+/* ===== Profile / hub / popular / ads / author (2026-11 redesign) ===== */
+.jp-crumbs{max-width:1200px;margin:18px auto 0;padding:0 20px;font-size:.88rem;color:#666}
+.jp-crumbs a{color:inherit;text-decoration:underline}
+.jp-kicker{display:inline-block;background:#ff2b4a;color:#fff;font-weight:700;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;text-decoration:none}
+.jp-section-title{font-family:"Playfair",serif;font-size:1.5rem;margin:2rem 0 1rem;padding-left:12px;border-left:5px solid #ff2b4a}
+.jp-section-title a{color:inherit;text-decoration:none}
+.jp-card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.jp-region-blurb{margin:-.5rem 0 1rem;color:#666}
+.jp-narrow{max-width:760px;margin:0 auto;padding:0 20px 40px}
+/* profile */
+.jp-profile{max-width:1240px;margin:0 auto;padding:0 20px 40px}
+.jp-profile-head{max-width:900px;margin:22px 0 10px}
+.jp-profile-title{font-family:"Playfair",serif;font-size:clamp(1.9rem,4.4vw,3.2rem);line-height:1.12;margin:14px 0 10px}
+.jp-profile-dek{font-size:1.15rem;line-height:1.5;color:#444;margin:0 0 16px}
+.jp-byline{display:flex;gap:12px;align-items:center}
+.jp-byline img{border-radius:50%;width:44px;height:44px;object-fit:cover}
+.jp-byline div{display:flex;flex-direction:column;font-size:.9rem}
+.jp-byline a{font-weight:700;color:inherit}
+.jp-byline span{color:#666}
+.jp-profile-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:40px;align-items:start;margin-top:18px}
+.jp-profile-hero{margin:0 0 22px}
+.jp-profile-hero img{width:100%;height:auto;max-height:560px;object-fit:cover;object-position:top;display:block;border-radius:6px}
+.jp-profile-hero figcaption{font-size:.85rem;color:#666;margin-top:6px}
+.jp-facts{background:#faf6ee;border:1px solid #eadfc8;border-radius:8px;padding:18px 20px;margin:0 0 24px}
+.jp-facts h2{font-size:1rem;text-transform:uppercase;letter-spacing:.08em;margin:0 0 12px}
+.jp-facts dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:0}
+.jp-fact dt{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:#7a6a45}
+.jp-fact dd{margin:2px 0 0;font-weight:700;font-size:1.05rem}
+.jp-fact dd small{display:block;font-weight:400;font-size:.78rem;color:#666;margin-top:2px}
+.jp-fact-featured{grid-column:1/-1;border-bottom:1px dashed #d8c9a5;padding-bottom:12px}
+.jp-fact-featured dd{font-size:2rem;color:#9b1c1c}
+.jp-toc{border-left:4px solid #ff2b4a;padding:6px 0 6px 16px;margin:0 0 22px}
+.jp-toc ul{list-style:none;margin:6px 0 0;padding:0}
+.jp-toc li{margin:4px 0}
+.jp-prose{font-size:1.1rem;line-height:1.75}
+.jp-prose h2{font-family:"Playfair",serif;font-size:1.6rem;margin:2rem 0 .6rem;scroll-margin-top:90px}
+.jp-prose p{margin:0 0 1.1rem}
+.jp-timeline ol{list-style:none;margin:0;padding:0;border-left:3px solid #e1d6bd}
+.jp-timeline li{position:relative;padding:0 0 18px 22px}
+.jp-timeline li:before{content:"";position:absolute;left:-8px;top:6px;width:13px;height:13px;border-radius:50%;background:#ff2b4a}
+.jp-timeline strong{display:block}
+.jp-disclosure{font-size:.9rem;background:rgba(201,162,39,.1);border-left:3px solid #c9a227;padding:10px 14px;margin-top:22px}
+.jp-profile-side{position:sticky;top:90px;display:flex;flex-direction:column;gap:22px}
+/* popular */
+.jp-popular{border:1px solid #e5e5e5;border-radius:8px;padding:16px 18px;background:#fff;color:#111}
+.jp-popular-title{font-size:1.1rem;margin:0 0 6px;display:flex;align-items:center;gap:8px;text-transform:uppercase;letter-spacing:.06em}
+.jp-pulse{width:10px;height:10px;border-radius:50%;background:#ff2b4a;box-shadow:0 0 0 0 rgba(255,43,74,.6);animation:jpPulse 1.8s infinite}
+@keyframes jpPulse{70%{box-shadow:0 0 0 9px rgba(255,43,74,0)}100%{box-shadow:0 0 0 0 rgba(255,43,74,0)}}
+@media (prefers-reduced-motion:reduce){.jp-pulse{animation:none}}
+.jp-popular-group h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:#ff2b4a;margin:16px 0 6px}
+.jp-popular ol{list-style:none;margin:0;padding:0;counter-reset:pop}
+.jp-popular li{counter-increment:pop;position:relative;padding:8px 0 8px 28px;border-top:1px solid #eee}
+.jp-popular li:before{content:counter(pop);position:absolute;left:0;top:8px;font-weight:800;color:#bbb}
+.jp-popular li a{color:inherit;font-weight:600;line-height:1.35;text-decoration:none;display:block}
+.jp-popular li a:hover{text-decoration:underline}
+.jp-popular-meta{display:block;font-size:.75rem;color:#777;margin-top:2px}
+.jp-related-box{border:1px solid #e5e5e5;border-radius:8px;padding:14px 18px}
+.jp-related-box h2{font-size:1rem;margin:0 0 8px}
+.jp-related-box ul{margin:0;padding-left:18px}
+/* ads */
+.jp-ad{margin:24px auto;text-align:center;max-width:100%}
+.jp-ad-label{display:block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:#888;margin-bottom:4px}
+.jp-ad img{width:100%;height:auto;display:block;border-radius:4px}
+.jp-ad-leaderboard{max-width:970px}
+.jp-ad-sidebar{max-width:340px}
+/* hub */
+.jp-hub{max-width:1240px;margin:0 auto;padding:0 20px 40px}
+.jp-hub-head{margin:22px 0 10px;max-width:860px}
+.jp-hub-title{font-family:"Playfair",serif;font-size:clamp(2rem,2.5vw,3.2rem);margin:12px 0 8px}
+.jp-hub-intro{font-size:1.1rem;color:#444;line-height:1.55}
+.jp-hub-links a{display:inline-block;margin:6px 14px 0 0;font-weight:600}
+.jp-hub-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:36px;align-items:start}
+.jp-hub-side{position:sticky;top:90px;display:flex;flex-direction:column;gap:22px}
+/* author profile */
+.jp-author{max-width:1100px;margin:0 auto;padding:0 20px 40px}
+.jp-author-card{border:1px solid #e5e5e5;border-radius:12px;overflow:hidden;margin-top:18px;background:#fff;color:#111}
+.jp-author-cover{height:150px;background:linear-gradient(120deg,#111 0%,#3a0d16 55%,#ff2b4a 140%)}
+.jp-author-top{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;padding:0 24px;margin-top:-56px}
+.jp-author-avatar{width:132px;height:132px;border-radius:50%;object-fit:cover;border:5px solid #fff;background:#e6e8ec}
+.jp-author-id{flex:1 1 240px;padding-bottom:6px}
+.jp-author-id h1{font-family:"Playfair",serif;font-size:2rem;margin:0}
+.jp-author-role{margin:2px 0 0;color:#666}
+.jp-author-actions{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:8px}
+.jp-social{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:#111;color:#fff;text-decoration:none;font-weight:600;font-size:.88rem}
+.jp-social:hover{background:#ff2b4a}
+.jp-author-bio{padding:14px 24px 0;margin:0;line-height:1.65;font-size:1.05rem}
+.jp-author-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;list-style:none;margin:18px 24px;padding:14px 0;border-top:1px solid #eee;border-bottom:1px solid #eee}
+.jp-author-stats strong{display:block;font-size:1.4rem}
+.jp-author-stats span{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:#777}
+.jp-author-chips{display:flex;flex-wrap:wrap;gap:8px;padding:0 24px 22px}
+.jp-author-chips span,.jp-author-chips a{border:1px solid #ddd;border-radius:999px;padding:4px 12px;font-size:.82rem;text-decoration:none;color:inherit}
+.jp-author-chips a{border-color:#ff2b4a;color:#ff2b4a}
+.jp-footer-brand{display:flex;gap:24px;align-items:center;flex-wrap:wrap;max-width:1200px;margin:0 auto;padding:26px 20px;border-top:1px solid rgba(255,255,255,.15);color:#ddd}
+.jp-footer-brand-logo{display:flex;align-items:center;gap:12px;font-family:"Playfair",serif;font-size:1.9rem;color:#fff;text-decoration:none;flex:0 0 auto}
+.jp-footer-brand-logo em{color:#ff2b4a;font-style:normal}
+.jp-footer-brand p{flex:1 1 320px;margin:0;line-height:1.6;font-size:.92rem}
+.jp-footer-brand a{color:#fff;text-decoration:underline}
+@media (max-width:980px){.jp-profile-grid,.jp-hub-grid{grid-template-columns:1fr}.jp-profile-side,.jp-hub-side{position:static}.jp-author-top{margin-top:-48px}.jp-author-avatar{width:104px;height:104px}}
+@media (max-width:520px){.jp-card-grid{grid-template-columns:1fr}.jp-prose{font-size:1.04rem}.jp-fact-featured dd{font-size:1.6rem}}

@@ -10,7 +10,7 @@ export default function LatestStories({ limit = 6 }) {
       <div className="more-to-read-head">
         <span className="more-to-read-business">JournoPulse</span>
         <h1 id="home-latest-title" className="more-to-read-title">Latest News: U.S., Puerto Rico, Business &amp; Courts</h1>
-        <a className="more-to-read-explore" href="/rss.xml">RSS <i className="fa-solid fa-rss"></i></a>
+        {/* <a className="more-to-read-explore" href="/rss.xml">RSS <i className="fa-solid fa-rss"></i></a> */}
       </div>
       <div className="more-to-read-grid">
         {items.map((a) => <ArticleCard key={a.route} a={a} />)}

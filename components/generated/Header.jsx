@@ -479,7 +479,7 @@ export default function Header() {
                             </span>
                             <img width="12" height="12" src="/img/icons/chevron-down.svg" alt="chevron-down" />
                           </a>
-                          {" "}
+                          <ul className="sub-menu"><li className="menu-item"><a href="/banking-regulation"><span>Banking &amp; Regulation</span></a></li><li className="menu-item"><a href="/economy-markets"><span>Economy &amp; Markets</span></a></li></ul>
                         </li>
                         <li className="menu-item menu-item-type-custom menu-item-object-custom"><a href="/pr"><span>PR &amp; Communications</span></a></li>
                         <li id="menu-item-1594" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-1594">
@@ -489,7 +489,7 @@ export default function Header() {
                             </span>
                             <img width="12" height="12" src="/img/icons/chevron-down.svg" alt="chevron-down" />
                           </a>
-                          {" "}
+                          <ul className="sub-menu"><li className="menu-item"><a href="/courts-justice"><span>Courts &amp; Justice</span></a></li></ul>
                         </li>
                         <li id="menu-item-1789" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-1789">
                           <a href="/world">
@@ -515,7 +515,7 @@ export default function Header() {
                         <li id="menu-item-1769" className="menu-item menu-item-type-post_type menu-item-object-page menu-item-1769">
                           <a href="/about">
                             <span>
-                              <i className="menu-item-icon rbi rbi-heart" aria-hidden="true"></i>
+                              <i className="menu-item-icon " aria-hidden="true"></i>
                               About Us
                             </span>
                           </a>
@@ -612,7 +612,7 @@ export default function Header() {
                           Business
                         </span>
                       </a>
-                    </li>
+                    </li><li className="menu-item"><a href="/banking-regulation"><span>Banking &amp; Regulation</span></a></li><li className="menu-item"><a href="/economy-markets"><span>Economy &amp; Markets</span></a></li>
                     <li className="menu-item"><a href="/pr"><span>PR &amp; Communications</span></a></li>
                     <li className="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1544">
                       <a href="/politics">
@@ -620,7 +620,7 @@ export default function Header() {
                           Politics
                         </span>
                       </a>
-                    </li>
+                    </li><li className="menu-item"><a href="/courts-justice"><span>Courts &amp; Justice</span></a></li>
                     <li className="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1545">
                       <a href="/world">
                         <span>

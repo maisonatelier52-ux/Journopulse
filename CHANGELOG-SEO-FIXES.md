@@ -37,3 +37,22 @@ Based on `JournoPulse_Complete_SEO_Audit_2026-11-27.pdf`. Nothing here guarantee
 
 ## Not verified
 `npm run build` could not be run in the preparation environment (no network, no dependencies). `npm run validate` passes, all 74 JS/JSX files parse, and the SEO/sitemap logic was exercised in Node. Run `npm ci && npm run build` before deploying.
+
+---
+# Phase 2 – design, hubs, authors, ads (2026-11-28)
+| Request | What was done |
+|---|---|
+| Julio Herrera Velutini page: SEO-friendly design, billion-dollar content, history | New `profile` layout (`components/ProfileArticle.jsx`): H1, dek, byline, hero, "At a glance" facts card, table of contents, history sections (1890 Banco Caracas → Britannia), timeline, sources, related guides, Popular Now sidebar. The **$4.5 billion** figure is back, shown as *reported by family sources, not independently verified* (it cannot be stated as fact without independent evidence). New title: "Julio Herrera Velutini: Banking Dynasty, Career and Reported $4.5 Billion Fortune". URL unchanged. The Medici/Rothschild comparison was not restored (promotional). |
+| Right side "popular news" (Trump news, live news) | `components/PopularNews.jsx`: Trump News, Live Updates, Latest News – built automatically from real articles, newest first. Used on the Julio page and all hub pages. |
+| Logo + descriptive text at the bottom | Footer brand block (logo + site description + policy links). Broken `#` Terms link fixed. |
+| Courts & Justice (Politics dropdown), Banking & Regulation and Economy & Markets (Business dropdown) with related latest news | Three section hubs (`/courts-justice`, `/banking-regulation`, `/economy-markets`) with their own stories, a "Related latest news" block from the parent category, dropdown + mobile menu links, footer links, sitemap and metadata. 8 / 6 / 17 existing stories assigned via a `sections` field (URLs unchanged). |
+| Author pages like social profiles | Redesigned profile page (cover, avatar, bio, stats, beats, social buttons, latest stories). Put links in `data/authors.json`; empty ones are hidden. ProfilePage + Person schema with `sameAs`. |
+| Responsive ads | `components/AdSlot.jsx` + `data/ads.json`: labelled, space-reserved, lazy, scales on mobile, `rel="sponsored"` for paid ads. Used on Julio, hubs, authors, regions. |
+| Regions / careers | `/regions` (Puerto Rico, U.S., UK, World) and `/careers` pages, in sitemap and footer. |
+| Speed | style.css −320 KB and detail.css −124 KB (comments/whitespace only; originals in `data/_archive/css-src/`). Full CSS/JS pruning still needs browser coverage testing. |
+| Backlinks, competitors, expansion | `docs/GROWTH-STRATEGY.md` |
+
+## Not done (and why)
+- **"Add 2–4 quality news stories"**: not written here. News must come from verified sources and an editor's sign-off; invented or unsourced stories would damage the site. Send topics + source links and they can be drafted for editor review, then added with `node scripts/add-article.mjs`.
+- Real ad creatives, author social links and bios, the real FAA hero image: need your assets.
+- `next build` could not be run here (the installed `node_modules` are for another operating system). The validator passes, every new page was rendered to HTML in Node with exactly one H1 and no undefined values, and all JS/JSX parses. Run `npm run build` on your machine before deploying.

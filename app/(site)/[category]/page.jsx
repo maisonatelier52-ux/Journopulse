@@ -1,7 +1,8 @@
 import { notFound } from "next/navigation";
 import SiteShell from "@/components/SiteShell";
 import CategoryView from "@/components/CategoryPage";
-import { CATEGORY_ORDER } from "@/lib/categories";
+import { CATEGORY_ORDER, HUB_ORDER, isHub } from "@/lib/categoryRegistry.mjs";
+import HubPage from "@/components/HubPage";
 import { metadataFor, JsonLd } from "@/lib/seo";
 import { allArticles } from "@/lib/articles";
 import TopicHubBox from "@/components/TopicHubBox";
@@ -23,7 +24,7 @@ function headerImage(category) {
 }
 
 export function generateStaticParams() {
-  return CATEGORY_ORDER.map((category) => ({ category }));
+  return [...CATEGORY_ORDER, ...HUB_ORDER].map((category) => ({ category }));
 }
 
 export async function generateMetadata({ params }) {
@@ -33,6 +34,7 @@ export async function generateMetadata({ params }) {
 
 export default async function CategoryPage({ params }) {
   const { category } = await params;
+  if (isHub(category)) return <SiteShell><JsonLd route={"/" + category} /><HubPage hub={category} /></SiteShell>;
   if (!CATEGORY_ORDER.includes(category)) notFound();
   return (
     <SiteShell>

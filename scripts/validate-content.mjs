@@ -4,8 +4,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
-import { CATEGORY_LABELS, CATEGORY_ORDER, ORIGIN, MIN_ARCHIVE_ARTICLES } from "../lib/categoryRegistry.mjs";
-import { normalizeArticles, buildSitemapEntries, buildNewsSitemapXml, buildRssXml, publishedMs, isIndexable } from "../lib/contentCore.mjs";
+import { CATEGORY_LABELS, CATEGORY_ORDER, HUBS, HUB_ORDER, ORIGIN, MIN_ARCHIVE_ARTICLES } from "../lib/categoryRegistry.mjs";
+import { hubArticles, normalizeArticles, buildSitemapEntries, buildNewsSitemapXml, buildRssXml, publishedMs, isIndexable } from "../lib/contentCore.mjs";
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const read = (p) => JSON.parse(fs.readFileSync(path.join(root, p), "utf8"));
@@ -23,6 +23,7 @@ if (articles.length !== raw.length) err(`${raw.length - articles.length} record(
 const ISO = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?(Z|[+-]\d{2}:\d{2})$/;
 const BAD_TOKENS = /:contentReference|oaicite|turn\d+(search|view)\d+|REPLACE-WITH|\bundefined\b|\[object Object\]/i;
 const STATIC_KEYS = new Set(["/", "/about", "/advertising-policy", "/contact", "/corrections-policy", "/editorial-policy", "/legal", "/our-team", "/ownership", "/privacy", "/right-of-reply", "/source-methodology", "/terms"]);
+const EXTRA_PAGES = ["/regions", "/careers"];
 
 const slugCount = new Map();
 for (const a of articles) {
@@ -77,6 +78,15 @@ for (const [k, v] of Object.entries(seo)) { const d = v.meta?.description; if (d
 for (const [d, ks] of descs) if (ks.length > 2) warn(`seo.json: description shared by ${ks.length} pages (${ks.slice(0, 3).join(", ")}...)`);
 for (const a of articles) if (!seo[a.route]) warn(`${a.route}: no seo.json entry - metadata is generated automatically from the article`);
 
+// Section hubs
+for (const a of articles) for (const h of a.sections || []) if (!HUBS[h]) err(`${a.route}: unknown section "${h}"`);
+for (const h of HUB_ORDER) {
+  const n = hubArticles(h, articles).length;
+  if (n < MIN_ARCHIVE_ARTICLES) warn(`hub /${h} has ${n} article(s): served as noindex until it has ${MIN_ARCHIVE_ARTICLES}`);
+  if (CATEGORY_LABELS[h]) err(`hub key ${h} clashes with a category`);
+}
+for (const a of articles) if (a.layout === "profile" && !a.keyFacts?.length) warn(`${a.route}: profile layout without keyFacts`);
+
 // Pillars point at live articles
 for (const p of pillars) for (const r of p.related || []) if (!routes.has(r)) err(`pillar ${p.slug}: related route ${r} does not exist`);
 
@@ -88,7 +98,7 @@ for (const c of CATEGORY_ORDER) {
 }
 
 // Sitemap / RSS / news sitemap
-const staticPages = [...STATIC_KEYS].filter((k) => k !== "/");
+const staticPages = [...[...STATIC_KEYS].filter((k) => k !== "/"), ...EXTRA_PAGES];
 const entries = buildSitemapEntries({ articles, staticPages, authors: [...new Set(articles.map((a) => a.author.slug))].map((slug) => ({ slug })), pillars, latestHub: "2026-10-25" });
 const seen = new Set();
 for (const e of entries) {

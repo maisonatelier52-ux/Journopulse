@@ -8,7 +8,7 @@ import { buildSitemapEntries } from "@/lib/contentCore.mjs";
 // metadata key can never leak into the sitemap. /search is intentionally absent (noindex).
 export const STATIC_PAGES = [
   "/about", "/our-team", "/contact", "/editorial-policy", "/corrections-policy", "/right-of-reply", "/source-methodology",
-  "/ownership", "/advertising-policy", "/privacy", "/terms", "/legal",
+  "/ownership", "/advertising-policy", "/privacy", "/terms", "/legal", "/regions", "/careers",
 ];
 
 export default function sitemap() {

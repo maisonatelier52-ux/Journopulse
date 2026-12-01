@@ -118,9 +118,12 @@ export default function ArticleView({ a }) {
                         </a>
                         <div className="smeta-sec">
                           <div className="smeta-bottom meta-text">
-                            <time className="updated-date" dateTime={a.updated.datetime}>
-                              {a.updated.text}
-                            </time>
+                           <time
+  className="updated-date"
+  dateTime={a.updated?.datetime || a.published?.datetime || ""}
+>
+  {a.updated?.text || a.published?.text || ""}
+</time>
                           </div>
                           <div className="p-meta">
                             <div className="meta-inner is-meta">

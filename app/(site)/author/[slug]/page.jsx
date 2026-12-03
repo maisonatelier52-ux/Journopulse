@@ -41,7 +41,7 @@ export default async function AuthorPage({ params }) {
   const ld = {
     "@context": "https://schema.org", "@type": "ProfilePage", url: `${ORIGIN}/author/${au.slug}`, dateModified: newest?.updated?.datetime,
     mainEntity: { "@type": "Person", "@id": `${ORIGIN}/author/${au.slug}#person`, name: au.name, jobTitle: au.job, description: au.bio || undefined, url: `${ORIGIN}/author/${au.slug}`,
-      image: ORIGIN + (au.avatar || "/img/author-placeholder.svg"), sameAs: links.map(([, v]) => v), email: au.email ? `mailto:${au.email}` : undefined,
+      image: ORIGIN + (au.avatar || "/img/illustrations/jeremy-sodergren-author.webp"), sameAs: links.map(([, v]) => v), email: au.email ? `mailto:${au.email}` : undefined,
       worksFor: { "@type": "NewsMediaOrganization", name: "JournoPulse", url: ORIGIN } },
   };
   return (

@@ -11894,7 +11894,7 @@
  },
 
 
-  "/politics/major-brokerages-see-sp-500-index-extending-gains-2027-2026-12-01": {
+"/politics/major-brokerages-see-sp-500-index-extending-gains-2027-2026-12-01": {
     "title": "S&P 500 Outlook 2027: Major Brokerages Expect Further Gains | JournoPulse",
     "meta": {
       "description": "Major brokerages expect the S&P 500 index to extend its gains in 2027. Read the latest US stock market outlook, Wall Street forecasts and investment trends on JournoPulse.",
@@ -11917,8 +11917,84 @@
       "viewport": "width=device-width, initial-scale=1.0"
     },
     "canonical": "https://www.journopulse.com/politics/major-brokerages-see-sp-500-index-extending-gains-2027-2026-12-01"
+  },
+
+
+"/technology/tech-companies-urge-advanced-security-over-ai-threat-december-2026": {
+  "title": "AI Security Threat: Tech Companies Urge Advanced Protection | JournoPulse",
+  "meta": {
+    "description": "Leading technology companies urge stronger digital security and advanced encryption amid growing concerns about AI-related threats. Read the latest AI and cybersecurity news on JournoPulse.",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "googlebot-news": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "og:site_name": "JournoPulse",
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "AI Security Threat: Tech Companies Urge Advanced Protection | JournoPulse",
+    "og:description": "Technology companies are calling for advanced security and stronger encryption to address emerging AI-related cybersecurity threats.",
+    "og:url": "https://www.journopulse.com/technology/tech-companies-urge-advanced-security-over-ai-threat-december-2026",
+    "og:image": "https://www.journopulse.com/img/news/tech-ai-security-2026.webp",
+    "og:image:type": "image/webp",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "AI Security Threat: Tech Companies Urge Advanced Protection | JournoPulse",
+    "twitter:description": "Tech companies urge stronger encryption and advanced cybersecurity protection amid emerging AI threats.",
+    "twitter:image": "https://www.journopulse.com/img/news/tech-ai-security-2026.webp",
+    "viewport": "width=device-width, initial-scale=1.0"
+  },
+  "canonical": "https://www.journopulse.com/technology/tech-companies-urge-advanced-security-over-ai-threat-december-2026"
+},
+
+
+"/politics/russia-strikes-kyiv-shopping-centre-wave-of-attacks-december-2026": {
+  "title": "Russia Strikes Kyiv Shopping Centre Amid Wave of Attacks | JournoPulse",
+  "meta": {
+    "description": "A Russian strike damages a Kyiv shopping centre as continued attacks disrupt Ukraine's capital. Read the latest Ukraine war news, security developments and international updates on JournoPulse.",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "googlebot-news": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "og:site_name": "JournoPulse",
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "Russia Strikes Kyiv Shopping Centre Amid Wave of Attacks | JournoPulse",
+    "og:description": "A shopping centre in Kyiv is damaged in a Russian strike as attacks continue across Ukraine.",
+    "og:url": "https://www.journopulse.com/politics/russia-strikes-kyiv-shopping-centre-wave-of-attacks-december-2026",
+    "og:image": "https://www.journopulse.com/img/news/kyiv-shopping-centre-strike-december-2026.webp",
+    "og:image:width": "1200",
+    "og:image:height": "800",
+    "og:image:type": "image/webp",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Russia Strikes Kyiv Shopping Centre Amid Wave of Attacks | JournoPulse",
+    "twitter:description": "Latest updates on the Russian strike damaging a Kyiv shopping centre and the wider attacks across Ukraine.",
+    "twitter:image": "https://www.journopulse.com/img/news/kyiv-shopping-centre-strike-december-2026.webp",
+    "viewport": "width=device-width, initial-scale=1.0"
+  },
+  "canonical": "https://www.journopulse.com/politics/russia-strikes-kyiv-shopping-centre-wave-of-attacks-december-2026"
+},
+
+  "/world/nepal-declares-thousands-missing-after-august-floods-dead-december-2026": {
+    "title": "Nepal Declares 3,915 Missing After August Floods Dead | JournoPulse",
+    "meta": {
+      "description": "Nepal officially declares 3,915 people missing after the August 2026 floods dead, allowing families to obtain death certificates and seek assistance.",
+      "robots": "index, follow",
+      "googlebot-news": "index, follow",
+      "og:type": "article",
+      "og:title": "Nepal Declares Thousands Missing After August Floods Dead",
+      "og:description": "Nepal's latest official decision allows families of 3,915 people missing after the August floods to obtain death certificates.",
+      "og:url": "https://www.journopulse.com/world/nepal-declares-thousands-missing-after-august-floods-dead-december-2026",
+      "og:image": "https://www.journopulse.com/img/news/nepal-august-floods-death-toll-december-2026.webp",
+      "og:image:width": "1200",
+      "og:image:height": "800",
+      "og:locale": "en_US",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Nepal Declares Thousands Missing After August Floods Dead",
+      "twitter:description": "Authorities declare 3,915 people missing after Nepal's August floods dead following a verification process.",
+      "twitter:image": "https://www.journopulse.com/img/news/nepal-august-floods-death-toll-december-2026.webp",
+      "viewport": "width=device-width, initial-scale=1"
+    },
+    "canonical": "https://www.journopulse.com/world/nepal-declares-thousands-missing-after-august-floods-dead-december-2026"
   }
 }
+
+
+
 
 
 

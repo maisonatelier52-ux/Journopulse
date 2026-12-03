@@ -4,7 +4,6 @@
 {
   "slug": "tech-companies-urge-advanced-security-over-ai-threat-december-2026",
   "category": "technology",
-  "route": "/technology/tech-companies-urge-advanced-security-over-ai-threat-december-2026",
   "categoryName": "Technology",
   "title": "Tech companies issue urgent call for advanced security over AI threat",
   "tagline": "Leading technology companies are urging organisations to strengthen digital security and accelerate the adoption of advanced encryption amid growing concerns about AI-related threats.",
@@ -48,9 +47,7 @@
   ],
   "categoryHref": "/technology",
   "url": "https://www.journopulse.com/technology/tech-companies-urge-advanced-security-over-ai-threat-december-2026",
-  "sections": [
-    "technology"
-  ]
+  "sections": []
 },
 
 
@@ -101,9 +98,7 @@
   ],
   "categoryHref": "/politics",
   "url": "https://www.journopulse.com/politics/russia-strikes-kyiv-shopping-centre-wave-of-attacks-december-2026",
-  "sections": [
-    "politics"
-  ]
+  "sections": []
 },
 
 {

@@ -143,52 +143,14 @@ export default function ArticleView({ a }) {
                           </a>
                         )}
 
-                        <div className="smeta-sec">
-                          <div className="smeta-bottom meta-text">
-                            <time
-                              className="updated-date"
-                              dateTime={a.updated?.datetime || a.published?.datetime || ""}
-                            >
-                              {a.updated?.text || a.published?.text || ""}
-                            </time>
-                          </div>
-
-                          <div className="p-meta">
-                            <div className="meta-inner is-meta">
-
-                              {author?.name && (
-                                <div className="meta-el">
-                                  {author.slug ? (
-                                    <a
-                                      className="meta-author-url meta-author"
-                                      href={"/author/" + author.slug}
-                                    >
-                                      {author.name}
-                                    </a>
-                                  ) : (
-                                    <span className="meta-author">{author.name}</span>
-                                  )}
-
-                                  {author.job && (
-                                    <span className="meta-label meta-job">
-                                      {"- " + author.job}
-                                    </span>
-                                  )}
-                                </div>
-                              )}
-
-                              <div className="meta-el meta-date">
-                                <time
-                                  className="date published"
-                                  dateTime={a.published?.datetime || ""}
-                                >
-                                  {a.published?.text || ""}
-                                </time>
-                              </div>
-
-                            </div>
-                          </div>
-                        </div>
+                        <div className="meta-el meta-date">
+  <time
+    className="date published"
+    dateTime={a.published?.datetime || ""}
+  >
+    {a.published?.text || ""}
+  </time>
+</div>
                       </div>
 
                       <ShareTop />

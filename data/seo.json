@@ -11990,7 +11990,54 @@
       "viewport": "width=device-width, initial-scale=1"
     },
     "canonical": "https://www.journopulse.com/world/nepal-declares-thousands-missing-after-august-floods-dead-december-2026"
-  }
+  },
+
+"/politics/trump-signs-energy-infrastructure-permitting-reform-bill": {
+  "title": "Trump Signs US Energy and Infrastructure Permitting Reform Bill | JournoPulse",
+  "meta": {
+    "description": "President Donald Trump signs the Bipartisan American Affordability and Jobs Act, introducing federal permitting reforms for US energy and infrastructure projects.",
+    "robots": "index, follow",
+    "googlebot-news": "index, follow",
+    "og:type": "article",
+    "og:title": "Trump Signs Major US Energy and Infrastructure Permitting Reform Into Law",
+    "og:description": "The new bipartisan US law aims to accelerate energy and infrastructure approvals, address data centre electricity costs and encourage investment.",
+    "og:url": "https://www.journopulse.com/politics/trump-signs-energy-infrastructure-permitting-reform-bill",
+    "og:image": "https://www.journopulse.com/img/illustrations/trump-energy-infrastructure-permitting-reform.webp",
+    "og:image:width": "1672",
+    "og:image:height": "941",
+    "og:locale": "en_US",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Trump Signs Major US Energy and Infrastructure Permitting Reform Into Law",
+    "twitter:description": "Trump signs bipartisan legislation to speed up federal approvals for energy and infrastructure projects across the United States.",
+    "twitter:image": "https://www.journopulse.com/img/illustrations/trump-energy-infrastructure-permitting-reform.webp",
+    "viewport": "width=device-width, initial-scale=1"
+  },
+  "canonical": "https://www.journopulse.com/politics/trump-signs-energy-infrastructure-permitting-reform-bill"
+},
+
+"/world/heavy-rain-hits-uae-police-issue-road-safety-alert": {
+  "title": "Heavy Rain Hits UAE as Police Issue Road Safety Alert | JournoPulse",
+  "meta": {
+    "description": "Heavy rain across Dubai, Abu Dhabi, Sharjah and other UAE emirates prompts police road safety warnings as forecasters predict further showers, strong winds and cooler weather.",
+    "robots": "index, follow",
+    "googlebot-news": "index, follow",
+    "og:type": "article",
+    "og:title": "Heavy Rain Hits UAE as Police Issue Road Safety Alert Across Several Emirates",
+    "og:description": "Rainfall across several UAE emirates prompts police warnings, while the National Centre of Meteorology forecasts more showers, strong winds and cooler conditions.",
+    "og:url": "https://www.journopulse.com/world/heavy-rain-hits-uae-police-issue-road-safety-alert",
+    "og:image": "https://www.journopulse.com/img/illustrations/heavy-rain-hits-uae-december-2026.png",
+    "og:image:width": "1672",
+    "og:image:height": "941",
+    "og:locale": "en_US",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Heavy Rain Hits UAE as Police Issue Road Safety Alert Across Several Emirates",
+    "twitter:description": "Police urge motorists to drive carefully as rain affects several UAE emirates, with more showers and strong winds forecast.",
+    "twitter:image": "https://www.journopulse.com/img/illustrations/heavy-rain-hits-uae-december-2026.png",
+    "viewport": "width=device-width, initial-scale=1"
+  },
+  "canonical": "https://www.journopulse.com/world/heavy-rain-hits-uae-police-issue-road-safety-alert"
+}
+
 }
 
 

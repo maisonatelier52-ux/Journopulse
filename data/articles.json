@@ -7,7 +7,7 @@
   "categoryName": "Technology",
   "title": "Tech companies issue urgent call for advanced security over AI threat",
   "tagline": "Leading technology companies are urging organisations to strengthen digital security and accelerate the adoption of advanced encryption amid growing concerns about AI-related threats.",
- 
+  
   "published": {
     "text": "Published: December 3, 2026",
     "datetime": "2026-12-03T00:00:00+00:00"
@@ -53,7 +53,7 @@
   "categoryName": "Politics",
   "title": "Russia Strikes Kyiv Shopping Centre as Wave of Attacks Disrupts Ukrainian Capital",
   "tagline": "A Russian strike damaged a shopping centre in Kyiv as continued attacks across Ukraine intensified concerns over civilian safety and damage to urban infrastructure.",
-  
+   
   "published": {
     "text": "Published: December 3, 2026",
     "datetime": "2026-12-03T00:00:00+00:00"
@@ -170,9 +170,9 @@
   "title": "US chip restrictions could slow China's next generation of AI models",
   "tagline": "New US restrictions on access to advanced computing power could delay major AI releases in China and reshape the global artificial intelligence race.",
   "author": {
-   "name": "Ryan Sillers",
+   "name": "Jeremy Sodergren",
    "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
+   "avatar": "/img/illustrations/jeremy-sodergren-author.webp",
    "slug": "ryan-sillers"
   },
   "published": {
@@ -302,9 +302,9 @@
   "title": "Puerto Rico Faces Potential Electricity Bill Increase as LUMA Reports $93 Million in Additional Fuel Costs",
   "tagline": "LUMA reports a major fuel-cost shortfall as Puerto Rico faces another turning point in its electricity sector.",
   "author": {
-   "name": "Ryan Sillers",
+   "name": "Jeremy Sodergren",
    "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
+   "avatar": "/img/illustrations/jeremy-sodergren-author.webp",
    "slug": "ryan-sillers"
   },
   "published": {
@@ -1089,10 +1089,10 @@
   },
   "imageCaption": "Health experts warn that declining vaccination coverage is contributing to the spread of measles in the United States.",
   "author": {
-   "name": "Ryan Sillers",
+   "name": "Jeremy Sodergren",
    "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
+   "avatar": "/img/illustrations/jeremy-sodergren-author.webp",
+   "slug": "jeremy-sodergren"
   },
   "published": {
    "text": "Published: November 13, 2026",

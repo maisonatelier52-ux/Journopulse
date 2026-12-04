@@ -274,9 +274,16 @@ export default function HomeMain() {
                   <div className="elementor-element elementor-element-b6642e4 btn-inline elementor-widget elementor-widget-journopulse-banner" data-id="b6642e4" data-element_type="widget" data-widget_type="journopulse-banner.default">
                     <div className="elementor-widget-container">
                       <div className="w-banner">
-                        <div className="banner-bg">
-                          <img loading="lazy" decoding="async" src="/img/ads/logo.webp" alt="banner" width="1200" height="800" />
-                        </div>
+                        <div className="banner-bg cs">
+<img
+  loading="lazy"
+  style={{ objectFit: "contain" }}
+  decoding="async"
+  src="/img/ads/ch.webp"
+  alt="banner"
+  width="800"
+  height="400"
+/>                        </div>
                         <div className="w-banner-content">
                           <div className="content-inner">
                             <h5 className="w-banner-title h2"></h5>
@@ -1056,40 +1063,7 @@ Climate activist Greta Thunberg urges world leaders to put people and
               </div>
             </div>
           </section>
-          <section className="elementor-section elementor-top-section elementor-element elementor-element-77087ea elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="77087ea" data-element_type="section">
-            <div className="elementor-container elementor-column-gap-custom">
-              <div className="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-201e9c3" data-id="201e9c3" data-element_type="column">
-                <div className="elementor-widget-wrap elementor-element-populated">
-                  <div className="elementor-element elementor-element-5fc4193 submit-layout-0 elementor-widget elementor-widget-journopulse-newsletter-1" data-id="5fc4193" data-element_type="widget" data-widget_type="journopulse-newsletter-1.default">
-                    <div className="elementor-widget-container">
-                      <div className="newsletter-box newsletter-style is-box-dark-dot newsletter-box-1">
-                        <div className="newsletter-box-bg">
-                          <img loading="lazy" decoding="async" width="1260" height="185" src="/img/ads/newsletter-bg.webp" className="attachment-full size-full" alt="" />
-                        </div>
-                        <div className="newsletter-inner">
-                          <div className="newsletter-featured">
-                            <img loading="lazy" decoding="async" width="200" height="200" src="/img/ads/newsletter-bg.webp" className="attachment-full size-full" alt="" data-mode="default" />
-                            <img loading="lazy" decoding="async" width="200" height="200" src="/img/ads/newsletter-bg.webp" className="attachment-full size-full" alt="" data-mode="dark" />
-                          </div>
-                          <div className="newsletter-content"></div>
-                          <div className="newsletter-form">
-                            {" "}
-                            <form id="mc4wp-form-1" className="mc4wp-form mc4wp-form-1713" method="get" data-id="" data-name="">
-                              <div className="mc4wp-form-fields">
-                                <div></div>
-                                <div className="agree-to-terms"></div>
-                              </div>
-                              <div className="mc4wp-response"></div>
-                            </form>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
+         
           <section className="elementor-section elementor-top-section elementor-element elementor-element-7c0fb9d elementor-section-boxed elementor-section-height-default elementor-section-height-default elementor-invisible" data-id="7c0fb9d" data-element_type="section" data-settings={"{\"animation\":\"fadeIn\"}"}>
             <div className="elementor-container elementor-column-gap-custom">
               <div className="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-6ec2738" data-id="6ec2738" data-element_type="column">
@@ -1347,7 +1321,7 @@ Climate activist Greta Thunberg urges world leaders to put people and
                           - Advertisement -
                         </span>
                         <div className="ad-image">
-                          <img loading="lazy" decoding="async" src="/img/ads/banner-1.webp" alt="Advertisement illustration" width="728" height="90" />
+                          <img loading="lazy" decoding="async" src="/img/ads/festive.png" alt="Advertisement illustration" width="728" height="90" />
                         </div>
                       </div>
                     </div>
@@ -1420,74 +1394,7 @@ Climate activist Greta Thunberg urges world leaders to put people and
                           </div>
                         </div>
                       </div>
-                      <div className="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-b05f1cc" data-id="b05f1cc" data-element_type="column">
-                        <div className="elementor-widget-wrap elementor-element-populated">
-                          <div className="elementor-element elementor-element-6e6c926 elementor-widget elementor-widget-journopulse-heading" data-id="6e6c926" data-element_type="widget" data-widget_type="journopulse-heading.default">
-                            <div className="elementor-widget-container">
-                              <div id="uid_6e6c926" className="block-h heading-layout-11">
-                                <div className="heading-inner">
-                                  <h3 className="heading-title">
-                                    <span>
-                                      Follow US
-                                    </span>
-                                  </h3>
-                                  <div className="heading-tagline h6">
-                                    <span className="heading-tagline-label">
-                                      SOCIALS
-                                    </span>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="elementor-element elementor-element-c3aed7d yes-colorful elementor-invisible elementor-widget elementor-widget-journopulse-social-follower" data-id="c3aed7d" data-element_type="widget" data-settings={"{\"_animation\":\"fadeIn\"}"} data-widget_type="journopulse-social-follower.default">
-                            <div className="elementor-widget-container">
-                              <div className="socials-counter h6 is-style-2 is-gcol-4 is-icon-color is-h-icon-bg">
-                                <div className="social-follower effect-fadeout">
-                                  <div className="follower-el fb-follower">
-                                    <a target="_blank" href="#" className="facebook" aria-label="Facebook" rel="noopener nofollow"></a>
-                                    <span className="follower-inner">
-                                      <span className="fnicon">
-                                        <img width="24" height="24" src="/img/icons/facebook.svg" alt="facebook-new" />
-                                      </span>
-                                      <span className="fntotal">
-                                        248.1K
-                                      </span>
-                                      <span className="text-count">
-                                        Like
-                                      </span>
-                                    </span>
-                                  </div>
-                                  <div className="follower-el twitter-follower">
-                                    <a target="_blank" href="https://x.com/journopulse_" className="twitter" aria-label="X" rel="noopener nofollow"></a>
-                                    <span className="follower-inner">
-                                      <span className="fnicon">
-                                        <img width="24" height="24" src="/img/icons/x.svg" alt="twitterx--v2" />
-                                      </span>
-                                      <span className="fntotal">
-                                        69.1K
-                                      </span>
-                                      <span className="text-count">
-                                        Follow
-                                      </span>
-                                    </span>
-                                  </div>
-                                  <div className="follower-el instagram-follower">
-                                    <a target="_blank" href="#" className="instagram" aria-label="Instagram"></a>
-                                    <span-->
-                                      {" "}
-                                      {" "}
-                                      {" "}
-                                      {" "}
-                                      {" "}
-                                    </span-->
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
+                     
                     </div>
                   </section>
                   <section className="elementor-section elementor-inner-section elementor-element elementor-element-9706385 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="9706385" data-element_type="section">

@@ -1,31 +1,28 @@
 import SearchForm from "@/components/SearchForm";
-export default function Header() {
+ export default function Header() {
   return (
     <>
       <header id="site-header" className="header-wrap rb-section header-5 header-fw style-tb-shadow-border has-quick-menu">
-        <div className="logo-wrap site-branding">
-          <a href="/" className="logo text-logo" title="JournoPulse">
-            <span className="logo-text">
-              <span className="logo-journo">
-                Journo
-              </span>
-              <span className="logo-pulse">
-                Pulse
-              </span>
-            </span>
-          </a>
-        </div>
+      <div className="logo-wrap site-branding">
+  <a href="/" className="logo text-logo" title="JournoPulse">
+    <span className="logo-text">
+      <span className="logo-journo">Journo</span>
+      <span className="logo-pulse">Pulse</span>
+    </span>
+   
+  </a>
+</div>
         <div className="header-social-list wnav-holder">
-          <a className="social-link-facebook" aria-label="substack" href="https://substack.com/@journopulse" rel="noopener nofollow" target="_blank">
-            <img width="24" height="24" src="/img/substack.png" alt="Substack" style={{filter: "brightness(0)"}} />
+          <a className="social-link-facebook" aria-label="facebook" href="https://www.facebook.com/profile.php?id=61595653394976" rel="noopener nofollow" target="_blank">
+            <img width="18" height="24" src="/img/icons/facebook.png" alt="facebook" style={{filter: "brightness(0)"}} />
           </a>
           {" "}
           <a className="social-link-twitter" aria-label="X" data-title="X" href="https://x.com/journopulse_" target="_blank" rel="noopener nofollow">
-            <img width="24" height="24" src="/img/icons/x.svg" alt="twitterx--v2" />
+            <img width="18" height="24" src="/img/icons/x.svg" alt="twitterx--v2" />
           </a>
           {" "}
-          <a className="social-link-youtube" aria-label="medium" data-title="medium" href="https://medium.com/@admin_30375" target="_blank" rel="noopener nofollow">
-            <img width="24" height="28" src="/img/medium.png" alt="Substack" style={{filter: "brightness(0)"}} />
+          <a className="social-link-youtube" aria-label="instagram" data-title="instagram" href="https://www.instagram.com/journopulse" target="_blank" rel="noopener nofollow">
+            <img width="18" height="28" src="/img/icons/insta.png" alt="instagram" style={{filter: "brightness(0)"}} />
           </a>
         </div>
         <div className="logo-sec-right">
@@ -120,7 +117,7 @@ export default function Header() {
                             <span>
                               Home
                             </span>
-                            <img width="12" height="12" src="/img/icons/chevron-down.svg" alt="chevron-down" />
+                           
                           </a>
                           {" "}
                         </li>
@@ -129,7 +126,7 @@ export default function Header() {
                             <span>
                               U.S. News
                             </span>
-                            <img width="12" height="12" src="/img/icons/chevron-down.svg" alt="chevron-down" />
+                           
                           </a>
                           <div className="mega-dropdown is-mega-category">
                             <div className="rb-container edge-padding">
@@ -325,7 +322,6 @@ export default function Header() {
                             <span>
                               Technology
                             </span>
-                            <img width="12" height="12" src="/img/icons/chevron-down.svg" alt="chevron-down" />
                           </a>
                           <div className="mega-dropdown is-mega-category">
                             <div className="rb-container edge-padding">
@@ -477,7 +473,6 @@ export default function Header() {
                             <span>
                               Business
                             </span>
-                            <img width="12" height="12" src="/img/icons/chevron-down.svg" alt="chevron-down" />
                           </a>
                           <ul className="sub-menu"><li className="menu-item"><a href="/banking-regulation"><span>Banking &amp; Regulation</span></a></li><li className="menu-item"><a href="/economy-markets"><span>Economy &amp; Markets</span></a></li></ul>
                         </li>
@@ -487,7 +482,6 @@ export default function Header() {
                             <span>
                               Politics
                             </span>
-                            <img width="12" height="12" src="/img/icons/chevron-down.svg" alt="chevron-down" />
                           </a>
                           <ul className="sub-menu"><li className="menu-item"><a href="/courts-justice"><span>Courts &amp; Justice</span></a></li></ul>
                         </li>

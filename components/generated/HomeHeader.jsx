@@ -16,31 +16,23 @@ export default function HomeHeader() {
           </a>
         </div>
         <div className="header-social-list wnav-holder">
-          <a className="social-link-facebook" aria-label="substack" href="https://substack.com/@journopulse" rel="noopener nofollow" target="_blank">
-            <img width="24" height="24" src="/img/substack.png" alt="Substack" style={{filter: "brightness(0)"}} />
+          <a className="social-link-facebook" aria-label="facebook" href="https://www.facebook.com/profile.php?id=61595653394976" rel="noopener nofollow" target="_blank">
+            <img width="18" height="24" src="/img/icons/facebook.png" alt="facebook" style={{filter: "brightness(0)"}} />
           </a>
           {" "}
           <a className="social-link-twitter" aria-label="X" data-title="X" href="https://x.com/journopulse_" target="_blank" rel="noopener nofollow">
-            <img width="24" height="24" src="/img/icons/x.svg" alt="twitterx--v2" />
+            <img width="18" height="24" src="/img/icons/x.svg" alt="twitterx--v2" />
           </a>
           {" "}
-          <a className="social-link-youtube" aria-label="medium" data-title="medium" href="https://medium.com/@admin_30375" target="_blank" rel="noopener nofollow">
-            <img width="24" height="28" src="/img/medium.png" alt="Substack" style={{filter: "brightness(0)"}} />
+          <a className="social-link-youtube" aria-label="instagram" data-title="instagram" href="https://www.instagram.com/journopulse" target="_blank" rel="noopener nofollow">
+            <img width="18" height="28" src="/img/icons/insta.png" alt="instagram" style={{filter: "brightness(0)"}} />
           </a>
         </div>
         <div className="logo-sec-right">
           <div className="navbar-right">
             <div className="wnav-holder header-dropdown-outer">
               <div className="dropdown-trigger notification-icon notification-trigger">
-                <span className="notification-icon-inner" data-title="Notification">
-                  <span className="notification-icon-holder">
-                    <span>
-                      <img width="24" height="24" src="/img/icons/bell.svg" alt="bell" />
-                    </span>
-                    {" "}
-                    <span className="notification-info"></span>
-                  </span>
-                </span>
+               
               </div>
               <div className="header-dropdown notification-dropdown">
                 <div className="notification-popup">
@@ -120,7 +112,6 @@ export default function HomeHeader() {
                             <span>
                               Home
                             </span>
-                            <img width="12" height="12" src="/img/icons/chevron-down.svg" alt="chevron-down" />
                           </a>
                           {" "}
                         </li>
@@ -129,7 +120,6 @@ export default function HomeHeader() {
                             <span>
                               U.S. News
                             </span>
-                            <img width="12" height="12" src="/img/icons/chevron-down.svg" alt="chevron-down" />
                           </a>
                           <div className="mega-dropdown is-mega-category">
                             <div className="rb-container edge-padding">
@@ -325,7 +315,6 @@ export default function HomeHeader() {
                             <span>
                               Technology
                             </span>
-                            <img width="12" height="12" src="/img/icons/chevron-down.svg" alt="chevron-down" />
                           </a>
                           <div className="mega-dropdown is-mega-category">
                             <div className="rb-container edge-padding">
@@ -477,7 +466,6 @@ export default function HomeHeader() {
                             <span>
                               Business
                             </span>
-                            <img width="12" height="12" src="/img/icons/chevron-down.svg" alt="chevron-down" />
                           </a>
                           <ul className="sub-menu"><li className="menu-item"><a href="/banking-regulation"><span>Banking &amp; Regulation</span></a></li><li className="menu-item"><a href="/economy-markets"><span>Economy &amp; Markets</span></a></li></ul>
                         </li>
@@ -487,7 +475,6 @@ export default function HomeHeader() {
                             <span>
                               Politics
                             </span>
-                            <img width="12" height="12" src="/img/icons/chevron-down.svg" alt="chevron-down" />
                           </a>
                           <ul className="sub-menu"><li className="menu-item"><a href="/courts-justice"><span>Courts &amp; Justice</span></a></li></ul>
                         </li>

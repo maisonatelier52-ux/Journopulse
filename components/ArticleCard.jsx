@@ -1,3 +1,4 @@
+
 import { CATEGORY_LABELS, formatDate, AVATAR_FALLBACK } from "@/lib/authors";
 
 export default function ArticleCard({ a }) {
@@ -5,21 +6,64 @@ export default function ArticleCard({ a }) {
     <article className="cat-sec-grid-layout-card">
       <div className="cat-sec-grid-layout-image-wrapper">
         <a href={a.route} aria-label={a.title}>
-          <img src={a.image.src} className="cat-sec-grid-layout-image" alt={a.image.alt} width={a.image.width || 1536} height={a.image.height || 1024} loading="lazy" decoding="async" />
+          <img
+            src={a.image.src}
+            className="cat-sec-grid-layout-image"
+            alt={a.image.alt}
+            width={a.image.width || 1536}
+            height={a.image.height || 1024}
+            loading="lazy"
+            decoding="async"
+          />
         </a>
-        <span className="cat-sec-grid-layout-category">{CATEGORY_LABELS[a.category] || a.categoryName}</span>
+
+        <span className="cat-sec-grid-layout-category">
+          {CATEGORY_LABELS[a.category] || a.categoryName}
+        </span>
       </div>
+
       <a href={a.route}>
         <h3 className="cat-sec-grid-layout-title">{a.title}</h3>
       </a>
+
       <p className="cat-sec-grid-layout-desc">{a.tagline}</p>
+
       <div className="cat-sec-grid-layout-meta">
         <div className="cat-sec-grid-layout-author">
-          <img loading="lazy" decoding="async" width="150" height="150" src={a.author.avatar || AVATAR_FALLBACK} className="photo avatar" alt="" />{" "}
-          <a className="cat-sec-grid-layout-name" href={"/author/" + a.author.slug}>{a.author.name}</a>{" "}
-          <span className="cat-sec-grid-layout-date">| {formatDate(a)}</span>
+
+          {a.author?.name && (
+            <>
+              {a.author.avatar && (
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  width="150"
+                  height="150"
+                  src={a.author.avatar || AVATAR_FALLBACK}
+                  className="photo avatar"
+                  alt={a.author.name}
+                />
+              )}
+
+              <a
+                className="cat-sec-grid-layout-name"
+                href={"/author/" + a.author.slug}
+              >
+                {a.author.name}
+              </a>
+            </>
+          )}
+
+          <span className="cat-sec-grid-layout-date">
+            {a.author?.name ? "| " : ""}
+            {formatDate(a)}
+          </span>
+
         </div>
-        <div className="cat-sec-grid-layout-bookmark"><i className="fa-regular fa-bookmark"></i></div>
+
+        <div className="cat-sec-grid-layout-bookmark">
+          <i className="fa-regular fa-bookmark"></i>
+        </div>
       </div>
     </article>
   );

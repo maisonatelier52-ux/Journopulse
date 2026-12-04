@@ -86,13 +86,13 @@ const slugCount = new Map();
 for (const a of articles) {
   const r = a.route;
 
+  // Author is intentionally NOT a required field.
   for (const k of [
     "slug",
     "category",
     "title",
     "tagline",
     "image",
-    "author",
     "published",
     "updated",
     "bodyHtml"
@@ -102,13 +102,13 @@ for (const a of articles) {
     }
   }
 
-  if (!/^[A-Za-z0-9-]+$/.test(a.slug)) {
+  if (!/^[A-Za-z0-9-]+$/.test(a.slug || "")) {
     err(`${r}: slug has invalid characters`);
   }
 
   slugCount.set(
-    a.slug.toLowerCase(),
-    (slugCount.get(a.slug.toLowerCase()) || 0) + 1
+    (a.slug || "").toLowerCase(),
+    (slugCount.get((a.slug || "").toLowerCase()) || 0) + 1
   );
 
   // Date validation
@@ -129,28 +129,29 @@ for (const a of articles) {
   }
 
   if (
-    new Date(a.updated?.datetime) <
-    new Date(a.published?.datetime)
+    a.updated?.datetime &&
+    a.published?.datetime &&
+    new Date(a.updated.datetime) < new Date(a.published.datetime)
   ) {
     err(`${r}: updated precedes published`);
   }
 
   const yr = a.published?.datetime?.slice(0, 4);
 
-  if (yr && !String(a.published.text).includes(yr)) {
-    err(`${r}: published.text "${a.published.text}" does not show year ${yr}`);
+  if (yr && !String(a.published?.text || "").includes(yr)) {
+    err(`${r}: published.text "${a.published?.text}" does not show year ${yr}`);
   }
 
   // Content hygiene
   if (
-    BAD_TOKENS.test(a.bodyHtml) ||
-    BAD_TOKENS.test(a.title) ||
+    BAD_TOKENS.test(a.bodyHtml || "") ||
+    BAD_TOKENS.test(a.title || "") ||
     BAD_TOKENS.test(a.tagline || "")
   ) {
     err(`${r}: contains placeholder/AI-citation token`);
   }
 
-  if (/<\s*(script|iframe)\b/i.test(a.bodyHtml)) {
+  if (/<\s*(script|iframe)\b/i.test(a.bodyHtml || "")) {
     err(`${r}: body contains <script>/<iframe>`);
   }
 
@@ -158,7 +159,7 @@ for (const a of articles) {
     warn(`${r}: has netWorth block - make sure it is independently sourced`);
   }
 
-  const words = a.bodyHtml
+  const words = (a.bodyHtml || "")
     .replace(/<[^>]+>/g, " ")
     .split(/\s+/)
     .filter(Boolean).length;
@@ -186,8 +187,19 @@ for (const a of articles) {
   }
 
   // Author validation
-  if (!a.author?.slug) {
-    err(`${r}: author has no slug`);
+  // Articles without an author are allowed.
+  if (a.author !== undefined && a.author !== null) {
+    if (typeof a.author !== "object" || Array.isArray(a.author)) {
+      err(`${r}: author must be an object`);
+    } else {
+      if (!a.author.name) {
+        err(`${r}: author has no name`);
+      }
+
+      if (!a.author.slug) {
+        err(`${r}: author has no slug`);
+      }
+    }
   }
 
   if (a.hold) {
@@ -308,6 +320,16 @@ for (const c of CATEGORY_ORDER) {
 }
 
 // Sitemap / RSS / news sitemap
+
+// Include only authors that actually exist and have a slug.
+const authorSlugs = [
+  ...new Set(
+    articles
+      .map((a) => a.author?.slug)
+      .filter(Boolean)
+  )
+];
+
 const staticPages = [
   ...[...STATIC_KEYS].filter((k) => k !== "/"),
   ...EXTRA_PAGES
@@ -316,9 +338,7 @@ const staticPages = [
 const entries = buildSitemapEntries({
   articles,
   staticPages,
-  authors: [
-    ...new Set(articles.map((a) => a.author.slug))
-  ].map((slug) => ({ slug })),
+  authors: authorSlugs.map((slug) => ({ slug })),
   pillars,
   latestHub: "2026-10-25"
 });

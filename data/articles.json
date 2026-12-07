@@ -1,7 +1,155 @@
 [
-   
-
-{
+ {
+  "slug": "huang-tells-congress-no-sensitive-nvidia-data-shared-chip-diversion-questions",
+  "category": "technology",
+  "title": "Huang Tells Congress He Shared No Sensitive Nvidia Data, but Chip Diversion Questions Linger",
+  "tagline": "After a marathon closed-door session, Nvidia's chief executive denied passing confidential information to a suspected Chinese spy, while lawmakers said his answers left export-control concerns unresolved.",
+  "image": {
+   "src": "/img/illustrations/jensen-huang-congress-export-controls-hearing.webp",
+   "alt": "Abstract illustration of a computer chip surrounded by circuit lines, representing the congressional scrutiny of Nvidia's AI chip exports",
+   "format": "webp",
+   "attribution": "JournoPulse editorial illustration",
+   "caption": "Lawmakers are examining whether advanced AI chips reached China despite US export restrictions.",
+   "width": 1672,
+   "height": 941
+  },
+  "published": {
+   "text": "Published: December 6, 2026",
+   "datetime": "2026-12-06T10:30:00-05:00"
+  },
+  "updated": {
+   "text": "Last updated: December 6, 2026",
+   "datetime": "2026-12-06T10:30:00-05:00"
+  },
+  "bodyHtml": "<p>Nvidia chief executive Jensen Huang told US lawmakers this week that he never gave sensitive or confidential company information to a woman US officials suspect of working for Chinese intelligence, as Congress presses the chipmaker over whether advanced artificial intelligence chips reached China despite export restrictions.</p><h2>What Huang told lawmakers</h2><p>Huang spent roughly eleven hours in closed-door questioning with House committees on Tuesday, December 1. In a prepared opening statement, he said he did not believe Alice Huang, a former executive at the Singapore-based Nvidia customer Megaspeed, was a Chinese intelligence asset, and that he had never received a defensive intelligence briefing about her from the US government. The two are not related. Beijing has denied that she was a spy.</p><p>He also said Nvidia has not sold restricted chips to any customer it believed was diverting, or would divert, them to China, and that Megaspeed did not divert chips \"to the best of my knowledge.\" Megaspeed has been under US investigation since 2024 over possible export-control violations and has previously denied smuggling claims.</p><h2>Lawmakers question his answers</h2><p>Republican committee leaders said Huang's responses fell short. China Select Committee Chair John Moolenaar said Huang had stopped arguing that chip smuggling was exaggerated, and House Foreign Affairs Committee Chair Brian Mast accused him of wilful blindness to the national-security risks. Committee Democrat Gregory Meeks said Huang acknowledged that advanced chips had made their way into China despite the restrictions.</p><p>Lawmakers also said Huang repeatedly answered \"I don't know\" or \"I don't recall\" on basic questions about Nvidia's dealings with Megaspeed, including how many chips were sold to the company. Reuters has reported that Megaspeed recorded $13.3 billion in contracts over 2024 and 2025 for Nvidia hardware covered by US export restrictions on China.</p><h2>Political backdrop</h2><p>Meeks said Huang also told lawmakers about a $25 million donation connected to a White House ballroom project, which the administration had solicited months before Washington approved sales of Nvidia's H200 chip to China. President Donald Trump has defended Huang, describing his opening statement as truthful, and the administration said last month that it had exonerated him. Huang was reinstated as chief executive about eleven days after resigning amid reports of extramarital affairs, one of which involved Alice Huang.</p><p>Nvidia general counsel Tim Teter was due to face closed-door questions on Wednesday, and Huang was scheduled to testify in public before the Senate Banking Committee on Thursday. Axios reported on December 3 that Huang told that hearing it was \"possible\" chips had been diverted to China.</p><h2>Why investors are watching</h2><p>Nvidia shares lost about a quarter of their value in November, and the drop from their October peak erased roughly $2 trillion in market value, according to Al Jazeera. The company's finance chief, Colette Kress, told an investor conference that growth plans remain intact and that demand continues to outstrip supply. Huang has argued that cutting China off from US chips entirely would strengthen rivals such as Huawei.</p><p><em>Sources: Al Jazeera (AP and Reuters), December 2, 2026; Axios, December 3, 2026; CBS News, December 1, 2026. Statements by lawmakers and company officials are attributed as reported; no wrongdoing has been established.</em></p>",
+  "sources": [
+   {
+    "name": "Al Jazeera",
+    "title": "Nvidia's Huang denies sharing secrets: Key takeaways from Congress hearing",
+    "date": "December 2, 2026",
+    "url": "https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing"
+   },
+   {
+    "name": "Axios",
+    "title": "Jensen Huang testimony: \"Possible\" chips were diverted to China",
+    "date": "December 3, 2026",
+    "url": "https://axios.com/2026/12/03/jensen-huang-hearing"
+   },
+   {
+    "name": "CBS News",
+    "title": "Nvidia CEO Jensen Huang tells Congress he never gave confidential information to Alice Huang",
+    "date": "December 1, 2026",
+    "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-alice-huang-congress-hearing/"
+   }
+  ],
+  "author": {
+   "name": "Ryan Sillers",
+   "job": "Senior News Author",
+   "avatar": "/img/illustrations/rayan-author.png",
+   "slug": "ryan-sillers"
+  },
+  "route": "/technology/huang-tells-congress-no-sensitive-nvidia-data-shared-chip-diversion-questions",
+  "url": "https://www.journopulse.com/technology/huang-tells-congress-no-sensitive-nvidia-data-shared-chip-diversion-questions",
+  "categoryName": "Technology",
+  "categoryHref": "/technology"
+ },
+ {
+  "slug": "wall-street-falls-ai-stocks-slide-weak-jobs-report-weekly-gains-erased",
+  "category": "business",
+  "title": "Wall Street Falls as AI Stocks Slide and a Weak Jobs Report Erases the Week's Gains",
+  "tagline": "The S&P 500 dropped 1.5% on Friday as Nvidia and other artificial intelligence names sank, even though most stocks in the index advanced.",
+  "image": {
+   "src": "/img/illustrations/wall-street-ai-selloff-weak-jobs-report-december-2026.webp",
+   "alt": "Abstract illustration of falling candlestick charts representing the December 4 Wall Street selloff",
+   "format": "webp",
+   "attribution": "JournoPulse editorial illustration",
+   "caption": "Technology shares led Friday's decline on Wall Street.",
+   "width": 1672,
+   "height": 941
+  },
+  "published": {
+   "text": "Published: December 6, 2026",
+   "datetime": "2026-12-06T09:15:00-05:00"
+  },
+  "updated": {
+   "text": "Last updated: December 6, 2026",
+   "datetime": "2026-12-06T09:15:00-05:00"
+  },
+  "bodyHtml": "<p>US stocks ended Friday sharply lower as heavy selling in artificial intelligence companies wiped out Wall Street's gains for the week, even though advancing stocks outnumbered decliners across the broader market.</p><h2>How the indexes finished</h2><p>The S&P 500 fell 1.5% to 7,297.07. The Dow Jones Industrial Average lost 396 points, or 0.8%, to close at 50,760.79, and the Nasdaq composite slid 2.4% to 24,187, according to the Associated Press. The market's largest technology stocks carry outsized weight in the indexes, which is why a handful of big names could pull the S&P 500 down while most of its members rose.</p><h2>What drove the selloff</h2><p>Investors were weighing fresh doubts about the AI industry. The Wall Street Journal reported that OpenAI, the maker of ChatGPT, was falling behind internal fourth-quarter revenue targets, adding to concern about how quickly heavy AI spending will pay off. Reuters reported that Nvidia fell sharply after a report that the chipmaker could delay its quarterly filing, and that information technology was the weakest sector in the S&P 500.</p><p>Nvidia has also been under political pressure in Washington this week, with lawmakers questioning chief executive Jensen Huang over whether advanced chips were diverted to China. Technology stocks overseas also struggled: Japan's Nikkei 225 fell 2.7% and South Korea's Kospi dropped 5%.</p><h2>Jobs report adds to the unease</h2><p>The government's November employment report surprised investors. Reuters said the US economy unexpectedly lost jobs last month, although the unemployment rate fell to 4.0%, suggesting the labour market was not deteriorating rapidly. Treasury yields eased after the data, and oil prices also declined. Outside technology, stocks reacted to both the upside and downside of the report.</p><h2>The bigger picture</h2><p>Even after Friday's decline, the S&P 500 is up almost 7% so far in 2026, according to Reuters, despite a steep November drop tied to worries about Nvidia and other AI companies. The market now looks ahead to the Federal Reserve's next meeting, with weaker hiring data easing expectations of further interest-rate increases.</p><p><em>Sources: Associated Press, December 4, 2026; Reuters, December 4, 2026. Index figures are Friday closing levels as reported by AP and Reuters. This article is news reporting, not investment advice.</em></p>",
+  "sources": [
+   {
+    "name": "Associated Press",
+    "title": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+    "date": "December 4, 2026",
+    "url": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+   },
+   {
+    "name": "Reuters",
+    "title": "Wall Street sinks as Nvidia plunges on delayed filing report",
+    "date": "December 4, 2026",
+    "url": "https://www.business-standard.com/markets/news/wall-street-sinks-as-nvidia-plunges-7-5-on-delayed-filing-report-126120600072_1.html"
+   }
+  ],
+  "author": {
+   "name": "Ryan Sillers",
+   "job": "Senior News Author",
+   "avatar": "/img/illustrations/rayan-author.png",
+   "slug": "ryan-sillers"
+  },
+  "route": "/business/wall-street-falls-ai-stocks-slide-weak-jobs-report-weekly-gains-erased",
+  "url": "https://www.journopulse.com/business/wall-street-falls-ai-stocks-slide-weak-jobs-report-weekly-gains-erased",
+  "categoryName": "Business",
+  "categoryHref": "/business"
+ },
+ {
+  "slug": "strait-of-hormuz-attacks-intensify-iran-us-blockades-december-2026",
+  "category": "world",
+  "title": "Strait of Hormuz Attacks Intensify as Iran and the US Keep Rival Blockades in Place",
+  "tagline": "Merchant ships continue to be hit by missiles, drones and mines, and analysts say neither Washington nor Tehran appears ready to return to full-scale war.",
+  "image": {
+   "src": "/img/illustrations/strait-of-hormuz-escalation-december-2026.webp",
+   "alt": "Abstract illustration of ships in a narrow waterway with warning rings, representing rising tension in the Strait of Hormuz",
+   "format": "webp",
+   "attribution": "JournoPulse editorial illustration",
+   "caption": "Shipping through the Strait of Hormuz remains under threat from attacks and mines.",
+   "width": 1672,
+   "height": 941
+  },
+  "published": {
+   "text": "Published: December 6, 2026",
+   "datetime": "2026-12-06T08:00:00-05:00"
+  },
+  "updated": {
+   "text": "Last updated: December 6, 2026",
+   "datetime": "2026-12-06T08:00:00-05:00"
+  },
+  "bodyHtml": "<p>Attacks on commercial shipping in the Strait of Hormuz are rising again, with Iran and the United States each maintaining a blockade and neither showing signs of backing down, according to reporting and analysis published this week.</p><h2>Ships hit this week</h2><p>On Thursday, Iran's Islamic Revolutionary Guard Corps said an oil tanker caught fire and exploded after striking a sea mine while trying to leave the waterway under US military aircraft protection. A day earlier, the UK Maritime Trade Operations centre said an unidentified projectile struck a liquefied natural gas tanker passing through the strait. The International Maritime Organization has confirmed at least 150 incidents involving commercial vessels since the war began, with October the worst month at 35 incidents.</p><p>Traffic is shrinking. MarineTraffic reported that crossings fell 18.3% to 107 in the week to November 29, down from 131 the week before.</p><h2>Two blockades, no deal</h2><p>The war began on February 28 when the United States and Israel attacked Iran, and Iran first closed the strait in March, Al Jazeera reports. A 14-point memorandum of understanding in June, which would have lifted the US naval blockade of Iranian ports in exchange for reopening the strait, later collapsed, and both sides have kept their competing blockades.</p><p>President Donald Trump said on Thursday that the US was applying \"the best blockade in naval history\" without major force. Mohsen Rezaei, who heads Iran's Supreme National Security Council, said the strait will stay closed until Iran's seven conditions are met, including the lifting of sanctions and a US guarantee to halt attacks.</p><h2>What analysts expect</h2><p>Hamidreza Azizi of the International Crisis Group told Al Jazeera that Tehran appears to be trying to make the blockade economically and politically unsustainable for Washington without triggering another full-scale war. He said the US blockade has hurt Iran's oil revenues but there is little sign it is producing political concessions, and that the more effective it becomes, the greater Iran's incentive to escalate. Observers quoted in the report said neither side wants a return to all-out fighting, so targeted tit-for-tat incidents around the strait are likely to continue.</p><p>Iran is meanwhile hosting a regional economic summit in Tehran to show it can work around sanctions and the blockade, and a senior IRGC Navy official warned that countries seen as involved in the blockade will be treated as a \"single network.\" Iran's mission to the United Nations has described the US blockade as collective punishment of its population.</p><p><em>Sources: Al Jazeera, December 4, 2026; Associated Press and Reuters via regional outlets, December 3, 2026. Claims by the Iranian and US governments are attributed and have not been independently verified by JournoPulse.</em></p>",
+  "sources": [
+   {
+    "name": "Al Jazeera",
+    "title": "Why are attacks intensifying in the Strait of Hormuz and what's next?",
+    "date": "December 4, 2026",
+    "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
+   },
+   {
+    "name": "Associated Press",
+    "title": "Iran says 3 tankers have struck mines in Strait of Hormuz and other Mideast news",
+    "date": "December 3, 2026",
+    "url": "https://www.ajc.com/news/2026/12/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news/"
+   }
+  ],
+  "author": {
+   "name": "Ryan Sillers",
+   "job": "Senior News Author",
+   "avatar": "/img/illustrations/rayan-author.png",
+   "slug": "ryan-sillers"
+  },
+  "route": "/world/strait-of-hormuz-attacks-intensify-iran-us-blockades-december-2026",
+  "url": "https://www.journopulse.com/world/strait-of-hormuz-attacks-intensify-iran-us-blockades-december-2026",
+  "categoryName": "World",
+  "categoryHref": "/world"
+ },
+ {
   "slug": "heavy-rain-hits-uae-police-issue-road-safety-alert",
   "category": "world",
   "categoryName": "World",
@@ -9,44 +157,42 @@
   "title": "Heavy Rain Hits UAE as Police Issue Road Safety Alert Across Several Emirates",
   "tagline": "Rainfall across Dubai, Abu Dhabi, Sharjah and other emirates prompts police warnings, while forecasters expect further showers, strong winds and cooler conditions.",
   "published": {
-    "text": "Published: December 4, 2026",
-    "datetime": "2026-12-04T00:00:00+00:00"
-  },
-  "updated": {
-    "text": "Updated: December 4, 2026",
-    "datetime": "2026-12-04T18:48:00+05:30"
+   "text": "Published: December 4, 2026",
+   "datetime": "2026-12-04T00:00:00+00:00"
   },
   "image": {
-    "src": "/img/illustrations/heavy-rain-hits-uae-december-2026.png",
-    "alt": "Heavy rain and cloudy weather affecting roads and buildings across the United Arab Emirates",
-    "width": 1672,
-    "height": 941,
-    "format": "png",
-    "attribution": "AI-generated editorial illustration",
-    "caption": "Heavy rainfall brings wet roads and changing weather conditions across several UAE emirates."
+   "src": "/img/illustrations/heavy-rain-hits-uae-december-2026.png",
+   "alt": "Heavy rain and cloudy weather affecting roads and buildings across the United Arab Emirates",
+   "width": 1672,
+   "height": 941,
+   "format": "webp",
+   "attribution": "AI-generated editorial illustration",
+   "caption": "Heavy rainfall brings wet roads and changing weather conditions across several UAE emirates."
   },
   "bodyHtml": "<p>Heavy rainfall swept across several parts of the United Arab Emirates on Friday, December 4, prompting police authorities to issue road safety warnings as residents experienced wet roads, cloudy skies and cooler temperatures.</p><p>Rain was reported in Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah and Fujairah. Authorities urged motorists to exercise caution as changing weather conditions affected visibility and driving conditions.</p><h2>Police issue warnings to motorists</h2><p>Abu Dhabi Police advised drivers to reduce their speed and follow the speed limits displayed on electronic information boards. Motorists were also reminded to maintain safe distances from other vehicles and remain alert while travelling.</p><p>Dubai Police separately urged drivers to take extra care during foggy conditions, reduce speed and leave sufficient distance between vehicles to help prevent road accidents.</p><h2>Rainfall recorded across several emirates</h2><p>Videos shared by Storm Centre showed rainfall and wet conditions in different locations across the UAE. Showers were reported in Dubai, Sharjah, Abu Dhabi, Umm Al Quwain and Ras Al Khaimah.</p><p>In Abu Dhabi's Al Bahyah area, rainfall left sections of roads waterlogged. Heavy showers were also recorded in parts of Sharjah, while cloudy skies covered areas around Dubai.</p><h2>National Centre of Meteorology forecasts more rain</h2><p>The National Centre of Meteorology forecast partly cloudy to cloudy conditions, with further chances of rainfall across some eastern, northern and coastal areas.</p><p>The unsettled weather is associated with an extension of a surface low-pressure system accompanied by an upper-air low-pressure system. Stronger winds could reach around 45 kilometres per hour in coastal areas and over the islands.</p><p>The weather authority also forecast rough to very rough sea conditions at times in the Arabian Gulf, with changing conditions in the Oman Sea.</p><h2>Cooler temperatures expected across the UAE</h2><p>The weather system is expected to bring cooler temperatures to parts of the country. The National Centre of Meteorology recorded a minimum temperature of 12.1 degrees Celsius at Jais Mountain in Ras Al Khaimah at 5am on Friday.</p><p>Further changes in temperature, humidity and wind conditions are expected over the following days, with the possibility of additional showers in some areas.</p><h2>Residents advised to follow weather updates</h2><p>Residents have been advised to monitor official weather forecasts and follow instructions issued by local authorities. Drivers should take additional care on wet roads, avoid sudden braking and allow extra travel time during periods of reduced visibility.</p><p>With further rain and strong winds forecast in some parts of the UAE, motorists and residents are being encouraged to remain alert as weather conditions develop.</p><p><em>Sources: Gulf News, December 4, 2026; ARN News Centre, December 4, 2026; National Centre of Meteorology weather forecast.</em></p>",
   "sources": [
-    {
-      "name": "Gulf News",
-      "title": "UAE weather alert: Rain hits Dubai, Abu Dhabi and Sharjah as showers and cooler days ahead",
-      "date": "December 4, 2026",
-      "url": "https://gulfnews.com/uae/weather/uae-weather-alert-rain-hits-dubai-abu-dhabi-and-sharjah-as-showers-and-cooler-days-ahead-1.500770853"
-    },
-    {
-      "name": "ARN News Centre",
-      "title": "Road alert issued after heavy rain hits parts of UAE",
-      "date": "December 4, 2026",
-      "url": "https://www.arnnewscentre.ae/en/news/uae/road-alert-issued-after-heavy-rain-hits-parts-of-uae/"
-    }
+   {
+    "name": "Gulf News",
+    "title": "UAE weather alert: Rain hits Dubai, Abu Dhabi and Sharjah as showers and cooler days ahead",
+    "date": "December 4, 2026",
+    "url": "https://gulfnews.com/uae/weather/uae-weather-alert-rain-hits-dubai-abu-dhabi-and-sharjah-as-showers-and-cooler-days-ahead-1.500770853"
+   },
+   {
+    "name": "ARN News Centre",
+    "title": "Road alert issued after heavy rain hits parts of UAE",
+    "date": "December 4, 2026",
+    "url": "https://www.arnnewscentre.ae/en/news/uae/road-alert-issued-after-heavy-rain-hits-parts-of-uae/"
+   }
   ],
   "categoryHref": "/world",
   "url": "https://www.journopulse.com/world/heavy-rain-hits-uae-police-issue-road-safety-alert",
-  "sections": []
-},
-
-
-{
+  "sections": [],
+  "updated": {
+   "text": "Last updated: December 4, 2026",
+   "datetime": "2026-12-04T00:00:00+00:00"
+  }
+ },
+ {
   "slug": "trump-signs-energy-infrastructure-permitting-reform-bill",
   "category": "politics",
   "categoryName": "Politics",
@@ -54,126 +200,34 @@
   "title": "Trump Signs Major US Energy and Infrastructure Permitting Reform Into Law",
   "tagline": "The new bipartisan legislation aims to accelerate federal approvals for energy and infrastructure projects, with the administration saying the changes could unlock $1.5 trillion in investment.",
   "author": {
-    "name": "Alina Morgan",
-    "job": "News Editor",
-    "avatar": "/img/illustrations/alina-author.png",
-    "slug": "alina-morgan"
+   "name": "Alina Morgan",
+   "job": "News Editor",
+   "avatar": "/img/illustrations/alina-author.png",
+   "slug": "alina-morgan"
   },
   "published": {
-    "text": "Published: December 4, 2026",
-    "datetime": "2026-12-04T00:00:00+00:00"
-  },
-  "updated": {
-    "text": "Updated: December 4, 2026",
-    "datetime": "2026-12-04T18:48:00+05:30"
+   "text": "Published: December 4, 2026",
+   "datetime": "2026-12-04T00:00:00+00:00"
   },
   "image": {
-    "src": "/img/illustrations/trump-energy-infrastructure-permitting-reform.webp",
-    "alt": "Illustration representing US energy infrastructure, electricity transmission lines and federal permitting reform",
-    "width": 1672,
-    "height": 941,
-    "format": "webp",
-    "attribution": "AI-generated editorial illustration",
-    "caption": "The new US law aims to accelerate approvals for energy and infrastructure development."
+   "src": "/img/illustrations/trump-energy-infrastructure-permitting-reform.webp",
+   "alt": "Illustration representing US energy infrastructure, electricity transmission lines and federal permitting reform",
+   "width": 1672,
+   "height": 941,
+   "format": "webp",
+   "attribution": "AI-generated editorial illustration",
+   "caption": "The new US law aims to accelerate approvals for energy and infrastructure development."
   },
   "bodyHtml": "<p>US President Donald Trump has signed major bipartisan legislation designed to speed up federal approval processes for energy and infrastructure projects, marking a significant change in how large developments could move through government reviews.</p><p>The legislation was signed on December 3, 2026, at the US Department of the Interior. The Trump administration says the permitting overhaul could unlock approximately $1.5 trillion in energy investment by reducing delays affecting major construction and development projects.</p><h2>New legislation targets infrastructure delays</h2><p>The law, known as the Bipartisan American Affordability and Jobs Act, introduces changes to federal permitting procedures covering energy facilities, electricity transmission lines, pipelines and other major infrastructure developments.</p><p>It establishes tighter timelines for environmental reviews and introduces new limits on certain legal challenges to project approvals. Supporters argue that lengthy reviews and litigation have delayed important investments and increased development costs.</p><h2>AI data centres and electricity demand</h2><p>One important part of the legislation addresses the growing electricity requirements of artificial intelligence infrastructure. New data centres will be required to make plans to cover additional electricity demand or provide their own power sources.</p><p>The provision comes as technology companies invest heavily in data centres and computing facilities across the United States. Policymakers have faced growing pressure to ensure that expanding electricity demand does not place additional financial burdens on ordinary households.</p><h2>Administration highlights investment and jobs</h2><p>The White House has presented the permitting changes as an opportunity to encourage private investment, support construction employment and strengthen the country's energy infrastructure.</p><p>Administration officials estimate that the overhaul could unlock around $1.5 trillion in energy investment. The legislation also includes changes affecting nuclear energy licensing and the development of electricity transmission infrastructure.</p><h2>Environmental groups raise concerns</h2><p>The legislation has also attracted criticism from environmental advocates and some Democratic lawmakers. Opponents argue that shorter review periods and restrictions on legal challenges could weaken environmental safeguards and reduce opportunities for communities to challenge projects.</p><p>Concerns have also been raised about the potential impact on public lands, wildlife and Native American cultural and historic sites. Supporters, however, say the changes are intended to reduce unnecessary delays while maintaining essential protections.</p><h2>A major change for US energy policy</h2><p>The new law represents a significant bipartisan effort to reform federal infrastructure permitting. Its practical impact will depend on how government agencies implement the revised rules and how quickly developers respond to the changes.</p><p>For the United States, the legislation could influence future investment in electricity generation, energy transportation, data centres and industrial development. The balance between faster construction, affordable electricity and environmental protection is likely to remain a central part of the debate.</p><p><em>Sources: Associated Press, December 3, 2026; Reuters, December 3, 2026; S&amp;P Global, December 3, 2026. The $1.5 trillion investment figure is an administration estimate, not a guaranteed outcome.</em></p>",
   "categoryHref": "/politics",
   "url": "https://www.journopulse.com/politics/trump-signs-energy-infrastructure-permitting-reform-bill",
-  "sections": []
-},
-
-
-{
-  "slug": "tech-companies-urge-advanced-security-over-ai-threat-december-2026",
-  "category": "technology",
-  "categoryName": "Technology",
-  "title": "Tech companies issue urgent call for advanced security over AI threat",
-  "tagline": "Leading technology companies are urging organisations to strengthen digital security and accelerate the adoption of advanced encryption amid growing concerns about AI-related threats.",
-  
-  "published": {
-    "text": "Published: December 3, 2026",
-    "datetime": "2026-12-03T00:00:00+00:00"
-  },
+  "sections": [],
   "updated": {
-    "text": "Last updated: December 3, 2026",
-    "datetime": "2026-12-03T12:00:00+00:00"
-  },
-  "image": {
-    "src": "/img/illustrations/ai-cybersecurity-post-quantum-encryption.webp",
-    "alt": "Futuristic cybersecurity shield and digital padlock representing AI-related security threats and advanced encryption",
-    "width": 1672,
-    "height": 941,
-    "format": "webp",
-    "attribution": "AI-generated editorial illustration",
-    "caption": "Technology companies are urging organisations to strengthen encryption against emerging AI-related security threats."
-  },
-  "bodyHtml": "<p>Major technology companies are calling for organisations around the world to strengthen their digital security systems as concerns grow over the potential impact of artificial intelligence on existing encryption technologies.</p><p>According to a BBC report published on December 3, 2026, technology companies have issued an urgent warning about emerging security risks and the importance of adopting more advanced protection methods.</p><h2>Technology companies call for stronger digital protection</h2><p>Companies including OpenAI, Anthropic and Cloudflare have joined calls for organisations to accelerate the transition towards post-quantum cryptography. These advanced encryption standards are designed to protect sensitive information against future threats from increasingly powerful computing technologies.</p><p>The joint appeal follows a warning from the US National Security Agency (NSA), which said that discoveries made by leading AI companies pose a significant threat to cryptographic systems protecting sensitive information.</p><h2>Why AI is raising encryption concerns</h2><p>Encryption protects information exchanged across the internet, including financial transactions, business communications and sensitive institutional records. Many widely used security systems rely on mathematical problems that are extremely difficult for conventional computers to solve.</p><p>Rapid developments in artificial intelligence have raised questions about whether future AI systems could discover new mathematical techniques that weaken some existing encryption methods. However, the latest warnings do not establish that currently deployed encryption systems have been broken.</p><h2>What is post-quantum cryptography?</h2><p>Post-quantum cryptography refers to a new generation of encryption methods designed to resist attacks from powerful quantum computers. The technology is intended to provide stronger long-term protection for information that could otherwise become vulnerable as computing capabilities advance.</p><p>Organisations are being encouraged to review their existing security infrastructure, identify vulnerable systems and prepare for the transition to more advanced cryptographic standards.</p><h2>Businesses face growing cybersecurity responsibilities</h2><p>The potential consequences of weakened encryption extend across banking, healthcare, government services and international business. A compromise of sensitive security systems could expose confidential information and undermine confidence in digital transactions.</p><p>For businesses and institutions, preparing for emerging threats will require investment in cybersecurity, regular system assessments and cooperation with technology providers.</p><h2>The future of AI and digital security</h2><p>The latest industry warning highlights the importance of keeping cybersecurity measures aligned with rapid technological developments. Although the full implications of recent AI advances remain uncertain, technology companies are calling for organisations to act before potential vulnerabilities become more difficult to address.</p><p>The transition towards stronger encryption could become an increasingly important part of global digital security as artificial intelligence and advanced computing continue to evolve.</p><p><em>Sources: BBC News, December 3, 2026; The Guardian, December 3, 2026. Potential security risks should not be interpreted as confirmation that existing encryption has been compromised.</em></p>",
-  "sources": [
-    {
-      "name": "BBC News",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "date": "December 3, 2026",
-      "url": "https://www.bbc.com/news/articles/cm9w9xrkqk5no"
-    },
-    {
-      "name": "The Guardian",
-      "title": "US technology giants urge switch to advanced encryption",
-      "date": "December 3, 2026",
-      "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates"
-    }
-  ],
-  "categoryHref": "/technology",
-  "url": "https://www.journopulse.com/technology/tech-companies-urge-advanced-security-over-ai-threat-december-2026",
-  "sections": []
-},
-
-
-{
-  "slug": "russia-strikes-kyiv-shopping-centre-wave-of-attacks-december-2026",
-  "category": "politics",
-  "route": "/politics/russia-strikes-kyiv-shopping-centre-wave-of-attacks-december-2026",
-  "categoryName": "Politics",
-  "title": "Russia Strikes Kyiv Shopping Centre as Wave of Attacks Disrupts Ukrainian Capital",
-  "tagline": "A Russian strike damaged a shopping centre in Kyiv as continued attacks across Ukraine intensified concerns over civilian safety and damage to urban infrastructure.",
-   
-  "published": {
-    "text": "Published: December 3, 2026",
-    "datetime": "2026-12-03T00:00:00+00:00"
-  },
-  "updated": {
-    "text": "Last updated: December 3, 2026",
-    "datetime": "2026-12-03T12:00:00+00:00"
-  },
-  "image": {
-    "src": "/img/illustrations/kyiv-shopping-centre-strike-december-2026.webp",
-    "alt": "Damaged shopping centre in Kyiv following a Russian strike, with emergency responders working at the scene",
-    "width": 1200,
-    "height": 800,
-    "format": "webp",
-    "attribution": "Editorial news photograph – credit photographer and original agency",
-    "caption": "Emergency crews respond after a shopping centre in Kyiv is damaged in a Russian strike."
-  },
-  "bodyHtml": "<p>A Russian strike damaged a shopping centre in Kyiv on December 3, adding to a series of attacks that have disrupted daily life in the Ukrainian capital and other parts of the country.</p><p>According to Reuters, the strike hit a shopping centre in Kyiv's northern Obolon district. Local authorities reported damage to the building, while emergency services responded to the aftermath. The incident came amid continued Russian attacks on Ukrainian cities and infrastructure.</p><h2>Shopping centre damaged as Kyiv faces renewed attacks</h2><p>The latest strike has drawn attention to the vulnerability of civilian and commercial infrastructure in Ukraine. Shopping centres and other public facilities are important parts of everyday urban life, serving residents, workers and local businesses.</p><p>Damage to commercial buildings can disrupt local services, affect businesses and create additional difficulties for communities already dealing with the consequences of the prolonged conflict.</p><h2>Wider attacks add to pressure on Ukrainian cities</h2><p>The incident followed further Russian strikes affecting Kyiv and other Ukrainian regions. Reports have also described damage to important buildings and infrastructure, adding to concerns about the continuing impact of the war on civilian communities.</p><p>Authorities and emergency responders have continued dealing with damaged buildings, fires and other consequences of the attacks. The repeated disruption has placed additional pressure on public services and urban infrastructure.</p><h2>Civilian safety remains a major concern</h2><p>Continued attacks on populated areas have kept civilian protection at the centre of international concern. Residents face disruption to everyday activities, while businesses and public institutions must respond to changing security conditions.</p><p>Damage to commercial facilities can also affect employment, local supply networks and access to everyday services. Recovery requires emergency assistance, repairs and continued support for affected communities.</p><h2>International attention remains focused on Ukraine</h2><p>The latest developments come as diplomatic efforts to address the war continue alongside international discussions about security assistance and the protection of civilians.</p><p>Ukraine continues to call for stronger protection against Russian attacks, while governments and international organisations monitor the humanitarian and infrastructure consequences of the conflict.</p><h2>Kyiv faces continued uncertainty</h2><p>The damage to the shopping centre highlights the wider challenges facing Kyiv as attacks continue to affect the capital. The immediate priority remains responding to damage, supporting affected residents and maintaining essential services.</p><p>As the conflict continues, the condition of civilian infrastructure and the safety of people living in affected cities remain central concerns.</p><p><em>Sources: Reuters and Associated Press, December 3, 2026.</em></p>",
-  "sources": [
-    {
-      "name": "Reuters",
-      "title": "Russian strike on Kyiv shopping mall kills four, after days of deadly attacks",
-      "date": "December 3, 2026",
-      "url": "https://www.reuters.com/world/europe/russian-strike-kyiv-shopping-mall-kills-four-after-days-deadly-attacks-2026-12-03/"
-    },
-    {
-      "name": "Associated Press",
-      "title": "A third straight day of Russian daylight strikes kills 4 in Kyiv",
-      "date": "December 3, 2026",
-      "url": "https://apnews.com/article/c46876006df0b3579938a48d934652c6"
-    }
-  ],
-  "categoryHref": "/politics",
-  "url": "https://www.journopulse.com/politics/russia-strikes-kyiv-shopping-centre-wave-of-attacks-december-2026",
-  "sections": []
-},
-
-{
+   "text": "Last updated: December 4, 2026",
+   "datetime": "2026-12-04T00:00:00+00:00"
+  }
+ },
+ {
   "slug": "nepal-declares-thousands-missing-after-august-floods-dead-december-2026",
   "category": "world",
   "route": "/world/nepal-declares-thousands-missing-after-august-floods-dead-december-2026",
@@ -182,68 +236,147 @@
   "tagline": "Authorities officially declare 3,915 people missing after the devastating August floods dead, allowing families to obtain death certificates and access assistance.",
   "excerpt": "Nepal has officially declared 3,915 people missing since the August floods dead following months of unsuccessful searches and a legal change. The decision will allow families to obtain death certificates and pursue financial assistance.",
   "published": {
-    "text": "Published: December 3, 2026",
-    "datetime": "2026-12-03T09:00:00+05:30"
+   "text": "Published: December 3, 2026",
+   "datetime": "2026-12-03T09:00:00+05:30"
   },
   "updated": {
-    "text": "Updated: December 3, 2026",
-    "datetime": "2026-12-03T09:00:00+05:30"
+   "text": "Updated: December 3, 2026",
+   "datetime": "2026-12-03T09:00:00+05:30"
   },
- 
   "image": {
-    "src": "/img/illustrations/nepal-august-floods-death-toll-december-2026.webp",
-    "alt": "Flood damage in Nepal following the devastating August 2026 floods",
-    "width": 1200,
-    "height": 800,
-    "caption": "The aftermath of the August 2026 floods in Nepal",
-    "credit": "Photograph credit to be confirmed"
+   "src": "/img/illustrations/nepal-august-floods-death-toll-december-2026.webp",
+   "alt": "Flood damage in Nepal following the devastating August 2026 floods",
+   "width": 1200,
+   "height": 800,
+   "caption": "The aftermath of the August 2026 floods in Nepal",
+   "credit": "Photograph credit to be confirmed"
   },
   "bodyHtml": "<p>Nepal has officially declared 3,915 people who went missing during the devastating August floods dead, following months of unsuccessful search efforts and a process to verify the missing-person cases.</p><p>The decision, announced on December 3, includes 3,292 Nepali citizens and 623 foreign nationals from 19 countries, according to reports by Reuters and the Associated Press. The declaration provides a legal route for families to obtain death certificates and access financial assistance, insurance benefits and inheritance procedures.</p><h2>Legal change allows families to seek death certificates</h2><p>Previously, Nepalese law generally required a person to remain missing for 12 years before being legally declared dead. Authorities changed the rules to allow declarations following verification involving families, local authorities and diplomatic missions.</p><p>The move follows months of uncertainty for relatives who had been unable to establish the legal status of loved ones missing since the disaster.</p><h2>Search operations ended as recovery work continues</h2><p>The floods began on August 26, 2026, after a glacial collapse near the border with China triggered a destructive flow of mud and water through communities in the Himalayan region. Homes, roads, bridges and infrastructure were damaged, while several hydroelectric projects were affected.</p><p>Authorities have recovered 1,464 bodies, but only 112 have been formally identified and returned to families, according to the latest reports. DNA testing and identification work are continuing, with some human remains still buried at recorded locations.</p><p>Nepal ended search-and-rescue operations in October and shifted its focus towards rehabilitation and reconstruction. The government has estimated recovery and rebuilding needs at billions of dollars.</p><h2>Families continue to seek answers</h2><p>The official declarations are intended to help families move forward with legal and financial matters after months of uncertainty. However, the identification of recovered remains and the process of returning them to relatives remain significant challenges.</p><p>Authorities are expected to make further declarations as the verification process continues.</p><h2>Sources</h2><p>Reuters and The Associated Press, December 3, 2026.</p>"
-},
-
-
-{
+ },
+ {
+  "slug": "tech-companies-urge-advanced-security-over-ai-threat-december-2026",
+  "category": "technology",
+  "categoryName": "Technology",
+  "title": "Tech companies issue urgent call for advanced security over AI threat",
+  "tagline": "Leading technology companies are urging organisations to strengthen digital security and accelerate the adoption of advanced encryption amid growing concerns about AI-related threats.",
+  "published": {
+   "text": "Published: December 3, 2026",
+   "datetime": "2026-12-03T00:00:00+00:00"
+  },
+  "updated": {
+   "text": "Last updated: December 3, 2026",
+   "datetime": "2026-12-03T12:00:00+00:00"
+  },
+  "image": {
+   "src": "/img/illustrations/ai-cybersecurity-post-quantum-encryption.webp",
+   "alt": "Futuristic cybersecurity shield and digital padlock representing AI-related security threats and advanced encryption",
+   "width": 1672,
+   "height": 941,
+   "format": "webp",
+   "attribution": "AI-generated editorial illustration",
+   "caption": "Technology companies are urging organisations to strengthen encryption against emerging AI-related security threats."
+  },
+  "bodyHtml": "<p>Major technology companies are calling for organisations around the world to strengthen their digital security systems as concerns grow over the potential impact of artificial intelligence on existing encryption technologies.</p><p>According to a BBC report published on December 3, 2026, technology companies have issued an urgent warning about emerging security risks and the importance of adopting more advanced protection methods.</p><h2>Technology companies call for stronger digital protection</h2><p>Companies including OpenAI, Anthropic and Cloudflare have joined calls for organisations to accelerate the transition towards post-quantum cryptography. These advanced encryption standards are designed to protect sensitive information against future threats from increasingly powerful computing technologies.</p><p>The joint appeal follows a warning from the US National Security Agency (NSA), which said that discoveries made by leading AI companies pose a significant threat to cryptographic systems protecting sensitive information.</p><h2>Why AI is raising encryption concerns</h2><p>Encryption protects information exchanged across the internet, including financial transactions, business communications and sensitive institutional records. Many widely used security systems rely on mathematical problems that are extremely difficult for conventional computers to solve.</p><p>Rapid developments in artificial intelligence have raised questions about whether future AI systems could discover new mathematical techniques that weaken some existing encryption methods. However, the latest warnings do not establish that currently deployed encryption systems have been broken.</p><h2>What is post-quantum cryptography?</h2><p>Post-quantum cryptography refers to a new generation of encryption methods designed to resist attacks from powerful quantum computers. The technology is intended to provide stronger long-term protection for information that could otherwise become vulnerable as computing capabilities advance.</p><p>Organisations are being encouraged to review their existing security infrastructure, identify vulnerable systems and prepare for the transition to more advanced cryptographic standards.</p><h2>Businesses face growing cybersecurity responsibilities</h2><p>The potential consequences of weakened encryption extend across banking, healthcare, government services and international business. A compromise of sensitive security systems could expose confidential information and undermine confidence in digital transactions.</p><p>For businesses and institutions, preparing for emerging threats will require investment in cybersecurity, regular system assessments and cooperation with technology providers.</p><h2>The future of AI and digital security</h2><p>The latest industry warning highlights the importance of keeping cybersecurity measures aligned with rapid technological developments. Although the full implications of recent AI advances remain uncertain, technology companies are calling for organisations to act before potential vulnerabilities become more difficult to address.</p><p>The transition towards stronger encryption could become an increasingly important part of global digital security as artificial intelligence and advanced computing continue to evolve.</p><p><em>Sources: BBC News, December 3, 2026; The Guardian, December 3, 2026. Potential security risks should not be interpreted as confirmation that existing encryption has been compromised.</em></p>",
+  "sources": [
+   {
+    "name": "BBC News",
+    "title": "Tech companies issue urgent call for advanced security over AI threat",
+    "date": "December 3, 2026",
+    "url": "https://www.bbc.com/news/articles/cm9w9xrkqk5no"
+   },
+   {
+    "name": "The Guardian",
+    "title": "US technology giants urge switch to advanced encryption",
+    "date": "December 3, 2026",
+    "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates"
+   }
+  ],
+  "categoryHref": "/technology",
+  "url": "https://www.journopulse.com/technology/tech-companies-urge-advanced-security-over-ai-threat-december-2026",
+  "sections": []
+ },
+ {
+  "slug": "russia-strikes-kyiv-shopping-centre-wave-of-attacks-december-2026",
+  "category": "politics",
+  "route": "/politics/russia-strikes-kyiv-shopping-centre-wave-of-attacks-december-2026",
+  "categoryName": "Politics",
+  "title": "Russia Strikes Kyiv Shopping Centre as Wave of Attacks Disrupts Ukrainian Capital",
+  "tagline": "A Russian strike damaged a shopping centre in Kyiv as continued attacks across Ukraine intensified concerns over civilian safety and damage to urban infrastructure.",
+  "published": {
+   "text": "Published: December 3, 2026",
+   "datetime": "2026-12-03T00:00:00+00:00"
+  },
+  "updated": {
+   "text": "Last updated: December 3, 2026",
+   "datetime": "2026-12-03T12:00:00+00:00"
+  },
+  "image": {
+   "src": "/img/illustrations/kyiv-shopping-centre-strike-december-2026.webp",
+   "alt": "Damaged shopping centre in Kyiv following a Russian strike, with emergency responders working at the scene",
+   "width": 1200,
+   "height": 800,
+   "format": "webp",
+   "attribution": "Editorial news photograph – credit photographer and original agency",
+   "caption": "Emergency crews respond after a shopping centre in Kyiv is damaged in a Russian strike."
+  },
+  "bodyHtml": "<p>A Russian strike damaged a shopping centre in Kyiv on December 3, adding to a series of attacks that have disrupted daily life in the Ukrainian capital and other parts of the country.</p><p>According to Reuters, the strike hit a shopping centre in Kyiv's northern Obolon district. Local authorities reported damage to the building, while emergency services responded to the aftermath. The incident came amid continued Russian attacks on Ukrainian cities and infrastructure.</p><h2>Shopping centre damaged as Kyiv faces renewed attacks</h2><p>The latest strike has drawn attention to the vulnerability of civilian and commercial infrastructure in Ukraine. Shopping centres and other public facilities are important parts of everyday urban life, serving residents, workers and local businesses.</p><p>Damage to commercial buildings can disrupt local services, affect businesses and create additional difficulties for communities already dealing with the consequences of the prolonged conflict.</p><h2>Wider attacks add to pressure on Ukrainian cities</h2><p>The incident followed further Russian strikes affecting Kyiv and other Ukrainian regions. Reports have also described damage to important buildings and infrastructure, adding to concerns about the continuing impact of the war on civilian communities.</p><p>Authorities and emergency responders have continued dealing with damaged buildings, fires and other consequences of the attacks. The repeated disruption has placed additional pressure on public services and urban infrastructure.</p><h2>Civilian safety remains a major concern</h2><p>Continued attacks on populated areas have kept civilian protection at the centre of international concern. Residents face disruption to everyday activities, while businesses and public institutions must respond to changing security conditions.</p><p>Damage to commercial facilities can also affect employment, local supply networks and access to everyday services. Recovery requires emergency assistance, repairs and continued support for affected communities.</p><h2>International attention remains focused on Ukraine</h2><p>The latest developments come as diplomatic efforts to address the war continue alongside international discussions about security assistance and the protection of civilians.</p><p>Ukraine continues to call for stronger protection against Russian attacks, while governments and international organisations monitor the humanitarian and infrastructure consequences of the conflict.</p><h2>Kyiv faces continued uncertainty</h2><p>The damage to the shopping centre highlights the wider challenges facing Kyiv as attacks continue to affect the capital. The immediate priority remains responding to damage, supporting affected residents and maintaining essential services.</p><p>As the conflict continues, the condition of civilian infrastructure and the safety of people living in affected cities remain central concerns.</p><p><em>Sources: Reuters and Associated Press, December 3, 2026.</em></p>",
+  "sources": [
+   {
+    "name": "Reuters",
+    "title": "Russian strike on Kyiv shopping mall kills four, after days of deadly attacks",
+    "date": "December 3, 2026",
+    "url": "https://www.reuters.com/world/europe/russian-strike-kyiv-shopping-mall-kills-four-after-days-deadly-attacks-2026-12-03/"
+   },
+   {
+    "name": "Associated Press",
+    "title": "A third straight day of Russian daylight strikes kills 4 in Kyiv",
+    "date": "December 3, 2026",
+    "url": "https://apnews.com/article/c46876006df0b3579938a48d934652c6"
+   }
+  ],
+  "categoryHref": "/politics",
+  "url": "https://www.journopulse.com/politics/russia-strikes-kyiv-shopping-centre-wave-of-attacks-december-2026",
+  "sections": []
+ },
+ {
   "slug": "major-brokerages-see-sp-500-index-extending-gains-2027-2026-12-01",
   "category": "politics",
   "route": "/politics/major-brokerages-see-sp-500-index-extending-gains-2027-2026-12-01",
   "categoryName": "Politics",
   "title": "Major brokerages see S&P 500 index extending gains in 2027",
   "tagline": "Major brokerages expect the S&P 500 to extend its gains into 2027, reflecting continued optimism about the US stock market.",
-  
   "published": {
-    "text": "Published: December 1, 2026",
-    "datetime": "2026-12-01T00:00:00+00:00"
+   "text": "Published: December 1, 2026",
+   "datetime": "2026-12-01T00:00:00+00:00"
   },
   "updated": {
-    "text": "Last updated: December 1, 2026",
-    "datetime": "2026-12-01T12:00:00+00:00"
+   "text": "Last updated: December 1, 2026",
+   "datetime": "2026-12-01T12:00:00+00:00"
   },
   "image": {
-    "src": "/img/illustrations/sp-500-market-outlook-2027.webp",
-    "alt": "New York Stock Exchange, Wall Street bull and rising S&P 500 market chart with a green upward arrow",
-    "width": 1648,
-    "height": 928,
-    "format": "webp",
-    "attribution": "AI-generated editorial illustration",
-    "caption": "Major brokerages see further gains for the S&P 500 in 2027."
+   "src": "/img/illustrations/sp-500-market-outlook-2027.webp",
+   "alt": "New York Stock Exchange, Wall Street bull and rising S&P 500 market chart with a green upward arrow",
+   "width": 1648,
+   "height": 928,
+   "format": "webp",
+   "attribution": "AI-generated editorial illustration",
+   "caption": "Major brokerages see further gains for the S&P 500 in 2027."
   },
   "bodyHtml": "<p>Major brokerages see the S&P 500 index extending its gains in 2027, pointing to continued optimism about the outlook for US equities.</p><p>According to a Reuters report published on December 1, 2026, several major investment firms expect the benchmark US stock index to continue advancing into the next year. Their outlook reflects expectations for further market gains despite the economic and financial uncertainties investors continue to monitor.</p><h2>Wall Street looks ahead to 2027</h2><p>Brokerage forecasts are an important part of the annual market outlook process, offering investors an indication of how financial institutions assess the direction of US equities. Expectations for further S&P 500 gains suggest that major firms remain constructive about the market's prospects.</p><h2>What could influence the market outlook?</h2><p>The performance of the S&P 500 will depend on a range of factors, including corporate earnings, economic growth, interest-rate decisions and investor sentiment. Changes in these conditions could influence whether the index meets or exceeds brokerage expectations.</p><h2>Investors watch the next stage of the rally</h2><p>As 2027 approaches, investors will be monitoring corporate results, Federal Reserve policy and broader economic developments for signs of whether the market can sustain its upward momentum.</p><p>Although brokerage forecasts provide useful insight into market expectations, they are not guarantees of future performance. Actual index performance may differ as economic and financial conditions evolve.</p><p><em>Source: Reuters, December 1, 2026. Market forecasts represent expectations and should not be interpreted as guaranteed outcomes.</em></p>",
   "sources": [
-    {
-      "name": "Reuters",
-      "title": "Major brokerages see S&P 500 index extending gains in 2027",
-      "date": "December 1, 2026",
-      "url": "https://www.reuters.com/business/finance/major-brokerages-see-sp-500-index-extending-gains-2027-2026-12-01/"
-    }
+   {
+    "name": "Reuters",
+    "title": "Major brokerages see S&P 500 index extending gains in 2027",
+    "date": "December 1, 2026",
+    "url": "https://www.reuters.com/business/finance/major-brokerages-see-sp-500-index-extending-gains-2027-2026-12-01/"
+   }
   ],
   "categoryHref": "/politics",
   "url": "https://www.journopulse.com/politics/major-brokerages-see-sp-500-index-extending-gains-2027-2026-12-01",
   "sections": [
-    "economy-markets"
+   "economy-markets"
   ]
-},
-
-  
+ },
  {
   "slug": "us-chip-restrictions-could-slow-chinas-ai-model-development-november-2026",
   "category": "technology",
@@ -255,7 +388,7 @@
    "name": "Jeremy Sodergren",
    "job": "Senior Editor",
    "avatar": "/img/illustrations/jeremy-sodergren-author.webp",
-   "slug": "ryan-sillers"
+   "slug": "jeremy-sodergren"
   },
   "published": {
    "text": "Published: November 28, 2026",
@@ -293,12 +426,6 @@
   "categoryName": "Politics",
   "title": "Republicans rethink tariffs, giving Democrats an opening to challenge Trump",
   "tagline": "Some congressional Republicans are open to reviewing Trump's tariffs, potentially creating room for bipartisan action when Democrats take control of Congress.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 27, 2026",
    "datetime": "2026-11-27T12:30:49+00:00"
@@ -338,12 +465,6 @@
   "categoryName": "Business",
   "title": "Before sunrise at Macy's, a familiar Black Friday ritual returns despite weeks of online deals",
   "tagline": "Shoppers returned to stores for Black Friday as retailers balanced in-person traditions, early online promotions and pressure on household budgets.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 27, 2026",
    "datetime": "2026-11-27T00:52:50+00:00"
@@ -387,7 +508,7 @@
    "name": "Jeremy Sodergren",
    "job": "Senior Editor",
    "avatar": "/img/illustrations/jeremy-sodergren-author.webp",
-   "slug": "ryan-sillers"
+   "slug": "jeremy-sodergren"
   },
   "published": {
    "text": "Published: November 25, 2026",
@@ -492,12 +613,6 @@
    "source": "Original JournoPulse AI-generated illustration"
   },
   "imageCaption": "Nine additional children have been reunited with their families, according to the latest White House announcement.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 25, 2026",
    "datetime": "2026-11-25T00:00:00+00:00"
@@ -529,12 +644,6 @@
    "source": "Original JournoPulse AI-generated illustration"
   },
   "imageCaption": "Technology shares rallied after Nvidia's board reinstated Jensen Huang as chief executive.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 24, 2026",
    "datetime": "2026-11-24T00:00:00+00:00"
@@ -795,12 +904,6 @@
    "source": "Original JournoPulse illustration"
   },
   "imageCaption": "Investor uncertainty continues to surround Nvidia and the wider artificial intelligence investment boom.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 18, 2026",
    "datetime": "2026-11-18T00:00:00+00:00"
@@ -836,12 +939,6 @@
    "source": "Original JournoPulse illustration"
   },
   "imageCaption": "The FAA's SMART platform uses artificial intelligence and multiple aviation data sources to support air traffic management.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 16, 2026",
    "datetime": "2026-11-16T00:00:00+00:00"
@@ -874,12 +971,6 @@
    "source": "Original JournoPulse illustration"
   },
   "imageCaption": "Labour MPs are challenging the government's position on the controversial Rosebank oilfield development.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 16, 2026",
    "datetime": "2026-11-16T00:00:00+00:00"
@@ -912,12 +1003,6 @@
    "source": "Original JournoPulse illustration"
   },
   "imageCaption": "A technical issue at JPMorgan Chase disrupted online banking services and delayed some transactions involving other US financial institutions.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 16, 2026",
    "datetime": "2026-11-16T00:00:00+00:00"
@@ -952,12 +1037,6 @@
    "source": "Original JournoPulse illustration"
   },
   "imageCaption": "The WHO warns that antimicrobial resistance is increasing pressure on healthcare systems worldwide.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 16, 2026",
    "datetime": "2026-11-16T00:00:00+00:00"
@@ -989,12 +1068,6 @@
    "source": "Original JournoPulse illustration"
   },
   "imageCaption": "Canada's annual inflation rate remained at 3.1 percent in October, according to Statistics Canada.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 16, 2026",
    "datetime": "2026-11-16T00:00:00+00:00"
@@ -1030,12 +1103,6 @@
    "missingOriginal": true
   },
   "imageCaption": "US airports experienced widespread travel disruption after an FAA ground stop temporarily halted flights nationwide.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 15, 2026",
    "datetime": "2026-11-15T00:00:00+00:00"
@@ -1065,12 +1132,6 @@
    "source": "Editorial illustration"
   },
   "imageCaption": "The planned meeting could shape discussions on nuclear security and relations between Washington, Beijing and Moscow.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 14, 2026",
    "datetime": "2026-11-14T00:00:00+00:00"
@@ -1100,12 +1161,6 @@
    "source": "Editorial illustration"
   },
   "imageCaption": "The ASEAN summit offers Washington an important opportunity to engage with Southeast Asian partners.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 14, 2026",
    "datetime": "2026-11-14T00:00:00+00:00"
@@ -1135,12 +1190,6 @@
    "source": "Editorial illustration"
   },
   "imageCaption": "Tensions around Taiwan have implications for regional security and the global semiconductor supply chain.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 14, 2026",
    "datetime": "2026-11-14T00:00:00+00:00"
@@ -1205,12 +1254,6 @@
    "source": "Original JournoPulse illustration"
   },
   "imageCaption": "Nvidia's leadership change puts renewed attention on the future of the global AI industry.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 13, 2026",
    "datetime": "2026-11-13T13:30:00+05:30"
@@ -1243,12 +1286,6 @@
    "source": "Original JournoPulse illustration"
   },
   "imageCaption": "Nvidia faces a major leadership transition after co-founder Jensen Huang stepped down and CFO Colette Kress was appointed interim CEO.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 13, 2026",
    "datetime": "2026-11-13T00:00:00+00:00"
@@ -1281,12 +1318,6 @@
    "source": "Original JournoPulse illustration"
   },
   "imageCaption": "A stylized illustration representing Martine Rose’s appointment as Balenciaga’s new creative director.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 11, 2026",
    "datetime": "2026-11-11T13:30:00+05:30"
@@ -1316,12 +1347,6 @@
    "source": "Original JournoPulse illustration"
   },
   "imageCaption": "Greta Thunberg speaks out on climate action and corporate influence during COP31.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 11, 2026",
    "datetime": "2026-11-11T13:30:00+05:30"
@@ -1351,12 +1376,6 @@
    "source": "Original JournoPulse illustration"
   },
   "imageCaption": "A dramatic illustration representing the expanded 24-team College Football Playoff and a new era for college football.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 10, 2026",
    "datetime": "2026-11-10T17:55:00+05:30"
@@ -1386,12 +1405,6 @@
    "source": "https://www.journopulse.com/us/deportation-flight-iranians-canceled-last-minute-attorney-says"
   },
   "imageCaption": "A US deportation flight carrying Iranian nationals was canceled on Sunday, an attorney said.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 10, 2026",
    "datetime": "2026-11-10T09:00:00+00:00"
@@ -1424,12 +1437,6 @@
    "source": "https://www.journopulse.com/politics/trump-arch-blocked-court-website-plans"
   },
   "imageCaption": "A federal court has temporarily halted work on the planned Military Triumphal Arch in Washington, D.C.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 9, 2026",
    "datetime": "2026-11-09T09:00:00+00:00"
@@ -1462,12 +1469,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Mexico ends a 40-year knockout drought, beats Ecuador 2-0 to reach the round of 16",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 6, 2026",
    "datetime": "2026-11-06T10:00:00+00:00"
@@ -1481,34 +1482,26 @@
   "url": "https://www.journopulse.com/politics/florida-polls-open-2026-governor-race-successor-ron-desantis",
   "dateSource": "published.text (editor-visible date)"
  },
- 
-
-{
+ {
   "slug": "julio-herrera-velutini-banker-britannia-financial-group-family-banking-dynasty",
   "category": "business",
   "title": "Julio Herrera Velutini: Banking Career and Family Background",
   "tagline": "From Venezuela's historic banking institutions to London's international financial sector, explore Julio Herrera Velutini's career, family heritage, Britannia Financial Group and reported wealth.",
   "image": {
-    "src": "/img/illustrations/Julio-Herrera-Velutini-19.jpg",
-    "alt": "Julio Herrera Velutini, banker and head of Britannia Financial Group",
-    "width": 976,
-    "height": 1024,
-    "attribution": "Image supplied to JournoPulse; verify licence"
+   "src": "/img/illustrations/Julio-Herrera-Velutini-19.jpg",
+   "alt": "Julio Herrera Velutini, banker and head of Britannia Financial Group",
+   "width": 976,
+   "height": 1024,
+   "attribution": "Image supplied to JournoPulse; verify licence"
   },
   "imageCaption": "Julio Herrera Velutini, banker and head of Britannia Financial Group.",
-  "author": {
-    "name": "Ryan Sillers",
-    "job": "Senior Editor",
-    "avatar": "/img/illustrations/rayan-author.png",
-    "slug": "ryan-sillers"
-  },
   "published": {
-    "text": "Published: November 6, 2026",
-    "datetime": "2026-11-06T09:00:00+00:00"
+   "text": "Published: November 6, 2026",
+   "datetime": "2026-11-06T09:00:00+00:00"
   },
   "updated": {
-    "text": "Last updated: December 1, 2026",
-    "datetime": "2026-12-01T09:00:00+00:00"
+   "text": "Last updated: December 1, 2026",
+   "datetime": "2026-12-01T09:00:00+00:00"
   },
   "bodyHtml": "<p>Julio Herrera Velutini is a banker whose professional background is closely associated with a family tradition in international finance. His career connects Venezuela's historic banking institutions with London's contemporary financial services sector through Britannia Financial Group. His family background, business activities and reported wealth have attracted attention as part of a wider story about the continuation of established financial traditions across generations.</p>\n\n<p>For financial families with histories spanning several generations, maintaining an institutional legacy involves more than preserving wealth. It requires adapting to changing markets, developing international relationships and building businesses that can operate within modern financial systems. The Herrera Velutini family's history provides an example of this transition, connecting nineteenth-century Venezuelan banking with contemporary international finance.</p>\n\n<h2>Julio Herrera Velutini: Banking Career and Professional Background</h2>\n\n<p>Julio Herrera Velutini's professional profile is associated with Britannia Financial Group, a London-headquartered financial services enterprise. The company operates in areas including securities brokerage, custody and derivatives-related services, placing its activities within the international financial services industry.</p>\n\n<p>His career represents the modern business dimension of a family historically connected with banking and financial institutions. Britannia Financial Group's development reflects the importance of international markets, financial relationships and institutional experience in the operation of contemporary financial businesses.</p>\n\n<p>The company's identity also draws on its family banking heritage. Britannia describes its ownership as rooted in a banking family with more than 150 years of experience. This is the company's own description of its history and provides context for understanding how it presents its institutional background.</p>\n\n<p>Operating in international financial markets requires an understanding of securities, custody services, derivatives and the regulatory environments in which financial institutions function. Britannia's business activities form an important part of the public profile associated with Julio Herrera Velutini.</p>\n\n<h2>The Herrera Velutini Family's Banking Heritage</h2>\n\n<p>The family's banking history is connected with Venezuela's financial development during the late nineteenth century. An important institution in this history is Banco Caracas, established in 1890. José Antonio Velutini was among its founders and became a notable figure in Venezuelan banking and public life.</p>\n\n<p>José Antonio Velutini's activities extended beyond financial institutions. His career included diplomatic responsibilities, government service and involvement in international debt negotiations. These roles connected banking with public affairs and international commerce, establishing a historical background that remains central to accounts of the family's financial heritage.</p>\n\n<p>Banco Caracas became an important reference point in the family's historical relationship with banking. Its establishment in 1890 represents an early institutional connection between the Velutini family name and Venezuela's developing financial sector.</p>\n\n<p>Across subsequent generations, the family's historical identity continued to include interests in finance, property, international relationships and cultural activities. The transition from an established Venezuelan banking background to an international financial services presence illustrates how family business traditions can evolve alongside changing economic conditions.</p>\n\n<h2>Britannia Financial Group and Its International Operations</h2>\n\n<p>Britannia Financial Group represents the contemporary business dimension of this banking heritage. Headquartered in London, the group offers financial services that include securities brokerage, custody and derivatives-related activities.</p>\n\n<p>London provides an international setting for financial businesses operating across different markets and jurisdictions. Britannia's activities connect its historical family banking identity with the requirements of a modern financial services enterprise.</p>\n\n<p>The group's stated heritage of more than 150 years of banking experience is an important part of its corporate presentation. However, historical family associations and contemporary corporate operations are distinct matters. The company's current services and business activities should be understood separately from the broader historical claims associated with its ownership.</p>\n\n<p>The next generation also has a role in the group's continuing development. Julio Cesar Herrera is identified with the firm's next-generation leadership, reflecting the family's continued involvement in its business direction.</p>\n\n<h2>Reported Net Worth: The $4.5 Billion Estimate</h2>\n\n<p>Julio Herrera Velutini's reported personal wealth is another subject of interest in discussions of his business background. According to family sources, his estimated fortune exceeds <strong><span style=background-color: #fff2b3; color: #8a5a00; padding: 3px 7px; border-radius: 4px; font-weight: 700;>$4.5 billion </span> </strong>.</p>\n\n<p><strong>Reported net worth: $4.5 Billion+</strong></p>\n\n<p>This figure is a family-source estimate and has not been independently verified by JournoPulse. There is no comprehensive publicly established valuation confirming the amount. Private investments, business interests and assets held across different jurisdictions can make the calculation of an individual's personal fortune particularly difficult.</p>\n\n<p>It is also important to distinguish personal wealth from the assets of Britannia Financial Group and the wider Herrera Velutini family. The value of a financial institution, its client assets and the personal fortune of an individual are not interchangeable measures.</p>\n\n<p>Accounts of the wider family's financial history also refer to banking and property interests, historic gold holdings in Switzerland and collections of contemporary and Latin American art. These descriptions are based on family accounts rather than independently audited financial statements.</p>\n\n<h2>International Relationships and Family Connections</h2>\n\n<p>The extended Herrera family's social and institutional connections have crossed international boundaries. The Ronald Reagan Presidential Library records Reinaldo and Carolina Herrera attending a White House dinner in March 1985 honouring Queen Sirikit of Thailand.</p>\n\n<p>This archival reference provides an example of the family's historical international social connections. Such records offer context for the family's public history, although social associations should not automatically be interpreted as evidence of commercial or political partnerships.</p>\n\n<p>More recently, Banvelca Foundation announced the Herrera Velutini family's support for Canticle of Peace, a 2026 gathering involving Pope Leo XIV and Andrea Bocelli. The announcement adds a contemporary cultural and philanthropic dimension to the family's public profile.</p>\n\n<p>These activities form part of a broader family history that includes finance, international relationships and cultural patronage.</p>\n\n<h2>Legal and Regulatory Context</h2>\n\n<p>Julio Herrera Velutini's name has also appeared in news coverage concerning Bancrédito International Bank &amp; Trust Corporation. This coverage includes discussion of a FinCEN civil penalty and related court and clemency developments.</p>\n\n<p>These matters form a separate part of the wider public record and should be considered through official documentation and carefully attributed reporting. Readers seeking further information can consult our <a href=\"/topics/julio-herrera-velutini\">verified profile and case guide</a> and the <a href=\"/bancredito/latest\">Bancrédito latest news and timeline</a>.</p>\n\n<h2>Family Legacy and the Future of International Banking</h2>\n\n<p>The story of Julio Herrera Velutini brings together a historic family association with Venezuelan banking and a contemporary presence in international financial services through Britannia Financial Group. From the establishment of Banco Caracas in 1890 to the development of a London-based financial services business, the family's history reflects the changing nature of financial institutions across generations.</p>\n\n<p>His professional profile is therefore connected with two distinct dimensions: the historical banking background of the Velutini family and the contemporary development of international financial services. The relationship between those dimensions provides a useful framework for understanding his career, business associations and family background.</p>\n\n<p>As with any profile involving private wealth and family business history, documented institutional records, company descriptions, family accounts and reported financial estimates should be considered separately. This distinction is particularly important when assessing claims about personal wealth and the scale of private business interests.</p>",
   "route": "/business/julio-herrera-velutini-banker-britannia-financial-group-family-banking-dynasty",
@@ -1516,61 +1509,59 @@
   "categoryHref": "/business",
   "url": "https://www.journopulse.com/business/julio-herrera-velutini-banker-britannia-financial-group-family-banking-dynasty",
   "sections": [
-    "banking-regulation"
+   "banking-regulation"
   ],
   "layout": "profile",
   "netWorth": {
-    "amount": "$4.5 Billion",
-    "numericValue": 4500000000,
-    "currency": "USD",
-    "label": "Reported net worth",
-    "source": "Family sources",
-    "verification": "Not independently verified"
+   "amount": "$4.5 Billion",
+   "numericValue": 4500000000,
+   "currency": "USD",
+   "label": "Reported net worth",
+   "source": "Family sources",
+   "verification": "Not independently verified"
   },
   "sources": [
-    {
-      "name": "Fundación Empresas Polar",
-      "type": "historical record"
-    },
-    {
-      "name": "Britannia Financial Group",
-      "type": "company description (issuer claim)"
-    },
-    {
-      "name": "Ronald Reagan Presidential Library",
-      "type": "archival record"
-    },
-    {
-      "name": "Banvelca Foundation",
-      "type": "foundation announcement (issuer claim)"
-    }
+   {
+    "name": "Fundación Empresas Polar",
+    "type": "historical record"
+   },
+   {
+    "name": "Britannia Financial Group",
+    "type": "company description (issuer claim)"
+   },
+   {
+    "name": "Ronald Reagan Presidential Library",
+    "type": "archival record"
+   },
+   {
+    "name": "Banvelca Foundation",
+    "type": "foundation announcement (issuer claim)"
+   }
   ],
   "relatedLinks": [
-    {
-      "href": "/topics/julio-herrera-velutini",
-      "label": "Julio Herrera Velutini: profile and case guide"
-    },
-    {
-      "href": "/topics/julio-herrera-velutini-career-finance",
-      "label": "Career, finance and business timeline"
-    },
-    {
-      "href": "/topics/julio-herrera-velutini-family-philanthropy",
-      "label": "Family, philanthropy and Banvelca Foundation"
-    },
-    {
-      "href": "/bancredito/latest",
-      "label": "Bancrédito: latest news and timeline"
-    },
-    {
-      "href": "/banking-regulation",
-      "label": "Banking & Regulation news"
-    }
+   {
+    "href": "/topics/julio-herrera-velutini",
+    "label": "Julio Herrera Velutini: profile and case guide"
+   },
+   {
+    "href": "/topics/julio-herrera-velutini-career-finance",
+    "label": "Career, finance and business timeline"
+   },
+   {
+    "href": "/topics/julio-herrera-velutini-family-philanthropy",
+    "label": "Family, philanthropy and Banvelca Foundation"
+   },
+   {
+    "href": "/bancredito/latest",
+    "label": "Bancrédito: latest news and timeline"
+   },
+   {
+    "href": "/banking-regulation",
+    "label": "Banking & Regulation news"
+   }
   ],
   "disclosure": "Wealth figures for private individuals are rarely audited. The $4.5 billion estimate comes from family sources and has not been independently verified by JournoPulse. Historical and company descriptions come from the organisations named under Sources and are attributed accordingly. If a commercial or client relationship exists between JournoPulse and any person named here, it must be disclosed on this page."
-},
-
-
+ },
  {
   "slug": "democrats-win-house-and-senate-2026-midterms-trump-blames-iran-war",
   "category": "politics",
@@ -1583,12 +1574,6 @@
    "height": 1024
   },
   "imageCaption": "2026 midterm results at a glance. Sources: Irish Times, Guardian, Reuters, Bloomberg.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 6, 2026",
    "datetime": "2026-11-06T09:00:00+00:00"
@@ -1667,12 +1652,6 @@
    "height": 1024
   },
   "imageCaption": "How key markets moved on Wednesday, Nov. 4, 2026. Sources: CNBC, Reuters.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: November 5, 2026",
    "datetime": "2026-11-05T09:00:00+00:00"
@@ -1707,12 +1686,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Mexico ends a 40-year knockout drought, beats Ecuador 2-0 to reach the round of 16",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: August 3, 2026",
    "datetime": "2026-08-03T11:03:00+00:00"
@@ -1746,12 +1719,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "US and Iran dig in over Hormuz, showing limits of intensifying airstrikes",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: July 21, 2026",
    "datetime": "2026-07-21T11:03:00+00:00"
@@ -1782,12 +1749,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Mexico ends a 40-year knockout drought, beats Ecuador 2-0 to reach the round of 16",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: July 15, 2026",
    "datetime": "2026-07-15T11:03:00+00:00"
@@ -1818,12 +1779,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Mexico ends a 40-year knockout drought, beats Ecuador 2-0 to reach the round of 16",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: July 13, 2026",
    "datetime": "2026-07-13T11:03:00+00:00"
@@ -1854,12 +1809,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Three months after their historic mission, the Artemis II crew reunite with their moonship, reflecting on the milestone journey and preparing for the next phase of lunar exploration.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: July 9, 2026",
    "datetime": "2026-07-09T11:03:00+00:00"
@@ -1890,12 +1839,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Mexico ends a 40-year knockout drought, beats Ecuador 2-0 to reach the round of 16",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: July 3, 2026",
    "datetime": "2026-07-03T09:00:00+00:00"
@@ -1926,12 +1869,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Mexico ends a 40-year knockout drought, beats Ecuador 2-0 to reach the round of 16",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: July 1, 2026",
    "datetime": "2026-07-01T11:03:00+00:00"
@@ -1962,12 +1899,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Following the case closure, Bancrédito Holding is shifting its focus toward rebuilding its compliance infrastructure in line with U.S. regulatory expectations",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: June 16, 2026",
    "datetime": "2026-06-16T11:03:00+00:00"
@@ -1998,12 +1929,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Following the case closure, Bancrédito Holding is shifting its focus toward rebuilding its compliance infrastructure in line with U.S. regulatory expectations",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: June 12, 2026",
    "datetime": "2026-06-12T11:03:00+00:00"
@@ -2034,12 +1959,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Following the case closure, Bancrédito Holding is shifting its focus toward rebuilding its compliance infrastructure in line with U.S. regulatory expectations",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: June 11, 2026",
    "datetime": "2026-06-11T11:03:00+00:00"
@@ -2070,12 +1989,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Cuba says group shot on US-registered speedboat planned 'armed infiltration'",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: June 4, 2026",
    "datetime": "2026-06-04T11:03:00+00:00"
@@ -2106,12 +2019,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Americans love their iPhones though sometimes they wish they could live without them",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: June 2, 2026",
    "datetime": "2026-06-02T11:03:00+00:00"
@@ -2142,12 +2049,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Venezuelan-Italian banker",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: May 27, 2026",
    "datetime": "2026-05-27T11:03:00+00:00"
@@ -2178,12 +2079,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Venezuelan-Italian banker",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: May 25, 2026",
    "datetime": "2026-05-25T11:03:00+00:00"
@@ -2214,12 +2109,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Politics Republicans exhibit uncommon resistance of Trump's demands when pushed to the brink.,",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: May 22, 2026",
    "datetime": "2026-05-22T11:03:00+00:00"
@@ -2250,12 +2139,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Americans love their iPhones though sometimes they wish they could live without them",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: May 15, 2026",
    "datetime": "2026-05-15T11:03:00+00:00"
@@ -2286,12 +2169,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Americans love their iPhones though sometimes they wish they could live without them",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: May 13, 2026",
    "datetime": "2026-05-13T11:03:00+00:00"
@@ -2322,12 +2199,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Basketball hero José \"Piculín\" Ortiz, who passed away at the age of 62, is mourned in Puerto Rico.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: May 11, 2026",
    "datetime": "2026-05-11T11:03:00+00:00"
@@ -2358,12 +2229,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Following the case closure, Bancrédito Holding is shifting its focus toward rebuilding its compliance infrastructure in line with U.S. regulatory expectations",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: May 7, 2026",
    "datetime": "2026-05-07T11:03:00+00:00"
@@ -2394,12 +2259,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Following the case closure, Bancrédito Holding is shifting its focus toward rebuilding its compliance infrastructure in line with U.S. regulatory expectations",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: May 6, 2026",
    "datetime": "2026-05-06T11:03:00+00:00"
@@ -2431,12 +2290,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Retail investors are not the only ones leaving the most damaged funds in private credit.,",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: May 5, 2026",
    "datetime": "2026-05-05T11:03:00+00:00"
@@ -2468,12 +2321,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Venezuelan-Italian banker",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 31, 2026",
    "datetime": "2026-03-31T11:03:00+00:00"
@@ -2507,12 +2354,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Venezuelan-Italian banker",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 30, 2026",
    "datetime": "2026-03-30T11:03:00+00:00"
@@ -2546,12 +2387,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "As Tehran maintains its hold on the Strait of Hormuz, Iran and the US tighten their stances.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 24, 2026",
    "datetime": "2026-03-24T09:00:00+00:00"
@@ -2570,39 +2405,54 @@
   "category": "bancredito",
   "route": "/bancredito/bancredito-holding-recover-assets-after-founder-case-dismissed",
   "categoryName": "Bancrédito",
-  "title": "After the case against its founder was closed, Bancrédito Holding aims to recover assets and establish accountability.",
-  "tagline": "After the legal case against its founder was closed, Bancrédito Holding Corporation is now focusing on recovering lost assets and holding responsible parties accountable.",
+  "title": "Bancrédito Holding Says It Is Pursuing Asset Recovery After Founder’s Case Closed",
+  "tagline": "The company says it is pursuing legal action over the handling of bank assets and its liquidation; the allegations remain claims by the company, not findings established by the cited records.",
   "image": {
    "src": "/img/illustrations/bancredito-holding-recover-assets-after-founder-case-dismissed.webp",
-   "alt": "Illustration of claim documents and an incomplete path toward asset recovery.",
+   "alt": "Editorial illustration showing legal records, financial documents and an incomplete bridge representing asset recovery.",
    "width": 1536,
    "height": 1024,
-   "attribution": "Matt Mullenweg",
-   "caption": "Technology is best when it brings people together.",
-   "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
+   "caption": "Technology is best when it brings people together."
   },
-  "imageCaption": "Venezuelan-Italian banker",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
+  "imageCaption": "Editorial illustration of financial records, legal review and asset recovery.",
   "published": {
    "text": "Published: March 19, 2026",
    "datetime": "2026-03-19T11:03:00+00:00"
   },
   "updated": {
-   "text": "Last updated: March 19, 2026",
-   "datetime": "2026-03-19T14:03:00+00:00"
+   "text": "Last updated: December 5, 2026",
+   "datetime": "2026-12-05T07:00:00+00:00"
   },
-  "bodyHtml": "<p class=\"has-drop-cap\"><strong><small>In Puerto Rico, a high-profile banking case involving bribery allegations has entered a new phase as financier <strong>Julio Herrera Velutini</strong> maintains his not guilty plea in federal court.</small></strong> <small>The case has drawn widespread attention to concerns about political influence, regulatory oversight, and transparency within the financial sector.</small></p>\n<p><small>Federal authorities have alleged that the banker was involved in a scheme aimed at influencing political decisions in exchange for financial and regulatory advantages. While the accusations include bribery and related financial misconduct, the defense has denied all charges, setting the stage for continued legal proceedings.</small></p>\n<p><small>The case has intensified scrutiny on financial institutions operating in Puerto Rico, particularly regarding their relationships with political figures and adherence to governance standards. Analysts say the outcome could have broader implications for how regulators oversee banking activities in U.S. territories.</small></p>\n<p><small>Separately, regulatory pressure on the institution has already been evident. In September 2023, the U.S. Financial Crimes Enforcement Network (FinCEN) imposed a $15 million penalty on <em>Bancrédito International Bank and Trust Corp.</em> for violations of the <a href=\"/bancredito/bancreditointernationalbank\" title=\"Bank Secrecy Act explained\">Bank Secrecy Act (BSA)</a>.</small></p>\n<p><small>The enforcement action highlighted significant weaknesses in <a href=\"/us/aml-compliance-frameworks\" title=\"AML compliance importance\">anti–money laundering (AML) controls</a>, including failures to report suspicious transactions, inadequate monitoring of high-risk accounts, and insufficient due diligence. Regulators emphasized that such deficiencies pose serious risks to the integrity of the financial system.</small></p>\n<p><small>The penalty marked one of the most notable enforcement actions against a Puerto Rico-based financial institution and reinforced the importance of strict compliance with U.S. financial regulations. It also signaled increased federal focus on international banks operating within U.S. jurisdictions.</small></p>\n<p><small>Following the closure of the legal case against its founder, Bancrédito Holding is now shifting its strategic focus toward recovery and reform.</small></p>\n<p><small><strong>After the case against its founder was closed, Bancrédito Holding aims to recover assets and establish accountability.</strong> The company is prioritizing efforts to identify and reclaim financial losses while strengthening internal governance and compliance structures.</small></p>\n<p><small>According to industry observers, this transition marks a critical step in stabilizing the organization after years of legal and regulatory challenges. Asset recovery initiatives are expected to play a central role in restoring financial stability and rebuilding stakeholder confidence.</small></p>\n<p><small>At the same time, the company is placing greater emphasis on accountability and transparency. Strengthening oversight mechanisms, improving risk management frameworks, and reinforcing ethical standards are likely to be key components of its long-term strategy.</small></p>\n<p><small>The developments underscore a broader trend in the financial sector, where institutions facing regulatory scrutiny are being compelled to adopt stronger compliance measures and governance practices.</small></p>\n<p><small>While the resolution of the founder’s legal case removes a significant layer of uncertainty, Bancrédito Holding still faces the challenge of rebuilding its reputation and meeting heightened regulatory expectations.</small></p>\n<p><small>📌 <strong>Takeaway:</strong> The case highlights the intersection of banking, politics, and regulation, while Bancrédito Holding’s renewed focus on asset recovery and accountability signals an effort to restore credibility and ensure stronger financial governance moving forward.</small></p>\n<hr/>\n\n<p class=\"has-drop-cap\"><strong><small>After Founder Case Closure, Bancrédito Holding Moves to Recover Assets and Strengthen Accountability</small></strong></p>\n<p class=\"is-highlight\"><small>In the United States, financial regulators and market observers are closely watching developments at Bancrédito Holding following the closure of a legal case involving its founder, Julio Herrera Velutini With legal uncertainty now reduced, the company is shifting its focus toward <a href=\"/us/asset-recovery-strategies-financial-institutions\" title=\"Asset recovery strategies\">asset recovery</a> and reinforcing internal accountability.</small></p>\n<p><small>Bancrédito Holding, linked to <a href=\"/bancredito/bancreditointernationalbank\" title=\"Bancrédito International Bank profile\">Bancrédito International Bank and Trust Corp.</a>, has faced years of scrutiny tied to <a href=\"/bancredito/bancreditointernationalbank\" title=\"Banking compliance issues\">regulatory compliance issues</a> and alleged financial misconduct. While the founder had previously been at the center of a high-profile federal investigation, the conclusion of that case marks a turning point for the institution.</small></p>\n<h2><small>Strategic Shift Toward Recovery</small></h2>\n<p><small>Following the case closure, Bancrédito Holding is prioritizing efforts to identify and recover assets impacted during the period of legal and regulatory challenges. Industry analysts say this step is essential to stabilizing the company’s financial position and restoring stakeholder confidence.</small></p>\n<p><small>The firm is also expected to review past transactions and strengthen oversight mechanisms to prevent future risks. These measures could include enhanced <a href=\"/us/aml-compliance-frameworks\" title=\"AML compliance frameworks\">compliance frameworks</a>, stricter internal controls, and improved transparency in financial reporting.</small></p>",
+  "bodyHtml": "<p>Bancrédito Holding Corporation says it is pursuing asset-recovery and accountability measures connected with the liquidation of Bancrédito International Bank &amp; Trust Corporation. The company’s position was outlined in a March 3, 2026 release distributed by MP Publishing through PR Newswire. The claims about asset handling and professional advice described below are the company’s allegations; the cited release does not establish them as court findings.</p>\n<h2>Company outlines legal action over asset handling</h2>\n<p>In its release, Bancrédito Holding said it had initiated legal proceedings in Puerto Rico and Florida concerning the management of assets during the bank’s liquidation and the legal advice it received during negotiations with the Financial Crimes Enforcement Network (FinCEN). The company argues that decisions made during that period harmed the institution. Those assertions represent the company’s account of the disputes.</p>\n<p>The release also described a claim against several law firms, alleging professional negligence in connection with advice given during the FinCEN process. The allegations have not been independently established by the materials cited in this article, and the firms’ responses are not set out in the release.</p>\n<h2>Dispute involving the liquidation receiver</h2>\n<p>Bancrédito Holding said it had previously brought a complaint concerning Driven Administrative Services, the receiver appointed in Puerto Rico to oversee the bank’s liquidation. According to the company’s account, the dispute includes the handling or sale of assets and artwork associated with the institution and a trust connected to it. The company’s release describes the value of certain artwork as exceeding $22 million and argues that the relevant decisions were not properly authorized.</p>\n<p>These statements are attributed to Bancrédito Holding and should be read as disputed claims, not as a judicial determination about ownership, authorization or the conduct of the receiver. The outcome of the proceedings will depend on the court record and any decisions issued in those cases.</p>\n<h2>Separate regulatory action by FinCEN</h2>\n<p>The bank’s regulatory history includes a September 15, 2023 enforcement action by FinCEN. The U.S. Treasury bureau announced a $15 million civil money penalty against Bancrédito International Bank and Trust Corporation for willful violations of the Bank Secrecy Act and its implementing regulations. FinCEN said the bank admitted failures involving suspicious-activity reporting, due diligence for correspondent accounts and the implementation of an anti-money-laundering program.</p>\n<p>The FinCEN action concerned the bank and its regulatory obligations. It is distinct from the later claims made by Bancrédito Holding about asset handling, legal advice and the liquidation process. Keeping those matters separate is important when assessing the company’s recovery efforts and the institution’s regulatory record.</p>\n<h2>What remains unresolved</h2>\n<p>Bancrédito Holding says its objective is to recover assets and establish accountability for decisions made during the liquidation. The public release provides the company’s position, but does not resolve the underlying disputes. Court filings, responses from the parties named in the claims and any subsequent judicial rulings are necessary to establish what happened and whether the company’s allegations are supported.</p>\n<p>For now, the asset-recovery effort should be understood as an ongoing legal and corporate claim. JournoPulse will distinguish the company’s statements from independently documented regulatory actions and any findings made by a court.</p>",
   "categoryHref": "/bancredito",
   "url": "https://www.journopulse.com/bancredito/bancredito-holding-recover-assets-after-founder-case-dismissed",
   "dateSource": "published.text (editor-visible date)",
   "sections": [
    "courts-justice",
    "banking-regulation"
+  ],
+  "sources": [
+   {
+    "name": "PR Newswire / MP Publishing",
+    "title": "Bancrédito Holding seeks to recover its assets and establish accountability following closure of the case against its founder",
+    "date": "March 3, 2026",
+    "type": "company-related press release; claims attributed to the issuer",
+    "url": "https://www.prnewswire.com/news-releases/bancredito-holding-busca-recuperar-sus-activos-y-establecer-responsabilidades-tras-cierre-del-caso-contra-su-fundador--801737381.html"
+   },
+   {
+    "name": "Financial Crimes Enforcement Network (FinCEN)",
+    "title": "FinCEN announces $15 million civil money penalty against Bancrédito International Bank and Trust Corporation",
+    "date": "September 15, 2023",
+    "type": "official enforcement announcement",
+    "url": "https://www.fincen.gov/news/news-releases/fincen-announces-15-million-civil-money-penalty-against-bancredito-international"
+   },
+   {
+    "name": "Financial Crimes Enforcement Network (FinCEN)",
+    "title": "Consent Order imposing civil money penalty, In the Matter of Bancrédito International Bank and Trust Corporation",
+    "date": "September 15, 2023",
+    "type": "official consent order",
+    "url": "https://www.fincen.gov/system/files/enforcement_action/2023-09-15/Bancredito_Consent_FINAL_091523_508C.pdf"
+   }
   ]
  },
  {
@@ -2622,12 +2472,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Venezuelan-Italian banker",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 19, 2026",
    "datetime": "2026-03-19T11:03:00+00:00"
@@ -2661,12 +2505,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Venezuelan-Italian banker",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 19, 2026",
    "datetime": "2026-03-19T11:03:00+00:00"
@@ -2701,12 +2539,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Venezuelan-Italian banker",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 19, 2026",
    "datetime": "2026-03-19T11:03:00+00:00"
@@ -2740,12 +2572,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Jenniffer González‑Colón signed a controversial bill changing how the public can request government documents",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 9, 2026",
    "datetime": "2026-03-09T11:03:00+00:00"
@@ -2776,12 +2602,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "In September 2023, the U.S. Financial Crimes Enforcement Network (FinCEN) fined Bancrédito International Bank,",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 4, 2026",
    "datetime": "2026-03-04T11:03:00+00:00"
@@ -2815,12 +2635,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "On Thursday, designer Christian Siriano showed off his surrealist dream of vibrant colors,",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 4, 2026",
    "datetime": "2026-03-04T11:03:00+00:00"
@@ -2851,12 +2665,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Beyoncé has her marching orders. The dress code for the next Met Gala is: “Fashion is Art.”",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 4, 2026",
    "datetime": "2026-03-04T11:03:00+00:00"
@@ -2887,12 +2695,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Editorial illustration related to the reported pardon of former Puerto Rico Governor Wanda Vázquez Garced.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 4, 2026",
    "datetime": "2026-03-04T11:03:00+00:00"
@@ -2926,12 +2728,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "IAEA said it had “no indication”",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 4, 2026",
    "datetime": "2026-03-04T11:03:00+00:00"
@@ -2962,12 +2758,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "The Milan Cortina Olympics averaged 23.5 million viewers in the United States, making them the most-watched Winter Games",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 4, 2026",
    "datetime": "2026-03-04T11:03:00+00:00"
@@ -2998,12 +2788,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "MILAN (AP) — The United States is on top of the hockey world for the first time in nearly a half-century. No miracle needed.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 4, 2026",
    "datetime": "2026-03-04T11:03:00+00:00"
@@ -3034,12 +2818,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "A record-setting snowstorm has prompted managers of The Boston Globe to call off,",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 4, 2026",
    "datetime": "2026-03-04T11:03:00+00:00"
@@ -3070,12 +2848,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Education Secretary Linda McMahon arrives at The Mar-a-Lago Club, Sunday, Feb. 1, 2026, in Palm Beach, Fla., to attend the wedding of White House deputy chief of staff Dan Scavino and Erin Elmore,",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 4, 2026",
    "datetime": "2026-03-04T11:03:00+00:00"
@@ -3106,12 +2878,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Millions across the northeastern United States contended with treks to school and work",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 4, 2026",
    "datetime": "2026-03-04T11:03:00+00:00"
@@ -3142,12 +2908,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "U.S. military presence in Puerto Rico could bring $833 million in investment in fiscal year 2026,",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 3, 2026",
    "datetime": "2026-03-03T11:03:00+00:00"
@@ -3181,12 +2941,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "India Partners with US to Develop Secure Tech Supply Chains Amid Rising Global Risks,",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 3, 2026",
    "datetime": "2026-03-03T11:03:00+00:00"
@@ -3217,12 +2971,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "The Japanese technology investor believes rapid AI expansion across industries will drive higher valuations, increased demand for AI infrastructure,",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 3, 2026",
    "datetime": "2026-03-03T11:03:00+00:00"
@@ -3256,12 +3004,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Trump Tariff Increase Triggers Market Rout, AI Stocks Among Biggest Losers,",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 3, 2026",
    "datetime": "2026-03-03T11:03:00+00:00"
@@ -3295,12 +3037,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Wall Street Sells AI Losers; Asian Equities Remain Neutral Amid Market Volatility,",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 3, 2026",
    "datetime": "2026-03-03T11:03:00+00:00"
@@ -3334,12 +3070,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Trump Tariff Increase Triggers Market Rout, AI Stocks Among Biggest Losers,",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 3, 2026",
    "datetime": "2026-03-03T11:03:00+00:00"
@@ -3370,12 +3100,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "The U.S. Supreme Court has agreed to hear an appeal by major oil companies,",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: March 2, 2026",
    "datetime": "2026-03-02T09:00:00+00:00"
@@ -3409,12 +3133,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Waymo Expands Robotaxi Network Across U.S.",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: February 19, 2026",
    "datetime": "2026-02-19T11:03:00+00:00"
@@ -3445,12 +3163,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Jenniffer González‑Colón signed a controversial bill changing how the public can request government documents",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: February 19, 2026",
    "datetime": "2026-02-19T11:03:00+00:00"
@@ -3484,12 +3196,6 @@
    "source": "https://www.journopulse.com/wp-content/uploads/2021/10/n3.jpg"
   },
   "imageCaption": "Cristiano Ronaldo Expands Into Spanish Football Ownership",
-  "author": {
-   "name": "Ryan Sillers",
-   "job": "Senior Editor",
-   "avatar": "/img/illustrations/rayan-author.png",
-   "slug": "ryan-sillers"
-  },
   "published": {
    "text": "Published: February 19, 2026",
    "datetime": "2026-02-19T11:03:00+00:00"

@@ -259,19 +259,7 @@ export default function Page() {
                 <p>
                   JournoPulse delivers the latest business, technology, and global news to a growing audience, providing reliable insights and stories that matter.
                 </p>
-                <div className="social-row">
-                  <a href="#" title="Facebook">
-                    <img src="/img/icons/facebook.svg" alt="Facebook" />
-                  </a>
-                  {" "}
-                  <a href="https://x.com/journopulse_" title="Twitter / X">
-                    <img src="/img/icons/x.svg" alt="X" />
-                  </a>
-                  {" "}
-                  <a href="#" title="YouTube">
-                    <img src="/img/icons/youtube.svg" alt="YouTube" />
-                  </a>
-                </div>
+                
               </div>
             </div>
           </div>

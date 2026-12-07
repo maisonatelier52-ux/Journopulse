@@ -1,0 +1,119 @@
+/* =====================================================================
+   JournoPulse header
+   Navy top bar (date + social | logo | search)  ->  navy menu bar with red Home tab
+   Same markup and styles on every page. Site width = 1440px, 20px side padding.
+   ===================================================================== */
+#site-header.jp-header-v2 {
+  --jp-navy: #0a0a0a;
+  --jp-navy-2: #141414;
+  --jp-red: #e30613;
+  --jp-red-dark: #b8040f;
+  --jp-container: 1440px;
+  position: relative; display: block; width: 100%; min-height: 0; padding: 0; background: #fff; z-index: 60;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .18);
+}
+
+/* ---------- top bar ---------- */
+.jp-header-v2 .jp-topbar { position: relative; z-index: 3; color: #fff; background: linear-gradient(180deg, #1a1a1a 0%, var(--jp-navy) 100%); }
+.jp-header-v2 .jp-topbar-inner {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 24px;
+  max-width: var(--jp-container); width: 100%; height: 84px; margin: 0 auto; padding: 0 20px; box-sizing: border-box;
+}
+.jp-header-v2 .jp-topbar-left, .jp-header-v2 .jp-topbar-right { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.jp-header-v2 .jp-topbar-right { justify-content: flex-end; }
+.jp-header-v2 .jp-topbar-date { display: inline-flex; align-items: center; gap: 9px; font: 500 14px/1 "Work Sans", Arial, sans-serif; white-space: nowrap; color: #f2f2f2; }
+.jp-header-v2 .jp-topbar-date i { font-size: 15px; color: #fff; }
+.jp-header-v2 .jp-topbar-sep { display: inline-block; width: 1px; height: 22px; background: rgba(255, 255, 255, .3); flex: none; }
+.jp-header-v2 .jp-follow-label { font: 500 14px/1 "Work Sans", Arial, sans-serif; white-space: nowrap; color: #f2f2f2; }
+.jp-header-v2 .jp-trust-tag { display: none; }
+
+/* social icons */
+.jp-header-v2 .jp-header-social { display: flex; align-items: center; gap: 8px; position: static; transform: none; }
+.jp-header-v2 .jp-header-social a {
+  width: 30px; height: 30px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%;
+  background: rgba(255, 255, 255, .16); color: #fff; font-size: 13px; text-decoration: none; transition: background .2s ease, transform .2s ease;
+}
+.jp-header-v2 .jp-header-social a:hover { background: var(--jp-red); transform: translateY(-2px); }
+
+/* logo */
+.jp-header-v2 .jp-compact-brand { grid-column: 2; justify-self: center; display: inline-flex; flex-direction: column; align-items: center; gap: 6px; text-decoration: none; color: #fff; white-space: nowrap; }
+.jp-header-v2 .jp-compact-logo {
+  display: inline-flex; align-items: baseline; font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+  font-weight: 800; font-size: clamp(34px, 3.3vw, 48px); line-height: 1; letter-spacing: -1.2px; color: #fff;
+}
+.jp-header-v2 .jp-compact-logo > span { color: #fff; }
+.jp-header-v2 .jp-compact-logo em { font-style: normal; color: #ff2d3a; position: relative; }
+.jp-header-v2 .jp-compact-logo em::after { content: ""; position: absolute; left: 3%; right: 0; bottom: -6px; height: 4px; border-radius: 4px; background: #ff2d3a; transform: skewX(-18deg); }
+.jp-header-v2 .jp-brand-tagline { margin-top: 5px; font: 600 10px/1 "Work Sans", Arial, sans-serif; letter-spacing: 2.3px; text-transform: uppercase; color: #bdbdbd; }
+
+/* search pill */
+.jp-header-v2 .jp-topbar-search { position: relative; display: flex; align-items: center; width: clamp(200px, 20vw, 300px); }
+.jp-header-v2 .jp-topbar-search-icon { display: none; }
+.jp-header-v2 .jp-topbar-search .site-search-form { width: 100%; margin: 0; }
+.jp-header-v2 .jp-topbar-search .search-form-inner { display: flex; align-items: center; height: 40px; padding: 0; background: rgba(255, 255, 255, .14); border: 1px solid rgba(255, 255, 255, .22); border-radius: 999px; transition: background .2s, border-color .2s; }
+.jp-header-v2 .jp-topbar-search .search-form-inner:focus-within { background: rgba(255, 255, 255, .22); border-color: rgba(255, 255, 255, .5); }
+.jp-header-v2 .jp-topbar-search .search-icon { display: none; }
+.jp-header-v2 .jp-topbar-search .search-text { flex: 1 1 auto; min-width: 0; }
+.jp-header-v2 .jp-topbar-search input.field { width: 100%; height: 38px; padding: 0 6px 0 18px; border: 0; outline: 0; background: transparent; color: #fff; font: 400 14.5px/1 "Work Sans", Arial, sans-serif; box-shadow: none; }
+.jp-header-v2 .jp-topbar-search input.field::placeholder { color: rgba(255, 255, 255, .78); }
+.jp-header-v2 .jp-topbar-search .rb-search-submit { position: relative; flex: none; width: 40px; height: 38px; display: inline-flex; align-items: center; justify-content: center; }
+.jp-header-v2 .jp-topbar-search .rb-search-submit input[type="submit"] { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.jp-header-v2 .jp-topbar-search .rb-search-submit i { color: #fff; font-size: 13px; pointer-events: none; }
+.jp-header-v2 .jp-topbar-search .site-search-results { top: calc(100% + 10px); left: auto; right: 0; min-width: 340px; border-radius: 10px; box-shadow: 0 18px 40px rgba(0, 0, 0, .25); }
+
+/* ---------- menu bar ---------- */
+#site-header.jp-header-v2 #navbar-outer { position: relative; z-index: 5; margin: 0 !important; background: var(--jp-navy-2); border-top: 1px solid rgba(255, 255, 255, .1); border-bottom: 3px solid var(--jp-red); clear: both; }
+#site-header.jp-header-v2 #sticky-holder,
+#site-header.jp-header-v2 .navbar-wrap { background: transparent; box-shadow: none; border: 0; width: 100%; }
+#site-header.jp-header-v2 .navbar-inner, #site-header.jp-header-v2 .navbar-center { display: flex; align-items: stretch; justify-content: flex-start; width: 100%; }
+#site-header.jp-header-v2 #site-navigation { width: 100%; }
+#site-header.jp-header-v2 #navbar-outer .rb-container, #site-header.jp-header-v2 #navbar-outer .rb-container.edge-padding { max-width: var(--jp-container); width: 100%; margin: 0 auto; padding: 0 20px; box-sizing: border-box; }
+#site-header.jp-header-v2 #menu-main { display: flex; align-items: stretch; justify-content: space-between; flex-wrap: nowrap; width: 100%; margin: 0; padding: 0; gap: 0; list-style: none; }
+#site-header.jp-header-v2 #menu-main > li { flex: 0 0 auto; display: flex; align-items: stretch; margin: 0; }
+#site-header.jp-header-v2 #menu-main > li > a {
+  position: relative; display: flex; align-items: center; height: 52px; padding: 0 clamp(8px, 1vw, 16px);
+  color: #fff; font: 600 clamp(13.5px, 1.05vw, 15.5px)/1 "Work Sans", "Segoe UI", Arial, sans-serif; text-decoration: none; white-space: nowrap; background: transparent; transition: background .18s ease;
+}
+#site-header.jp-header-v2 #menu-main > li > a > span { display: inline-flex; align-items: center; gap: 7px; color: inherit; }
+#site-header.jp-header-v2 #menu-main > li > a::before { content: none; }
+#site-header.jp-header-v2 #menu-main > li > a::after { display: none !important; content: none !important; }
+#site-header.jp-header-v2 #menu-main > li:hover > a, #site-header.jp-header-v2 #menu-main > li:focus-within > a { color: #fff; background: rgba(255, 255, 255, .1); box-shadow: inset 0 -3px 0 var(--jp-red); }
+#site-header.jp-header-v2 #menu-main > li.menu-item-has-children > a > span::after {
+  content: ""; display: inline-block; width: 6px; height: 6px; margin: -3px 0 0 2px;
+  border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); transition: transform .2s ease;
+}
+#site-header.jp-header-v2 #menu-main > li.menu-item-has-children:hover > a > span::after { transform: rotate(225deg); margin-top: 3px; }
+
+/* Home: red slanted tab with house icon */
+#site-header.jp-header-v2 #menu-main > li.jp-home-nav > a { background: var(--jp-red); box-shadow: none; padding: 0 30px 0 18px; clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 100%, 0 100%); font-weight: 700; }
+#site-header.jp-header-v2 #menu-main > li.jp-home-nav > a:hover { background: var(--jp-red-dark); box-shadow: none; }
+#site-header.jp-header-v2 .jp-home-icon { margin-right: 2px; font-size: 1.05em; }
+
+/* dropdowns stay light and readable under the navy bar */
+#site-header.jp-header-v2 .mega-dropdown { border-top: 3px solid var(--jp-red); }
+
+/* ---------- laptops ---------- */
+@media (max-width: 1280px) {
+  .jp-header-v2 .jp-topbar-inner { gap: 14px; height: 76px; }
+  .jp-header-v2 .jp-follow-label { display: none; }
+  .jp-header-v2 .jp-topbar-sep { display: none; }
+  .jp-header-v2 .jp-topbar-search { width: clamp(170px, 18vw, 240px); }
+  #site-header.jp-header-v2 #menu-main > li > a { padding: 0 8px; font-size: 14px; }
+}
+
+/* ---------- tablet / mobile: compact search bar + the mobile header ---------- */
+@media (max-width: 1024px) {
+  #site-header.jp-header-v2 #navbar-outer .navbar-wrap { display: none !important; }
+  #site-header.jp-header-v2 #navbar-outer { background: transparent; border: 0; }
+  .jp-header-v2 .jp-topbar-inner { display: flex; height: 48px; padding: 0 12px; gap: 10px; }
+  .jp-header-v2 .jp-topbar-left, .jp-header-v2 .jp-compact-brand { display: none; }
+  .jp-header-v2 .jp-topbar-right { flex: 1 1 auto; }
+  .jp-header-v2 .jp-topbar-search { width: 100%; max-width: 460px; }
+  #site-header.jp-header-v2 #header-mobile { display: block !important; }
+}
+
+/* static pages ship a white #site-navigation background: keep the menu bar navy everywhere */
+#site-header.jp-header-v2 #site-navigation, #site-header.jp-header-v2 #site-navigation .main-menu { background: transparent !important; box-shadow: none !important; border: 0 !important; }
+
+/* Playfair Display for every logo (mobile header, footer) */
+.logo-text, .logo-texts, .logo-journo, .logo-pulse, .jp-footer-brand-logo, .jp-footer-brand-logo span { font-family: "Playfair Display", Georgia, "Times New Roman", serif !important; }

@@ -1,12 +1,3 @@
-import StaticTop from "./generated/static/StaticTop";
-import StaticFooter from "./generated/static/StaticFooter";
-
-export default function StaticShell({ children }) {
-  return (
-    <>
-      <StaticTop />
-      {children}
-      <StaticFooter />
-    </>
-  );
-}
+import Header from "./generated/Header";
+import Footer from "./generated/Footer";
+export default function StaticShell({ children }) { return <div className="site-outer"><Header />{children}<Footer /></div>; }

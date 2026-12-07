@@ -12196,7 +12196,9 @@ body.rtl {
     position: relative;
     display: block;
     overflow: clip;
-    max-width: 100%
+    max-width: 100%;
+    padding: 20px;
+    
 }
 
 .top-spacing .site-outer {

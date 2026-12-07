@@ -2,29 +2,17 @@
 import { notFound } from "next/navigation";
 import SiteShell from "@/components/SiteShell";
 import ArticleCard from "@/components/ArticleCard";
-import AdSlot from "@/components/AdSlot";
 import {
   getAuthors,
   getAuthor,
-  CATEGORY_LABELS,
-  formatDate
+  CATEGORY_LABELS
 } from "@/lib/authors";
+import { socialIcons } from "@/lib/social";
 
 export const dynamicParams = false;
 
 const ORIGIN = "https://www.journopulse.com";
 
-const SOCIAL = {
-  x: ["fa-brands fa-x-twitter", "X"],
-  linkedin: ["fa-brands fa-linkedin-in", "LinkedIn"],
-  facebook: ["fa-brands fa-facebook-f", "Facebook"],
-  instagram: ["fa-brands fa-instagram", "Instagram"],
-  youtube: ["fa-brands fa-youtube", "YouTube"],
-  threads: ["fa-brands fa-threads", "Threads"],
-  substack: ["fa-solid fa-envelope-open-text", "Substack"],
-  medium: ["fa-brands fa-medium", "Medium"],
-  website: ["fa-solid fa-globe", "Website"],
-};
 
 // Generate pages only for authors that actually exist.
 export function generateStaticParams() {
@@ -42,14 +30,13 @@ export async function generateMetadata({ params }) {
 
   if (!au) return {};
 
-  const title = `${au.name} - Author at JournoPulse`;
-  const description =
-    au.bio || `Articles by ${au.name} on JournoPulse.`;
+  const title = `${au.name}, ${au.job || "Journalist"} | JournoPulse`.slice(0, 60);
+  const topicNames = (au.topics || []).map((c) => CATEGORY_LABELS[c] || c);
+  const base = `${au.name} is ${/^[aeiou]/i.test(au.job || "") ? "an" : "a"} ${au.job || "journalist"} at JournoPulse. Read ${au.articles?.length || 0} ${au.articles?.length === 1 ? "story" : "stories"} on ${topicNames.slice(0, 4).join(", ") || "current affairs"}.`;
+  const description = (base.length >= 110 ? base : `${base} Latest reporting, analysis and context from the JournoPulse newsroom.`).slice(0, 158);
 
   const firstArticle = au.articles?.[0];
-  const image = firstArticle?.image?.src
-    ? ORIGIN + firstArticle.image.src
-    : ORIGIN + (au.avatar || "/img/illustrations/jeremy-sodergren-author.webp");
+  const image = firstArticle?.image?.src ? ORIGIN + firstArticle.image.src : (au.avatar ? ORIGIN + au.avatar : undefined);
 
   return {
     title,
@@ -123,9 +110,7 @@ export default async function AuthorPage({ params }) {
       description: au.bio || undefined,
       url: authorUrl,
 
-      image:
-        ORIGIN +
-        (au.avatar || "/img/illustrations/jeremy-sodergren-author.webp"),
+      image: au.avatar ? ORIGIN + au.avatar : undefined,
 
       sameAs: links.map(([, url]) => url),
 
@@ -139,6 +124,9 @@ export default async function AuthorPage({ params }) {
     }
   };
 
+  const icons = socialIcons(au.social);
+  const count = articles.length;
+
   return (
     <SiteShell topFooter>
       <script
@@ -148,8 +136,7 @@ export default async function AuthorPage({ params }) {
         }}
       />
 
-      <main className="site-wrap jp-author">
-
+      <main className="site-wrap jp-author jpa-page">
         <nav className="jp-crumbs" aria-label="Breadcrumb">
           <a href="/">JournoPulse</a>
           {" "}›{" "}
@@ -158,156 +145,69 @@ export default async function AuthorPage({ params }) {
           <span>{au.name}</span>
         </nav>
 
-        <section className="jp-author-card">
+        <section className="jpa-banner" aria-labelledby="jpa-name">
+          <div className="jpa-photo">
+            <img src={au.avatar} alt={au.name} width="156" height="156" />
+          </div>
 
-          <div
-            className="jp-author-cover"
-            aria-hidden="true"
-          ></div>
-
-          <div className="jp-author-top">
-
-            <img
-              className="jp-author-avatar"
-              src={
-                au.avatar ||
-                "/img/illustrations/jeremy-sodergren-author.webp"
-              }
-              alt={`Portrait of ${au.name}`}
-              width="132"
-              height="132"
-            />
-
-            <div className="jp-author-id">
-              <h1>{au.name}</h1>
-
-              <p className="jp-author-role">
-                {au.job || "Contributor"} · JournoPulse
-                {au.location ? ` · ${au.location}` : ""}
-              </p>
-            </div>
-
-            <div className="jp-author-actions">
-
-              {links.map(([k, url]) =>
-                SOCIAL[k] ? (
-                  <a
-                    key={k}
-                    className={`jp-social jp-social-${k}`}
-                    href={url}
-                    target="_blank"
-                    rel="me noopener noreferrer"
-                    aria-label={`${au.name} on ${SOCIAL[k][1]}`}
-                  >
-                    <i
-                      className={SOCIAL[k][0]}
-                      aria-hidden="true"
-                    ></i>
-
-                    <span>{SOCIAL[k][1]}</span>
-                  </a>
-                ) : null
-              )}
-
-              {au.email && (
-                <a
-                  className="jp-social"
-                  href={`mailto:${au.email}`}
-                  aria-label={`Email ${au.name}`}
-                >
-                  <i
-                    className="fa-solid fa-envelope"
-                    aria-hidden="true"
-                  ></i>
-                  <span>Email</span>
+          <div className="jpa-id">
+            <h1 id="jpa-name">
+              {au.name}
+              <span className="jpa-verified" title="JournoPulse staff author" aria-label="JournoPulse staff author">
+                <i className="fa-solid fa-check" aria-hidden="true" />
+              </span>
+            </h1>
+            <p className="jpa-role">
+              <span>{au.job || "Contributor"}</span>
+              <span className="jpa-role-sep" aria-hidden="true">|</span>
+              <span>JournoPulse</span>
+            </p>
+            <div className="jpa-social" aria-label={`${au.name} on social media`}>
+              {icons.map((s) => (
+                <a key={s.key} className={`jpa-soc jpa-soc-${s.key}`} href={s.href} target="_blank" rel="noopener noreferrer me" aria-label={`${au.name} on ${s.label}`} title={s.label}>
+                  <i className={s.icon} aria-hidden="true" />
                 </a>
-              )}
+              ))}
 
             </div>
           </div>
 
-          <p className="jp-author-bio">
-            {au.bio ||
-              `${au.name} is a contributor at JournoPulse. A full profile will be published here.`}
-          </p>
+          <p className="jpa-bio">{au.bio || `${au.name} reports for JournoPulse.`}</p>
 
-          <ul className="jp-author-stats">
+          <dl className="jpa-stats">
+            <div>
+              <dt><i className="fa-regular fa-file-lines" aria-hidden="true" /></dt>
+              <dd><strong>{count}</strong><span>{count === 1 ? "Article" : "Articles"}</span></dd>
+            </div>
+            <div>
+              <dt><i className="fa-regular fa-calendar" aria-hidden="true" /></dt>
+              <dd><strong>{au.joined || au.firstYear || "-"}</strong><span>Joined</span></dd>
+            </div>
+          </dl>
+        </section>
 
-            <li>
-              <strong>{articles.length}</strong>
-              <span>Stories</span>
-            </li>
-
-            <li>
-              <strong>{cats.length}</strong>
-              <span>Sections</span>
-            </li>
-
-            <li>
-              <strong>
-                {oldest
-                  ? formatDate(oldest).split(" ").slice(-1)[0]
-                  : "-"}
-              </strong>
-              <span>First story</span>
-            </li>
-
-            <li>
-              <strong>
-                {newest
-                  ? formatDate(newest).replace(/,? \d{4}$/, "")
-                  : "-"}
-              </strong>
-              <span>Latest story</span>
-            </li>
-
-          </ul>
-
-          <div className="jp-author-chips">
-
-            {[
-              ...new Set([
-                ...(au.beats || []),
-                ...cats.map((c) => CATEGORY_LABELS[c] || c)
-              ])
-            ].map((c) => (
-              <span key={c}>{c}</span>
-            ))}
-
+        <div className="jpa-topics">
+          <span className="jpa-topics-label">Topics</span>
+          <ul>
             {cats.map((c) => (
-              <a key={c} href={"/" + c}>
-                {CATEGORY_LABELS[c] || c} →
-              </a>
+              <li key={c}>
+                <a href={"/" + c} className={c === au.category ? "is-main" : ""}>{CATEGORY_LABELS[c] || c}</a>
+              </li>
             ))}
+          </ul>
+        </div>
 
+        <section className="more-to-read jpa-articles" aria-labelledby="jpa-latest">
+          <div className="more-to-read-head">
+            <span className="more-to-read-business">{au.name}</span>
+            <h2 id="jpa-latest" className="more-to-read-title">Latest from {au.name}</h2>
           </div>
-
-        </section>
-
-        <AdSlot slot="leaderboard" index={0} />
-
-        <section
-          className="jp-author-feed"
-          aria-labelledby="author-feed-title"
-        >
-          <h2
-            id="author-feed-title"
-            className="jp-section-title"
-          >
-            Latest from {au.name}
-          </h2>
-
-          <div className="jp-card-grid">
+          <div className="more-to-read-grid">
             {articles.map((a) => (
-              <ArticleCard
-                key={a.route}
-                a={a}
-              />
+              <ArticleCard key={a.route} a={a} />
             ))}
           </div>
-
         </section>
-
       </main>
     </SiteShell>
   );

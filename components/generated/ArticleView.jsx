@@ -1,247 +1,74 @@
-
 import ShareTop from "./ShareTop";
 import ShareLeft from "./ShareLeft";
 import { CATEGORY_LABELS } from "@/lib/categories";
 import EntryBottom from "./EntryBottom";
 import Sidebar from "./Sidebar";
-import RelatedLatest from "./RelatedLatest";
 import { sanitizeHtml } from "@/lib/contentCore.mjs";
-import { AVATAR_FALLBACK } from "@/lib/authors";
 
-function slugify(t) {
-  return t
-    .replace(/<[^>]+>/g, "")
-    .toLowerCase()
-    .replace(/&[a-z#0-9]+;/g, "")
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "");
-}
+const slugify = (value = "") => value.replace(/<[^>]+>/g, "").toLowerCase().replace(/&[a-z#0-9]+;/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 
-// Adds ids to h2 headings in the body and returns a table of contents.
 function prepareBody(rawHtml = "") {
   const html = sanitizeHtml(rawHtml);
   const toc = [];
   const used = new Set();
-
-  const out = html.replace(/<h2([^>]*)>([\s\S]*?)<\/h2>/gi, (m, attrs, inner) => {
+  const out = html.replace(/<h2([^>]*)>([\s\S]*?)<\/h2>/gi, (match, attrs, inner) => {
     const text = inner.replace(/<[^>]+>/g, "").trim();
     const existing = attrs.match(/\sid=["']([^"']+)["']/i);
-
-    if (existing) {
-      toc.push({ id: existing[1], text });
-      return m;
-    }
-
+    if (existing) { toc.push({ id: existing[1], text }); return match; }
     const base = slugify(inner) || "section";
-    let id = base;
-    let n = 2;
-
+    let id = base, n = 2;
     while (used.has(id)) id = `${base}-${n++}`;
-
-    used.add(id);
-    toc.push({ id, text });
-
+    used.add(id); toc.push({ id, text });
     return `<h2${attrs} id="${id}">${inner}</h2>`;
   });
-
   return { html: out, toc };
 }
 
 export default function ArticleView({ a }) {
-  const categoryLabel = CATEGORY_LABELS[a.category] || a.categoryName;
+  const categoryLabel = CATEGORY_LABELS[a.category] || a.categoryName || a.category;
   const { html: bodyHtml, toc } = prepareBody(a.bodyHtml);
-
-  // Author is optional.
-  const author = a.author && typeof a.author === "object" ? a.author : null;
-
+  const rawAuthor = a.author && typeof a.author === "object" ? a.author : null;
+  const author = rawAuthor && rawAuthor.slug && !rawAuthor.slug.endsWith("-desk") && !/\bdesk\b/i.test(rawAuthor.name || "") ? rawAuthor : null;
+  const isLive = /\b(live updates?|live coverage|breaking)\b/i.test(`${a.title} ${a.tagline || ""}`);
   return (
-    <>
-      <main className="site-wrap">
-        <div className="single-standard-4 is-sidebar-right sticky-sidebar">
-          <article
-            className={`post type-post status-publish format-standard has-post-thumbnail ${"category-" + a.category}`}
-            id={"post-" + a.slug}
-          >
-            <header className="single-header">
-              <div className="rb-s-container edge-padding">
-                <div className="single-header-inner">
-                  <div className="s-feat-holder">
-                    <div className="breadcrumb-absolute light-scheme">
-                      {/* Visible breadcrumb only. Schema comes from JSON-LD in data/seo.json */}
-                      <aside className="breadcrumb-wrap breadcrumb-navxt s-breadcrumb" aria-label="Breadcrumb">
-                        <div className="breadcrumb-inner">
-                          <span>
-                            <a className="home" href="/" title="journopulse">
-                              <span>Home</span>
-                            </a>
-                          </span>
-                          {" "}&gt;{" "}
-                          <span>
-                            <a className="taxonomy category" href={"/" + a.category} title={categoryLabel}>
-                              <span>{categoryLabel}</span>
-                            </a>
-                          </span>
-                          {" "}&gt;{" "}
-                          <span>
-                            <span className="post post-post current-item" aria-current="page">
-                              {a.title}
-                            </span>
-                          </span>
-                        </div>
-                      </aside>
-                    </div>
-
-                    <div
-                      className="featured-lightbox-trigger"
-                      data-attribution={a.image.attribution}
-                      data-caption={a.image.caption}
-                      data-source={a.image.source}
-                    >
-                      <img
-                        alt={a.image.alt}
-                        className="featured-img wp-post-image"
-                        decoding="async"
-                        fetchPriority="high"
-                        loading="eager"
-                        height={a.image.height}
-                        src={a.image.src}
-                        width={a.image.width}
-                      />
-                    </div>
-                  </div>
-
-                  <div className="single-header-content light-scheme">
-                    <div className="s-cats ecat-bg-4 ecat-size-big">
-                      <div className="p-categories">
-                        <a className="p-category category-id-13" href={"/" + a.category} rel="category">
-                          {categoryLabel}
-                        </a>
-                      </div>
-                    </div>
-
-                    <h1 className="s-title">{a.title}</h1>
-                    <h2 className="s-tagline">{a.tagline}</h2>
-
-                    <div className="single-meta yes-0">
-                      <div className="smeta-in">
-
-                        {author?.name && (
-                          <a
-                            aria-label={"Visit posts by " + author.name}
-                            className="meta-el meta-avatar"
-                            href={author.slug ? "/author/" + author.slug : "#"}
-                          >
-                            <img
-                              loading="lazy"
-                              decoding="async"
-                              width="150"
-                              height="150"
-                              src={author.avatar || AVATAR_FALLBACK}
-                              className="photo avatar author-avatar"
-                              alt={`${author.name}${author.job ? " - " + author.job : ""}`}
-                            />
-                          </a>
-                        )}
-
-                        <div className="meta-el meta-date">
-  <time
-    className="date published"
-    dateTime={a.published?.datetime || ""}
-  >
-    {a.published?.text || ""}
-  </time>
-</div>
-                      </div>
-
-                      <ShareTop />
-                    </div>
-                  </div>
-                </div>
-
-                <div className="feat-caption meta-text">
-                  <span className="caption-text meta-bold">
-                    {a.imageCaption || a.title}
-                  </span>
-
-                  {a.image.attribution && (
-                    <span className="caption-credit meta-text">
-                      {" "}Image: {a.image.attribution}
-                      {a.image.source && a.image.source !== a.image.attribution
-                        ? ` (${a.image.source})`
-                        : ""}
-                    </span>
-                  )}
-                </div>
-              </div>
-            </header>
-
-            <div className="rb-s-container edge-padding">
-              <div className="grid-container">
-                <div className="s-ct">
-                  <div className="s-ct-wrap has-lsl">
-                    <div className="s-ct-inner">
-                      <ShareLeft />
-
-                      <div className="e-ct-outer">
-                        {toc.length >= 3 && (
-                          <nav className="article-toc" aria-label="Table of contents">
-                            <p className="article-toc-title">In this article</p>
-                            <ol>
-                              {toc.map((t) => (
-                                <li key={t.id}>
-                                  <a href={"#" + t.id}>{t.text}</a>
-                                </li>
-                              ))}
-                            </ol>
-                          </nav>
-                        )}
-
-                        <div
-                          className="entry-content rbct clearfix is-highlight-shares"
-                          dangerouslySetInnerHTML={{ __html: bodyHtml }}
-                        />
-
-                        {Array.isArray(a.sources) && a.sources.length > 0 && (
-                          <section className="article-sources" aria-labelledby="article-sources-title">
-                            <h2 id="article-sources-title" className="article-sources-title">
-                              Sources
-                            </h2>
-                            <ul>
-                              {a.sources.map((s, i) => (
-                                <li key={i}>
-                                  {/^https?:\/\//.test(s.url || "") ? (
-                                    <a href={s.url} target="_blank" rel="noopener noreferrer">
-                                      {s.name}
-                                    </a>
-                                  ) : (
-                                    <span>{s.name}</span>
-                                  )}
-
-                                  {s.type ? (
-                                    <span className="article-source-type"> — {s.type}</span>
-                                  ) : null}
-                                </li>
-                              ))}
-                            </ul>
-                          </section>
-                        )}
-
-                        <EntryBottom />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="sidebar-wrap single-sidebar">
-                  <Sidebar />
-                </div>
+    <main className="site-wrap jp-article-page">
+      <article className={`jp-article ${"category-" + a.category}`} id={"post-" + a.slug}>
+        <nav className="jp-article-breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a><span aria-hidden="true">/</span><a href={`/${a.category}`}>{categoryLabel}</a><span aria-hidden="true">/</span><span aria-current="page">{a.title}</span>
+        </nav>
+        <header className="jp-article-header">
+          <a className="jp-article-category" href={`/${a.category}`}>{categoryLabel}</a>
+          <h1>{a.title}</h1>
+          {a.tagline ? <p className="jp-article-dek">{a.tagline}</p> : null}
+          <div className="jp-article-byline">
+            {isLive ? <span className="jp-live-badge"><span aria-hidden="true" /> LIVE UPDATES</span> : null}
+            {author?.avatar ? <img src={author.avatar} alt="" width="52" height="52" loading="lazy" decoding="async" /> : null}
+            <div className="jp-article-author-copy">
+              {author?.name ? (author.slug ? <a className="jp-article-author" href={`/author/${author.slug}`}>{author.name}</a> : <span className="jp-article-author">{author.name}</span>) : null}
+              {author?.job ? <span className="jp-article-author-role">{author.job}</span> : null}
+            </div>
+            <span className="jp-article-date"><time dateTime={a.published?.datetime || ""}>{a.published?.text || ""}</time>{a.updated?.datetime && a.updated.datetime !== a.published?.datetime ? <span> · Updated {a.updated.text}</span> : null}</span>
+            <ShareTop url={a.url} />
+          </div>
+        </header>
+        <figure className="jp-article-hero">
+          <img className="featured-img" src={a.image.src} alt={a.image.alt || a.title} width={a.image.width} height={a.image.height} fetchPriority="high" decoding="async" />
+          {(a.imageCaption || a.image.attribution) ? <figcaption>{a.imageCaption || a.image.caption || ""}{a.image.attribution ? <span> Image: {a.image.attribution}{a.image.source && a.image.source !== a.image.attribution ? ` (${a.image.source})` : ""}</span> : null}</figcaption> : null}
+        </figure>
+        <div className="jp-article-layout">
+          <div className="jp-article-main">
+            <div className="jp-article-content-wrap"><ShareLeft url={a.url} />
+              <div className="jp-article-content">
+                {toc.length >= 3 ? <nav className="jp-article-toc" aria-label="In this article"><strong>In this article</strong><ol>{toc.map((item) => <li key={item.id}><a href={`#${item.id}`}>{item.text}</a></li>)}</ol></nav> : null}
+                <div className="entry-content jp-article-body" dangerouslySetInnerHTML={{ __html: bodyHtml }} />
+                {Array.isArray(a.sources) && a.sources.length ? <section className="jp-article-sources" aria-labelledby="jp-article-sources-title"><h2 id="jp-article-sources-title">Sources and further reading</h2><ul>{a.sources.map((source, index) => <li key={index}>{/^https?:\/\//.test(source.url || "") ? <a href={source.url} target="_blank" rel="noopener noreferrer">{source.name}</a> : <span>{source.name}</span>}{source.type ? <span> — {source.type}</span> : null}</li>)}</ul></section> : null}
+                <EntryBottom />
               </div>
             </div>
-          </article>
-
-          <RelatedLatest current={a} />
+          </div>
+          <aside className="jp-article-sidebar"><Sidebar exclude={a.route} /></aside>
         </div>
-      </main>
-    </>
+      </article>
+    </main>
   );
 }

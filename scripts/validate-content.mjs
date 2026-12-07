@@ -65,6 +65,8 @@ const BAD_TOKENS =
 const STATIC_KEYS = new Set([
   "/",
   "/about",
+  "/blog-standards",
+  "/faq",
   "/advertising-policy",
   "/contact",
   "/corrections-policy",

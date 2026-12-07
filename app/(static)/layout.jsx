@@ -1,15 +1,23 @@
+import Script from "next/script";
+import HeadAssets from "@/components/HeadAssets";
+import SiteTail from "@/components/generated/SiteTail";
+
 export const metadata = {
   metadataBase: new URL("https://www.journopulse.com"),
   icons: { icon: "/img/Group8 (1).svg" },
 };
 
+const themeInit = `document.body.setAttribute('data-theme', 'default');`;
+
+const coreParams = `window.journopulseCoreParams = window.journopulseCoreParams || { ajaxurl: '', nonce: '', isLoggedIn: false };`;
+
 export default function StaticLayout({ children }) {
   return (
     <html lang="en-US">
       <head>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" />
+        <HeadAssets legacyStaticFonts />
       </head>
-      <body>{children}</body>
+      <body suppressHydrationWarning><script dangerouslySetInnerHTML={{ __html: themeInit + coreParams }} />{children}<SiteTail /><Script src="/custom.js" strategy="afterInteractive" /></body>
     </html>
   );
 }

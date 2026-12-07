@@ -1,7 +1,5 @@
 import PopularNews from "@/components/PopularNews";
-import AdSlot from "@/components/AdSlot";
 import { sanitizeHtml } from "@/lib/contentCore.mjs";
-import { AVATAR_FALLBACK } from "@/lib/authors";
 
 const slug = (s) => s.toLowerCase().replace(/<[^>]+>/g, "").replace(/&amp;/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 
@@ -30,9 +28,9 @@ export default function ProfileArticle({ a }) {
         <h1 className="jp-profile-title">{a.title}</h1>
         <p className="jp-profile-dek">{a.tagline}</p>
         <div className="jp-byline">
-          <img src={a.author.avatar || AVATAR_FALLBACK} alt="" width="44" height="44" />
+          {a.author?.avatar ? <img src={a.author.avatar} alt="" width="44" height="44" /> : null}
           <div>
-            <a href={`/author/${a.author.slug}`} rel="author">{a.author.name}</a>
+            {a.author?.name ? (a.author.slug ? <a href={`/author/${a.author.slug}`} rel="author">{a.author.name}</a> : <strong>{a.author.name}</strong>) : null}
             <span><time dateTime={a.published.datetime}>{fmt(a.published.datetime)}</time>{a.updated.datetime !== a.published.datetime && <> · Updated <time dateTime={a.updated.datetime}>{fmt(a.updated.datetime)}</time></>}</span>
           </div>
         </div>
@@ -66,7 +64,7 @@ export default function ProfileArticle({ a }) {
             </nav>
           )}
 
-          <AdSlot slot="leaderboard" index={0} />
+          
           <div className="jp-prose" dangerouslySetInnerHTML={{ __html: html }} />
 
           {a.timeline?.length > 0 && (
@@ -89,7 +87,7 @@ export default function ProfileArticle({ a }) {
 
         <aside className="jp-profile-side">
           <PopularNews exclude={a.route} />
-          <AdSlot slot="sidebar" />
+          
           {a.relatedLinks?.length > 0 && (
             <nav className="jp-related-box" aria-label="Related guides">
               <h2>Related guides</h2>

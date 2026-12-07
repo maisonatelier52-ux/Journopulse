@@ -62,14 +62,7 @@ export default function Page() {
               <p>
                 {" "}Ryan Sillers covers breaking news, politics, business, and major global developments for JournoPulse. Known for clear, fact-driven reporting, he focuses on delivering timely news and meaningful context that helps readers understand the stories shaping the world today.{" "}
               </p>
-              <a href="/author/ryan-sillers" className="jp-bio-link">
-                {" "}View full bio{" "}
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                  <path d="M5 12H19" stroke="currentColor" strokeWidth="2"></path>
-                  {" "}
-                  <path d="M13 6L19 12L13 18" stroke="currentColor" strokeWidth="2"></path>
-                </svg>
-              </a>
+
             </div>
           </div>
           <section className="jp-staff">
@@ -137,25 +130,9 @@ export default function Page() {
               </span>
             </div>
             <div className="jp-author-list">
-              <a href="#" className="jp-author-link">
-                Sarah Mitchell
-              </a>
-              {" "}
-              <a href="#" className="jp-author-link">
-                James Carter
-              </a>
-              {" "}
-              <a href="#" className="jp-author-link">
-                Emma Wilson
-              </a>
-              {" "}
-              <a href="/author/ryan-sillers" className="jp-author-link">
-                Ryan Sillers
-              </a>
-              {" "}
-              <a href="#" className="jp-author-link">
-                Olivia Parker
-              </a>
+              <a href="/author/alina-morgan" className="jp-author-link">Alina Morgan</a>
+              <a href="/author/jeremy-sodergren" className="jp-author-link">Jeremy Sodergren</a>
+              <a href="/author" className="jp-author-link">All Authors</a>
             </div>
           </section>
           <div className="last-updated">
@@ -256,19 +233,7 @@ export default function Page() {
                 <p>
                   JournoPulse delivers the latest business, technology, and global news to a growing audience, providing reliable insights and stories that matter.
                 </p>
-                <div className="social-row">
-                  <a href="#" title="Facebook">
-                    <img src="/img/icons/facebook.svg" alt="Facebook" />
-                  </a>
-                  {" "}
-                  <a href="https://x.com/journopulse_" title="Twitter / X">
-                    <img src="/img/icons/x.svg" alt="X" />
-                  </a>
-                  {" "}
-                  <a href="#" title="YouTube">
-                    <img src="/img/icons/youtube.svg" alt="YouTube" />
-                  </a>
-                </div>
+                
               </div>
             </div>
           </div>

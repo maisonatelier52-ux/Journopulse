@@ -1,0 +1,3 @@
+export default function PolicyPage({ kicker, title, intro, sections }) {
+  return <main className="site-wrap jp-policy-page"><nav className="jp-article-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>{title}</span></nav><header><span className="jp-article-category">{kicker || "JournoPulse"}</span><h1>{title}</h1><p>{intro}</p></header><div className="jp-policy-content">{sections.map((section) => <section key={section.heading}><h2>{section.heading}</h2><p>{section.body}</p>{section.items ? <ul>{section.items.map((item) => <li key={item}>{item}</li>)}</ul> : null}</section>)}</div></main>;
+}

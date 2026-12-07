@@ -1,6 +1,5 @@
 import SiteShell from "@/components/SiteShell";
 import ArticleCard from "@/components/ArticleCard";
-import AdSlot from "@/components/AdSlot";
 import { latestArticles } from "@/lib/articles";
 
 const URL = "https://www.journopulse.com/regions";
@@ -30,8 +29,7 @@ export default function RegionsPage() {
           <h1 className="jp-hub-title">News by Region</h1>
           <p className="jp-hub-intro">Pick a region to see what is happening there now.</p>
         </header>
-        <AdSlot slot="leaderboard" index={0} />
-        {REGIONS.map((r) => {
+{REGIONS.map((r) => {
           const items = latestArticles(3, r.key);
           if (!items.length) return null;
           return (

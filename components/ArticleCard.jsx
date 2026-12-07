@@ -2,6 +2,7 @@
 import { CATEGORY_LABELS, formatDate, AVATAR_FALLBACK } from "@/lib/authors";
 
 export default function ArticleCard({ a }) {
+  const author = a.author && a.author.slug && !a.author.slug.endsWith("-desk") && !/\bdesk\b/i.test(a.author.name || "") ? a.author : null;
   return (
     <article className="cat-sec-grid-layout-card">
       <div className="cat-sec-grid-layout-image-wrapper">
@@ -31,31 +32,31 @@ export default function ArticleCard({ a }) {
       <div className="cat-sec-grid-layout-meta">
         <div className="cat-sec-grid-layout-author">
 
-          {a.author?.name && (
+          {author?.name && (
             <>
-              {a.author.avatar && (
+              {author.avatar && (
                 <img
                   loading="lazy"
                   decoding="async"
                   width="150"
                   height="150"
-                  src={a.author.avatar || AVATAR_FALLBACK}
+                  src={author.avatar || AVATAR_FALLBACK}
                   className="photo avatar"
-                  alt={a.author.name}
+                  alt={author.name}
                 />
               )}
 
               <a
                 className="cat-sec-grid-layout-name"
-                href={"/author/" + a.author.slug}
+                href={"/author/" + author.slug}
               >
-                {a.author.name}
+                {author.name}
               </a>
             </>
           )}
 
           <span className="cat-sec-grid-layout-date">
-            {a.author?.name ? "| " : ""}
+            {author?.name ? "| " : ""}
             {formatDate(a)}
           </span>
 

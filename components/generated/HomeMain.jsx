@@ -26,14 +26,6 @@ export default function HomeMain() {
                             </h3>
                             <div className="p-meta has-bookmark">
                               <div className="meta-inner is-meta">
-                                <a className="meta-el meta-avatar tablet-hide mobile-hide" href="/author/ryan-sillers" rel="nofollow" aria-label="Visit posts by Ryan Sillers">
-                                  <img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/rayan-author.png" className="photo avatar" alt="" />
-                                </a>
-                                <div className="meta-el meta-author tablet-hide mobile-hide">
-                                  <a href="/politics/democrats-win-house-and-senate-2026-midterms-trump-blames-iran-war">
-                                    Ryan Sillers
-                                  </a>
-                                </div>
                                 <div className="meta-el meta-date mobile-last-meta tablet-last-meta">
                                   <time className="date published" dateTime="2026-11-06T09:00:00+00:00">
                                     November 06, 26
@@ -80,12 +72,10 @@ export default function HomeMain() {
 
                             <div className="p-meta has-bookmark">
                               <div className="meta-inner is-meta">
-                                <a className="meta-el meta-avatar tablet-hide mobile-hide" href="/author/ryan-sillers" rel="nofollow" aria-label="Visit posts by Ryan Sillers">
-                                  <img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/rayan-author.png" className="photo avatar" alt="" />
-                                </a>
+                                <a className="meta-el meta-avatar tablet-hide mobile-hide" href="/author/jeremy-sodergren" rel="nofollow" aria-label="Visit posts by Jeremy Sodergren"><img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/jeremy-sodergren-author.webp" className="photo avatar" alt="" /></a>
                                 <div className="meta-el meta-author tablet-hide mobile-hide">
-                                  <a href="/business/kremlin-claims-putin-will-travel-to-beijing-very-soon">
-                                    Ryan Sillers
+                                  <a href="/author/jeremy-sodergren">
+                                    Jeremy Sodergren
                                   </a>
                                 </div>
                                 <div className="meta-el meta-date mobile-last-meta tablet-last-meta">
@@ -121,14 +111,6 @@ export default function HomeMain() {
                             </h3>
                             <div className="p-meta has-bookmark">
                               <div className="meta-inner is-meta">
-                                <a className="meta-el meta-avatar tablet-hide mobile-hide" href="/author/ryan-sillers" rel="nofollow" aria-label="Visit posts by Ryan Sillers">
-                                  <img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/rayan-author.png" className="photo avatar" alt="" />
-                                </a>
-                                <div className="meta-el meta-author tablet-hide mobile-hide">
-                                  <a href="/politics/trump-republicans-communist-attacks-democrats-midterms">
-                                    Ryan Sillers
-                                  </a>
-                                </div>
                                 <div className="meta-el meta-date mobile-last-meta tablet-last-meta">
                                   <time className="date published" dateTime="2021-08-28T09:00:40+00:00">
                                     NOVEMBER 15, 26
@@ -171,14 +153,6 @@ export default function HomeMain() {
                             </h3>
                             <div className="p-meta has-bookmark">
                               <div className="meta-inner is-meta">
-                                <a className="meta-el meta-avatar tablet-hide mobile-hide" href="/author/ryan-sillers" rel="nofollow" aria-label="Visit posts by Ryan Sillers">
-                                  <img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/rayan-author.png" className="photo avatar" alt="" />
-                                </a>
-                                <div className="meta-el meta-author tablet-hide mobile-hide">
-                                  <a href="/author/ryan-sillers">
-                                    Ryan Sillers
-                                  </a>
-                                </div>
                                 <div className="meta-el meta-date mobile-last-meta tablet-last-meta">
                                   <time
   className="date published"
@@ -271,28 +245,7 @@ export default function HomeMain() {
                       </div>
                     </div>
                   </div>
-                  <div className="elementor-element elementor-element-b6642e4 btn-inline elementor-widget elementor-widget-journopulse-banner" data-id="b6642e4" data-element_type="widget" data-widget_type="journopulse-banner.default">
-                    <div className="elementor-widget-container">
-                      <div className="w-banner">
-                        <div className="banner-bg cs">
-<img
-  loading="lazy"
-  style={{ objectFit: "contain" }}
-  decoding="async"
-  src="/img/ads/ch.webp"
-  alt="banner"
-  width="800"
-  height="400"
-/>                        </div>
-                        <div className="w-banner-content">
-                          <div className="content-inner">
-                            <h5 className="w-banner-title h2"></h5>
-                            <div className="w-banner-desc element-desc"></div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
+                  
                   <div className="elementor-element elementor-element-2511861 elementor-widget elementor-widget-journopulse-list-small-2" data-id="2511861" data-element_type="widget" data-widget_type="journopulse-list-small-2.default">
                     <div className="elementor-widget-container">
                       <div id="uid_2511861" className="block-wrap block-small block-list block-list-small-2 rb-columns rb-col-1 rb-tcol-2 rb-mcol-1 is-gap-custom p-middle ecat-text is-feat-left meta-s-default">
@@ -382,19 +335,7 @@ export default function HomeMain() {
 </a>
 
                               </h6>
-                              <div className="sponsor-meta meta-text sponsor-logo">
-                                <div className="sponsor-inner">
-                                  <a className="sponsor-link" href="http://1.envato.market/6bEx7Q" target="_blank" rel="noopener nofollow" aria-label="Tech Bird">
-                                    <div className="sponlogo-wrap meta-bold">
-                                      <img loading="lazy" decoding="async" className="sponsor-brand-logo" data-mode="default" src="/img/ads/sponsor-logo.webp" width="212" height="52" alt="Tech Bird" />
-                                      <img loading="lazy" decoding="async" className="sponsor-brand-logo" data-mode="dark" src="/img/ads/sponsor-logo.webp" width="212" height="52" alt="Tech Bird" />
-                                    </div>
-                                  </a>
-                                </div>
-                                <span className="rb-bookmark bookmark-trigger" data-pid="155">
-                                  <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                </span>
-                              </div>
+                              
                             </div>
                           </div>
                           <div className="p-wrap p-small p-list-small-2" data-pid="143">
@@ -551,14 +492,6 @@ export default function HomeMain() {
 </p>
                             <div className="p-meta has-bookmark">
                               <div className="meta-inner is-meta">
-                                <a className="meta-el meta-avatar" href="/author" rel="nofollow" aria-label="Visit posts by Ryan Sillers">
-                                  <img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/rayan-author.png" className="photo avatar" alt="" />
-                                </a>
-                                <div className="meta-el meta-author">
-                                  <a href="#">
-                                    Ryan Sillers
-                                  </a>
-                                </div>
                                 <div className="meta-el meta-date">
 <time
   className="date published"
@@ -621,8 +554,8 @@ export default function HomeMain() {
                               <div className="p-meta has-bookmark">
                                 <div className="meta-inner is-meta">
                                   <div className="meta-el meta-author">
-                                    <a href="/author">
-                                      Ryan Sillers
+                                    <a href="/author/jeremy-sodergren">
+                                      Jeremy Sodergren
                                     </a>
                                   </div>
                                   <div className="meta-el meta-date">
@@ -673,8 +606,8 @@ export default function HomeMain() {
                               <div className="p-meta has-bookmark">
                                 <div className="meta-inner is-meta">
                                   <div className="meta-el meta-author">
-                                    <a href="/author">
-                                      Ryan Sillers
+                                    <a href="/author/jeremy-sodergren">
+                                      Jeremy Sodergren
                                     </a>
                                   </div>
                                   <div className="meta-el meta-date">
@@ -711,11 +644,6 @@ export default function HomeMain() {
                               </h3>
                               <div className="p-meta has-bookmark">
                                 <div className="meta-inner is-meta">
-                                  <div className="meta-el meta-author">
-                                    <a href="/author">
-                                      Ryan Sillers
-                                    </a>
-                                  </div>
                                   <div className="meta-el meta-date">
                                     <time className="date published" dateTime="2021-09-09T08:17:00+00:00">
                                       July 21, 26
@@ -765,11 +693,6 @@ export default function HomeMain() {
                               </h3>
                               <div className="p-meta has-bookmark">
                                 <div className="meta-inner is-meta">
-                                  <div className="meta-el meta-author">
-                                    <a href="/author">
-                                      Ryan Sillers
-                                    </a>
-                                  </div>
                                   <div className="meta-el meta-date">
 <time className="date published" dateTime="2026-11-10T12:25:00+00:00">
   Nov 10, 26
@@ -802,8 +725,8 @@ export default function HomeMain() {
                               <div className="p-meta has-bookmark">
                                 <div className="meta-inner is-meta">
                                   <div className="meta-el meta-author">
-                                    <a href="/author">
-                                      Ryan Sillers
+                                    <a href="/author/jeremy-sodergren">
+                                      Jeremy Sodergren
                                     </a>
                                   </div>
                                   <div className="meta-el meta-date">
@@ -838,11 +761,6 @@ export default function HomeMain() {
                               </h3>
                               <div className="p-meta has-bookmark">
                                 <div className="meta-inner is-meta">
-                                  <div className="meta-el meta-author">
-                                    <a href="/author">
-                                      Ryan Sillers
-                                    </a>
-                                  </div>
                                   <div className="meta-el meta-date">
                                     <time className="date published" dateTime="2021-09-05T12:33:06+00:00">
                                       Feb 24, 26
@@ -1220,24 +1138,7 @@ Climate activist Greta Thunberg urges world leaders to put people and
   {"Nvidia Leaves the AI Trade Hanging in Purgatory"}
 </a>
                             </h6>
-                            <div className="sponsor-meta meta-text sponsor-logo">
-                              <div className="sponsor-inner">
-                                <a className="sponsor-link" href="http://1.envato.market/6bEx7Q" target="_blank" rel="noopener nofollow" aria-label="Ororin">
-                                  <div className="sponlogo-wrap meta-bold">
-                                    <div className="meta-el meta-date mobile-last-meta">
-
-<time className="date published" dateTime="2026-11-18T14:03:00+00:00">
-  Nov 18, 26
-</time>
-                                    </div>
-                                    <img loading="lazy" decoding="async" className="sponsor-brand-logo" data-mode="dark" src="/img/ads/sponsor-logo.webp" width="168" height="52" alt="Ororin" />
-                                  </div>
-                                </a>
-                              </div>
-                              <span className="rb-bookmark bookmark-trigger" data-pid="222">
-                                <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                              </span>
-                            </div>
+                            
                           </div>
                           <div className="p-wrap p-grid p-grid-1" data-pid="237">
                             <div className="feat-holder">
@@ -1314,18 +1215,7 @@ Climate activist Greta Thunberg urges world leaders to put people and
                       </div>
                     </div>
                   </div>
-                  <div className="elementor-element elementor-element-af3d51e elementor-widget elementor-widget-journopulse-ad-image" data-id="af3d51e" data-element_type="widget" data-widget_type="journopulse-ad-image.default">
-                    <div className="elementor-widget-container">
-                      <div className="ad-wrap ad-image-wrap">
-                        <span className="ad-description is-meta">
-                          - Advertisement -
-                        </span>
-                        <div className="ad-image">
-                          <img loading="lazy" decoding="async" src="/img/ads/festive.png" alt="Advertisement illustration" width="728" height="90" />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
+                  
                 </div>
               </div>
             </div>
@@ -1442,16 +1332,7 @@ Climate activist Greta Thunberg urges world leaders to put people and
                                     <h6 className="entry-title">
                                       <a className="p-url" href="/us/asset-recovery-strategies-financial-institutions" rel="bookmark">{"Retail investors are not the only ones leaving the most damaged funds in private credit."}</a>
                                     </h6>
-                                    <div className="sponsor-meta meta-text sponsor-logo">
-                                      <div className="sponsor-inner">
-                                        <a className="sponsor-link" href="http://1.envato.market/6bEx7Q" target="_blank" rel="noopener nofollow" aria-label="Bstore">
-                                          <div className="sponlogo-wrap meta-bold"></div>
-                                        </a>
-                                      </div>
-                                      <span className="rb-bookmark bookmark-trigger" data-pid="112">
-                                        <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                      </span>
-                                    </div>
+                                    
                                   </div>
                                   <div className="p-wrap p-grid p-grid-1" data-pid="1015">
                                     <div className="feat-holder">
@@ -1602,20 +1483,12 @@ Climate activist Greta Thunberg urges world leaders to put people and
                                           </h4>
                                           <div className="p-meta has-bookmark">
                                             <div className="meta-inner is-meta">
-                                              <a className="meta-el meta-avatar" href="/author" rel="nofollow" aria-label="Visit posts by Ryan Sillers">
-                                                <img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/rayan-author.png" className="photo avatar" alt="" />
-                                              </a>
-                                              <div className="meta-el meta-author">
-                                                <a href="/author">
-                                                  Ryan Sillers
-                                                </a>
-                                              </div>
                                               <div className="meta-el meta-date">
                                                 <time className="date published" dateTime="2026-03-19T14:03:00+00:00">Mar 19, 26</time>
                                               </div>
                                             </div>
                                             <span className="rb-bookmark bookmark-trigger" data-pid="14">
-                                              <img width="50" height="50" src="/img/illustrations/rayan-author.png" alt="bookmark-ribbon--v1" />
+                                              <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
                                             </span>
                                           </div>
                                         </div>
@@ -1658,12 +1531,10 @@ Climate activist Greta Thunberg urges world leaders to put people and
                                           </h4>
                                           <div className="p-meta has-bookmark">
                                             <div className="meta-inner is-meta">
-                                              <a className="meta-el meta-avatar" href="/author/ryan-sillers" rel="nofollow" aria-label="Visit posts by Ryan Sillers">
-                                                <img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/rayan-author.png" className="photo avatar" alt="" />
-                                              </a>
+                                              <a className="meta-el meta-avatar tablet-hide mobile-hide" href="/author/jeremy-sodergren" rel="nofollow" aria-label="Visit posts by Jeremy Sodergren"><img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/jeremy-sodergren-author.webp" className="photo avatar" alt="" /></a>
                                               <div className="meta-el meta-author">
-                                                <a href="/author">
-                                                  Ryan Sillers
+                                                <a href="/author/jeremy-sodergren">
+                                                  Jeremy Sodergren
                                                 </a>
                                               </div>
                                               <div className="meta-el meta-date">
@@ -1698,14 +1569,6 @@ Climate activist Greta Thunberg urges world leaders to put people and
                                           </h4>
                                           <div className="p-meta has-bookmark">
                                             <div className="meta-inner is-meta">
-                                              <a className="meta-el meta-avatar" href="/author/ryan-sillers" rel="nofollow" aria-label="Visit posts by Ryan Sillers">
-                                                <img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/rayan-author.png" className="photo avatar" alt="" />
-                                              </a>
-                                              <div className="meta-el meta-author">
-                                                <a href="/author">
-                                                  Ryan Sillers
-                                                </a>
-                                              </div>
                                               <div className="meta-el meta-date">
                                                 <time className="date published" dateTime="2021-08-11T10:20:12+00:00">
                                                   June 04, 26
@@ -1736,14 +1599,6 @@ Climate activist Greta Thunberg urges world leaders to put people and
                                           </h4>
                                           <div className="p-meta has-bookmark">
                                             <div className="meta-inner is-meta">
-                                              <a className="meta-el meta-avatar" href="/author/ryan-sillers" rel="nofollow" aria-label="Visit posts by Ryan Sillers">
-                                                <img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/rayan-author.png" className="photo avatar" alt="" />
-                                              </a>
-                                              <div className="meta-el meta-author">
-                                                <a href="/author">
-                                                  Ryan Sillers
-                                                </a>
-                                              </div>
                                               <div className="meta-el meta-date">
                                                 <time className="date published" dateTime="2021-08-28T01:30:46+00:00">
                                                   August 03, 26
@@ -1815,14 +1670,6 @@ Climate activist Greta Thunberg urges world leaders to put people and
                                 </p>
                                 <div className="p-meta has-bookmark">
                                   <div className="meta-inner is-meta">
-                                    <a className="meta-el meta-avatar" href="/author/ryan-sillers" rel="nofollow" aria-label="Visit posts by Ryan Sillers">
-                                      <img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/rayan-author.png" className="photo avatar" alt="" />
-                                    </a>
-                                    <div className="meta-el meta-author">
-                                      <a href="/author">
-                                        Ryan Sillers
-                                      </a>
-                                    </div>
                                     <div className="meta-el meta-date">
                                       <time className="date published" dateTime="2026-03-19T14:03:00+00:00">Mar 19, 26</time>
                                     </div>
@@ -1860,14 +1707,6 @@ Climate activist Greta Thunberg urges world leaders to put people and
                                 </p>
                                 <div className="p-meta has-bookmark">
                                   <div className="meta-inner is-meta">
-                                    <a className="meta-el meta-avatar" href="/author/ryan-sillers" rel="nofollow" aria-label="Visit posts by Ryan Sillers">
-                                      <img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/rayan-author.png" className="photo avatar" alt="" />
-                                    </a>
-                                    <div className="meta-el meta-author">
-                                      <a href="/author">
-                                        Ryan Sillers
-                                      </a>
-                                    </div>
                                     <div className="meta-el meta-date">
                                       <time className="date published" dateTime="2021-08-27T09:41:45+00:00">
                                         Feb 26, 26
@@ -1905,14 +1744,6 @@ Climate activist Greta Thunberg urges world leaders to put people and
                                 </p>
                                 <div className="p-meta has-bookmark">
                                   <div className="meta-inner is-meta">
-                                    <a className="meta-el meta-avatar" href="/author/ryan-sillers" rel="nofollow" aria-label="Visit posts by Ryan Sillers">
-                                      <img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/rayan-author.png" className="photo avatar" alt="" />
-                                    </a>
-                                    <div className="meta-el meta-author">
-                                      <a href="/author">
-                                        Ryan Sillers
-                                      </a>
-                                    </div>
                                     <div className="meta-el meta-date">
                                       <time className="date published" dateTime="2026-03-09T14:03:00+00:00">Mar 09, 26</time>
                                     </div>
@@ -1948,14 +1779,6 @@ Climate activist Greta Thunberg urges world leaders to put people and
                                 </p>
                                 <div className="p-meta has-bookmark">
                                   <div className="meta-inner is-meta">
-                                    <a className="meta-el meta-avatar" href="/author/ryan-sillers" rel="nofollow" aria-label="Visit posts by Ryan Sillers">
-                                      <img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/rayan-author.png" className="photo avatar" alt="" />
-                                    </a>
-                                    <div className="meta-el meta-author">
-                                      <a href="/author">
-                                        Ryan Sillers
-                                      </a>
-                                    </div>
                                     <div className="meta-el meta-date">
                                       <time className="date published" dateTime="2026-03-04T14:03:00+00:00">Mar 04, 26</time>
                                     </div>
@@ -1991,14 +1814,6 @@ Climate activist Greta Thunberg urges world leaders to put people and
                                 </p>
                                 <div className="p-meta has-bookmark">
                                   <div className="meta-inner is-meta">
-                                    <a className="meta-el meta-avatar" href="/author/ryan-sillers" rel="nofollow" aria-label="Visit posts by Ryan Sillers">
-                                      <img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/rayan-author.png" className="photo avatar" alt="" />
-                                    </a>
-                                    <div className="meta-el meta-author">
-                                      <a href="/author">
-                                        Ryan Sillers
-                                      </a>
-                                    </div>
                                     <div className="meta-el meta-date">
                                       <time className="date published" dateTime="2026-03-04T14:03:00+00:00">Mar 04, 26</time>
                                     </div>
@@ -2034,14 +1849,6 @@ Climate activist Greta Thunberg urges world leaders to put people and
                                 </p>
                                 <div className="p-meta has-bookmark">
                                   <div className="meta-inner is-meta">
-                                    <a className="meta-el meta-avatar" href="/author/ryan-sillers" rel="nofollow" aria-label="Visit posts by Ryan Sillers">
-                                      <img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/rayan-author.png" className="photo avatar" alt="" />
-                                    </a>
-                                    <div className="meta-el meta-author">
-                                      <a href="/author">
-                                        Ryan Sillers
-                                      </a>
-                                    </div>
                                     <div className="meta-el meta-date">
                                       <time className="date published" dateTime="2026-03-04T14:03:00+00:00">Mar 04, 26</time>
                                     </div>

@@ -1,5 +1,4 @@
 import ArticleCard from "@/components/ArticleCard";
-import AdSlot from "@/components/AdSlot";
 import PopularNews from "@/components/PopularNews";
 import { allArticles } from "@/lib/articles";
 import { HUBS, CATEGORY_LABELS } from "@/lib/categoryRegistry.mjs";
@@ -26,8 +25,7 @@ export default function HubPage({ hub }) {
           {siblings.map(([k, v]) => <a key={k} href={"/" + k}>{v.label}</a>)}
         </p>
       </header>
-      <AdSlot slot="leaderboard" index={1} />
-      <div className="jp-hub-grid">
+<div className="jp-hub-grid">
         <section aria-labelledby="hub-latest">
           <h2 id="hub-latest" className="jp-section-title">{h.grid}</h2>
           <div className="jp-card-grid">
@@ -44,8 +42,7 @@ export default function HubPage({ hub }) {
         </section>
         <aside className="jp-hub-side">
           <PopularNews />
-          <AdSlot slot="sidebar" />
-        </aside>
+</aside>
       </div>
     </main>
   );

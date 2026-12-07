@@ -1,0 +1,16 @@
+JournoPulse update notes
+
+1. Removed the Correspondents item from the main desktop navigation. The /correspondents page remains available.
+2. Added a compact "Meet Our Correspondents" section to the homepage index, using real author records from the project data.
+3. Author cards link to their author pages and only show social icons when valid social URLs are configured.
+4. Reworked desktop header alignment so the date/social area, JournoPulse logo, and search/subscribe controls occupy balanced columns.
+5. Added responsive adjustments for narrower desktop, tablet, and mobile layouts.
+
+Updated files:
+- app/(site)/page.jsx
+- components/HomepageCorrespondents.jsx (new)
+- components/generated/Header.jsx
+- public/jp-header.css
+- public/extras.css
+
+After extracting, run your normal dependency install and production build commands before deployment.

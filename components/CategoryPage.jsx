@@ -3,6 +3,8 @@ import ArticleCard from "@/components/ArticleCard";
 import { allArticles, articlesByCategory } from "@/lib/articles";
 import { CATEGORY_LABELS, CATEGORY_META } from "@/lib/categories";
 import { formatDate } from "@/lib/authors";
+import { MostCommented } from "@/components/EditorialSections";
+import { isIndexable } from "@/lib/contentCore.mjs";
 
 const bg = (src, shade) => ({
   backgroundImage: `${shade ? "linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4)), " : ""}url('${src}')`,
@@ -10,9 +12,9 @@ const bg = (src, shade) => ({
 
 // Safely display author and publication date.
 const articleMeta = (article) => {
-  const authorName = article.author?.name;
+  const candidate = article.author;
+  const authorName = candidate?.slug && !candidate.slug.endsWith("-desk") && !/\bdesk\b/i.test(candidate.name || "") ? candidate.name : "";
   const date = formatDate(article);
-
   return [authorName, date].filter(Boolean).join(" | ");
 };
 
@@ -31,8 +33,9 @@ export default function CategoryPage({ category }) {
     : allArticles.filter((a) => a.category !== category).slice(0, 3);
 
   return (
-    <>
-      <div className={`cate-sec-long-time-container ${category === "pr" ? "pr-category-page" : ""}`}>
+    <div className="jp-category-layout">
+      <div className="jp-category-main">
+     <div className={`cate-sec-long-time-container ${category === "pr" ? "pr-category-page" : ""}`}>
         <header className="cate-sec-long-time-header">
           <div className="cate-sec-long-time-header-content">
             <div className="cate-sec-long-time-breadcrumb">
@@ -128,19 +131,9 @@ export default function CategoryPage({ category }) {
           </div>
         )}
 
-        <div className="cate-sec-long-time-ad-label">
-          - Advertisement -
-        </div>
+        
 
-        <div className="cate-sec-long-time-banner cate-sec-long-time-banner-img">
-          <img
-            src="/img/ads/category-banner.webp"
-            alt="Advertisement illustration"
-            width="1200"
-            height="150"
-            loading="lazy"
-          />
-        </div>
+        
       </div>
 
       <section className="cat-sec-grid-layout-section">
@@ -158,6 +151,15 @@ export default function CategoryPage({ category }) {
           ))}
         </div>
       </section>
-    </>
+
+      <section className="jp-category-more-news">
+        <div className="jp-category-section-heading"><span>MORE FROM THE NEWSROOM</span><h2>More News</h2></div>
+        <div className="jp-category-more-grid">
+          {allArticles.filter((a) => isIndexable(a) && a.category !== category).slice(0, 4).map((a) => <ArticleCard key={a.route} a={a} />)}
+        </div>
+      </section>
+      </div>
+      <aside className="jp-category-discussion" aria-label="Most commented stories"><MostCommented /></aside>
+    </div>
   );
 }

@@ -1,0 +1,40 @@
+{
+ "slug": "wall-street-falls-ai-stocks-slide-weak-jobs-report-weekly-gains-erased",
+ "category": "business",
+ "title": "Wall Street Falls as AI Stocks Slide and a Weak Jobs Report Erases the Week's Gains",
+ "tagline": "The S&P 500 dropped 1.5% on Friday as Nvidia and other artificial intelligence names sank, even though most stocks in the index advanced.",
+ "image": {
+  "src": "/img/illustrations/wall-street-ai-selloff-weak-jobs-report-december-2026.webp",
+  "alt": "Abstract illustration of falling candlestick charts representing the December 4 Wall Street selloff",
+  "format": "webp",
+  "attribution": "JournoPulse editorial illustration",
+  "caption": "Technology shares led Friday's decline on Wall Street."
+ },
+ "published": {
+  "text": "Published: December 6, 2026",
+  "datetime": "2026-12-06T09:15:00-05:00"
+ },
+ "updated": {
+  "text": "Last updated: December 6, 2026",
+  "datetime": "2026-12-06T09:15:00-05:00"
+ },
+ "bodyHtml": "<p>US stocks ended Friday sharply lower as heavy selling in artificial intelligence companies wiped out Wall Street's gains for the week, even though advancing stocks outnumbered decliners across the broader market.</p><h2>How the indexes finished</h2><p>The S&P 500 fell 1.5% to 7,297.07. The Dow Jones Industrial Average lost 396 points, or 0.8%, to close at 50,760.79, and the Nasdaq composite slid 2.4% to 24,187, according to the Associated Press. The market's largest technology stocks carry outsized weight in the indexes, which is why a handful of big names could pull the S&P 500 down while most of its members rose.</p><h2>What drove the selloff</h2><p>Investors were weighing fresh doubts about the AI industry. The Wall Street Journal reported that OpenAI, the maker of ChatGPT, was falling behind internal fourth-quarter revenue targets, adding to concern about how quickly heavy AI spending will pay off. Reuters reported that Nvidia fell sharply after a report that the chipmaker could delay its quarterly filing, and that information technology was the weakest sector in the S&P 500.</p><p>Nvidia has also been under political pressure in Washington this week, with lawmakers questioning chief executive Jensen Huang over whether advanced chips were diverted to China. Technology stocks overseas also struggled: Japan's Nikkei 225 fell 2.7% and South Korea's Kospi dropped 5%.</p><h2>Jobs report adds to the unease</h2><p>The government's November employment report surprised investors. Reuters said the US economy unexpectedly lost jobs last month, although the unemployment rate fell to 4.0%, suggesting the labour market was not deteriorating rapidly. Treasury yields eased after the data, and oil prices also declined. Outside technology, stocks reacted to both the upside and downside of the report.</p><h2>The bigger picture</h2><p>Even after Friday's decline, the S&P 500 is up almost 7% so far in 2026, according to Reuters, despite a steep November drop tied to worries about Nvidia and other AI companies. The market now looks ahead to the Federal Reserve's next meeting, with weaker hiring data easing expectations of further interest-rate increases.</p><p><em>Sources: Associated Press, December 4, 2026; Reuters, December 4, 2026. Index figures are Friday closing levels as reported by AP and Reuters. This article is news reporting, not investment advice.</em></p>",
+ "sources": [
+  {
+   "name": "Associated Press",
+   "url": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/",
+   "type": "news"
+  },
+  {
+   "name": "Reuters",
+   "url": "https://www.business-standard.com/markets/news/wall-street-sinks-as-nvidia-plunges-7-5-on-delayed-filing-report-126120600072_1.html",
+   "type": "news"
+  }
+ ],
+ "author": {
+  "name": "Ryan Sillers",
+  "job": "Senior News Author",
+  "avatar": "/img/illustrations/rayan-author.png",
+  "slug": "ryan-sillers"
+ }
+}

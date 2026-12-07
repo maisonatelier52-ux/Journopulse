@@ -1,42 +1,21 @@
-export default function ShareLeft() {
+"use client";
+
+export default function ShareLeft({ url = "https://www.journopulse.com" }) {
+  const shareUrl = url || "https://www.journopulse.com";
+  const encoded = encodeURIComponent(shareUrl);
+  const shareInstagram = async () => {
+    try {
+      if (navigator.share) await navigator.share({ title: document.title, url: shareUrl });
+      else if (navigator.clipboard) { await navigator.clipboard.writeText(shareUrl); window.alert("Article link copied. You can share it on Instagram."); }
+      else window.open("https://www.instagram.com/", "_blank", "noopener,noreferrer");
+    } catch (e) { /* User cancelled the native share sheet. */ }
+  };
   return (
-    <>
-      <div className="l-shared-sec-outer show-mobile">
-        <div className="l-shared-sec">
-          <div className="l-shared-header meta-text">
-            <i aria-hidden="true" className="rbi">
-              <img width="15" height="15" src="/img/icons/share.svg" alt="share-3" />
-            </i>
-            <span className="share-label">
-              SHARE
-            </span>
-          </div>
-          <div className="l-shared-items effect-fadeout is-color">
-            <a aria-label="Share on Facebook" className="share-action share-trigger icon-facebook" data-gravity="w" data-title="Facebook" href="/bancredito/bancredito-bsa-fine-2023" rel="nofollow noopener">
-              <i aria-hidden="true" className="rbi">
-                <img width="25" height="25" src="/img/icons/facebook-color.svg" alt="facebook-new" />
-              </i>
-            </a>
-            {" "}
-            <a href="https://www.instagram.com/journopulse/" target="_blank" rel="noopener noreferrer" aria-label="Share on Instagram">
-  <img
-    width="24"
-    height="24"
-    src="/img/icons/instagram.png"
-    alt="Instagram"
-  />
-</a> 
-            {" "}
-            <a aria-label="Email" className="share-action icon-email" data-gravity="w" data-title="twitter" href="https://x.com/journopulse_" rel="nofollow">
-              <i aria-hidden="true" className="rbi">
-                <img width="25" height="25" src="/img/icons/x.svg" alt="twitterx--v2" />
-              </i>
-            </a>
-            {" "}
-            
-          </div>
-        </div>
-      </div>
-    </>
+    <div className="jp-share-rail" aria-label="Share article">
+      <span>Share</span>
+      <a href={`https://www.facebook.com/sharer/sharer.php?u=${encoded}`} target="_blank" rel="noopener noreferrer" aria-label="Share on Facebook"><i className="fa-brands fa-facebook-f" aria-hidden="true" /></a>
+      <button type="button" onClick={shareInstagram} aria-label="Share on Instagram"><i className="fa-brands fa-instagram" aria-hidden="true" /></button>
+      <a href={`https://twitter.com/intent/tweet?url=${encoded}`} target="_blank" rel="noopener noreferrer" aria-label="Share on X"><i className="fa-brands fa-x-twitter" aria-hidden="true" /></a>
+    </div>
   );
 }

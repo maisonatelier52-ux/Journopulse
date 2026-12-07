@@ -1,0 +1,17 @@
+{
+  "_help": "JournoPulse's own social accounts, used in the header, footer and as the fallback icon link on author pages. Replace each value with the full https:// URL of the real JournoPulse profile. Until you do, the icons link to the network's home page.",
+  "site": {
+    "facebook": "",
+    "x": "",
+    "linkedin": "",
+    "instagram": "",
+    "youtube": ""
+  },
+  "fallback": {
+    "facebook": "https://www.facebook.com/",
+    "x": "https://x.com/",
+    "linkedin": "https://www.linkedin.com/",
+    "instagram": "https://www.instagram.com/",
+    "youtube": "https://www.youtube.com/"
+  }
+}

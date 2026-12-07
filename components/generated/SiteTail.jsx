@@ -17,20 +17,6 @@ export default function SiteTail() {
 			<i class="follow-icon rbi rbi-plus" data-title=""></i>
 			<i class="followed-icon rbi rbi-bookmark-fill" data-title=""></i>
 		` }} />
-      <script type="text/template" id="bookmark-notification-template" dangerouslySetInnerHTML={{ __html: `
-				<div class="bookmark-notification-inner {{classes}}">
-					<div class="bookmark-featured">{{image}}</div>
-					<div class="bookmark-inner">
-						<span class="bookmark-title h5">{{title}}</span><span class="bookmark-desc">{{description}}</span>
-					</div>
-				</div>
-			` }} />
-      <script type="text/template" id="follow-notification-template" dangerouslySetInnerHTML={{ __html: `
-				<div class="follow-info bookmark-notification-inner {{classes}}">
-					<span class="follow-desc"><span>{{description}}</span><strong>{{name}}</strong></span>
-				</div>
-			` }} />
-      <aside className="bookmark-notification" id="bookmark-notification"></aside>
       <div className="rb-user-popup-form mfp-animation mfp-hide" id="rb-user-popup-form">
         <div className="logo-popup-outer">
           <div className="logo-popup">

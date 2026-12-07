@@ -1,106 +1,34 @@
 import SearchForm from "@/components/SearchForm";
+import HeaderDate from "@/components/HeaderDate";
+import { socialIcons } from "@/lib/social";
  export default function Header() {
   return (
     <>
-      <header id="site-header" className="header-wrap rb-section header-5 header-fw style-tb-shadow-border has-quick-menu">
-      <div className="logo-wrap site-branding">
-  <a href="/" className="logo text-logo" title="JournoPulse">
-    <span className="logo-text">
-      <span className="logo-journo">Journo</span>
-      <span className="logo-pulse">Pulse</span>
-    </span>
-   
-  </a>
-</div>
-        <div className="header-social-list wnav-holder">
-          <a className="social-link-facebook" aria-label="facebook" href="https://www.facebook.com/profile.php?id=61595653394976" rel="noopener nofollow" target="_blank">
-            <img width="18" height="24" src="/img/icons/facebook.png" alt="facebook" style={{filter: "brightness(0)"}} />
-          </a>
-          {" "}
-          <a className="social-link-twitter" aria-label="X" data-title="X" href="https://x.com/journopulse_" target="_blank" rel="noopener nofollow">
-            <img width="18" height="24" src="/img/icons/x.svg" alt="twitterx--v2" />
-          </a>
-          {" "}
-          <a className="social-link-youtube" aria-label="instagram" data-title="instagram" href="https://www.instagram.com/journopulse" target="_blank" rel="noopener nofollow">
-            <img width="18" height="28" src="/img/icons/insta.png" alt="instagram" style={{filter: "brightness(0)"}} />
-          </a>
-        </div>
-        <div className="logo-sec-right">
-          <div className="navbar-right">
-            <div className="wnav-holder header-dropdown-outer">
-              <div className="dropdown-trigger notification-icon notification-trigger">
-                <span className="notification-icon-inner" data-title="Notification">
-                  <span className="notification-icon-holder">
-                    <span>
-                      <img width="24" height="24" src="/img/icons/bell.svg" alt="bell" />
-                    </span>
-                    {" "}
-                    <span className="notification-info"></span>
-                  </span>
-                </span>
-              </div>
-              <div className="header-dropdown notification-dropdown">
-                <div className="notification-popup">
-                  <div className="notification-header">
-                    <span className="h4">
-                      Notification
-                    </span>
-                    {" "}
-                    <a className="notification-url meta-text" href="#">
-                      Show More{" "}
-                      <i className="rbi rbi-cright" aria-hidden="true"></i>
-                    </a>
-                  </div>
-                  <div className="notification-content">
-                    <div className="scroll-holder">
-                      <div className="rb-notification ecat-l-dot is-feat-right" data-interval="15"></div>
-                    </div>
-                  </div>
-                </div>
+      <header id="site-header" className="header-wrap rb-section header-5 header-fw style-tb-shadow-border has-quick-menu jp-header jp-header-v2">
+        <div className="jp-topbar">
+          <div className="jp-topbar-inner">
+            <div className="jp-topbar-left">
+              <HeaderDate />
+              <span className="jp-topbar-sep" aria-hidden="true"></span>
+              <span className="jp-follow-label">Follow Us:</span>
+              <div className="jp-header-social jp-topbar-social" aria-label="JournoPulse social platforms">
+                {socialIcons().map((s) => (
+                  <a key={s.key} href={s.href} target="_blank" rel="noopener noreferrer me" aria-label={s.label} title={s.label}><i className={s.icon} aria-hidden="true"></i></a>
+                ))}
               </div>
             </div>
-            <div className="wnav-holder w-header-search header-dropdown-outer">
-              <a href="#" role="button" data-title="Search" className="icon-holder header-element search-btn search-trigger" aria-label="Search">
-                <img width="24" height="24" src="/img/icons/search.svg" alt="search--v1" />
-              </a>
-              <div className="header-dropdown">
-                <div className="header-search-form is-icon-layout">
-                  <SearchForm inputId="site-search-1" />
-                </div>
+            <a href="/" className="jp-compact-brand" title="JournoPulse" aria-label="JournoPulse home">
+              <span className="jp-compact-logo"><span>Journo</span><em>Pulse</em></span>
+              <span className="jp-brand-tagline">Independent journalism. Clear perspectives. Informed readers.</span>
+            </a>
+          <div className="jp-topbar-right">
+              {/* <span className="jp-trust-tag"><em>Trusted News. Always.</em></span> */}
+              <span className="jp-topbar-sep" aria-hidden="true"></span>
+              <div className="jp-topbar-search">
+                <i className="fa-solid fa-magnifying-glass jp-topbar-search-icon" aria-hidden="true"></i>
+                <SearchForm inputId="site-search-1" />
               </div>
-            </div>
-            <div className="dark-mode-toggle-wrap">
-              <div className="dark-mode-toggle">
-                <span className="dark-mode-slide">
-                  <i className="dark-mode-slide-btn mode-icon-dark" data-title="Switch to Light">
-                    <svg className="svg-icon svg-mode-dark" aria-hidden="true" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-                      <path fill="currentColor" d="M968.172 426.83c-2.349-12.673-13.274-21.954-26.16-22.226-12.876-0.22-24.192 8.54-27.070 21.102-27.658 120.526-133.48 204.706-257.334 204.706-145.582 0-264.022-118.44-264.022-264.020 0-123.86 84.18-229.676 204.71-257.33 12.558-2.88 21.374-14.182 21.102-27.066s-9.548-23.81-22.22-26.162c-27.996-5.196-56.654-7.834-85.176-7.834-123.938 0-240.458 48.266-328.098 135.904-87.638 87.638-135.902 204.158-135.902 328.096s48.264 240.458 135.902 328.096c87.64 87.638 204.16 135.904 328.098 135.904s240.458-48.266 328.098-135.904c87.638-87.638 135.902-204.158 135.902-328.096 0-28.498-2.638-57.152-7.828-85.17z"></path>
-                    </svg>
-                  </i>
-                  {" "}
-                  <i className="dark-mode-slide-btn mode-icon-default" data-title="Switch to Dark">
-                    <svg className="svg-icon svg-mode-light" aria-hidden="true" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232.447 232.447">
-                      <path fill="currentColor" d={"M116.211,194.8c-4.143,0-7.5,3.357-7.5,7.5v22.643c0,4.143,3.357,7.5,7.5,7.5s7.5-3.357,7.5-7.5V202.3\n C123.711,198.157,120.354,194.8,116.211,194.8z"}></path>
-                      {" "}
-                      <path fill="currentColor" d={"M116.211,37.645c4.143,0,7.5-3.357,7.5-7.5V7.505c0-4.143-3.357-7.5-7.5-7.5s-7.5,3.357-7.5,7.5v22.641\n C108.711,34.288,112.068,37.645,116.211,37.645z"}></path>
-                      {" "}
-                      <path fill="currentColor" d={"M50.054,171.78l-16.016,16.008c-2.93,2.929-2.931,7.677-0.003,10.606c1.465,1.466,3.385,2.198,5.305,2.198\n c1.919,0,3.838-0.731,5.302-2.195l16.016-16.008c2.93-2.929,2.931-7.677,0.003-10.606C57.731,168.852,52.982,168.851,50.054,171.78\n z"}></path>
-                      {" "}
-                      <path fill="currentColor" d={"M177.083,62.852c1.919,0,3.838-0.731,5.302-2.195L198.4,44.649c2.93-2.929,2.931-7.677,0.003-10.606\n c-2.93-2.932-7.679-2.931-10.607-0.003l-16.016,16.008c-2.93,2.929-2.931,7.677-0.003,10.607\n C173.243,62.12,175.163,62.852,177.083,62.852z"}></path>
-                      {" "}
-                      <path fill="currentColor" d={"M37.645,116.224c0-4.143-3.357-7.5-7.5-7.5H7.5c-4.143,0-7.5,3.357-7.5,7.5s3.357,7.5,7.5,7.5h22.645\n C34.287,123.724,37.645,120.366,37.645,116.224z"}></path>
-                      {" "}
-                      <path fill="currentColor" d={"M224.947,108.724h-22.652c-4.143,0-7.5,3.357-7.5,7.5s3.357,7.5,7.5,7.5h22.652c4.143,0,7.5-3.357,7.5-7.5\n S229.09,108.724,224.947,108.724z"}></path>
-                      {" "}
-                      <path fill="currentColor" d={"M50.052,60.655c1.465,1.465,3.384,2.197,5.304,2.197c1.919,0,3.839-0.732,5.303-2.196c2.93-2.929,2.93-7.678,0.001-10.606\n L44.652,34.042c-2.93-2.93-7.679-2.929-10.606-0.001c-2.93,2.929-2.93,7.678-0.001,10.606L50.052,60.655z"}></path>
-                      {" "}
-                      <path fill="currentColor" d={"M182.395,171.782c-2.93-2.929-7.679-2.93-10.606-0.001c-2.93,2.929-2.93,7.678-0.001,10.607l16.007,16.008\n c1.465,1.465,3.384,2.197,5.304,2.197c1.919,0,3.839-0.732,5.303-2.196c2.93-2.929,2.93-7.678,0.001-10.607L182.395,171.782z"}></path>
-                      {" "}
-                      <path fill="currentColor" d={"M116.22,48.7c-37.232,0-67.523,30.291-67.523,67.523s30.291,67.523,67.523,67.523s67.522-30.291,67.522-67.523\n S153.452,48.7,116.22,48.7z M116.22,168.747c-28.962,0-52.523-23.561-52.523-52.523S87.258,63.7,116.22,63.7\n c28.961,0,52.522,23.562,52.522,52.523S145.181,168.747,116.22,168.747z"}></path>
-                    </svg>
-                  </i>
-                </span>
-              </div>
+              
             </div>
           </div>
         </div>
@@ -112,14 +40,10 @@ import SearchForm from "@/components/SearchForm";
                   <div className="navbar-center">
                     <nav id="site-navigation" className="main-menu-wrap" aria-label="main menu">
                       <ul id="menu-main" className="main-menu rb-menu large-menu" itemScope itemType="https://www.schema.org/SiteNavigationElement">
-                        <li id="menu-item-1655" className="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-ancestor current-menu-parent current_page_parent current_page_ancestor menu-item-has-children menu-item-1655">
+                        <li id="menu-item-1655" className="menu-item menu-item-type-post_type menu-item-object-page menu-item-home jp-home-nav menu-item-1655">
                           <a href="/">
-                            <span>
-                              Home
-                            </span>
-                           
+                            <span><i className="fa-solid fa-house jp-home-icon" aria-hidden="true"></i>Home</span>
                           </a>
-                          {" "}
                         </li>
                         <li id="menu-item-1578" className="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1578 menu-item-has-children menu-has-child-mega is-child-wide mega-hierarchical">
                           <a href="/us">
@@ -426,19 +350,7 @@ import SearchForm from "@/components/SearchForm";
                                             {" "}India joins the US-led effort to create supply chains for safe technologies.{" "}
                                           </a>
                                         </div>
-                                        <div className="sponsor-meta meta-text sponsor-logo">
-                                          <div className="sponsor-inner">
-                                            <a className="sponsor-link" href="/img/ads/sponsor.webp" target="_blank" rel="noopener nofollow" aria-label="Tech Bird">
-                                              <span className="sponsor-label">
-                                                Sponsored by
-                                              </span>
-                                              <div className="sponlogo-wrap meta-bold">
-                                                <img loading="lazy" decoding="async" className="sponsor-brand-logo" data-mode="default" src="/img/ads/sponsor-logo.webp" width="212" height="52" alt="Tech Bird" />
-                                                <img loading="lazy" decoding="async" className="sponsor-brand-logo" data-mode="dark" src="/img/ads/sponsor-logo.webp" width="212" height="52" alt="Tech Bird" />
-                                              </div>
-                                            </a>
-                                          </div>
-                                        </div>
+                                        
                                       </div>
                                     </div>
                                     <div className="p-wrap p-grid p-grid-small-1" data-pid="1316">
@@ -549,39 +461,7 @@ import SearchForm from "@/components/SearchForm";
                     </div>
                   </div>
                   <div className="navbar-right">
-                    <div className="dark-mode-toggle-wrap">
-                      <div className="dark-mode-toggle">
-                        <span className="dark-mode-slide">
-                          <i className="dark-mode-slide-btn mode-icon-dark" data-title="Switch to Light">
-                            <svg className="svg-icon svg-mode-dark" aria-hidden="true" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-                              <path fill="currentColor" d="M968.172 426.83c-2.349-12.673-13.274-21.954-26.16-22.226-12.876-0.22-24.192 8.54-27.070 21.102-27.658 120.526-133.48 204.706-257.334 204.706-145.582 0-264.022-118.44-264.022-264.020 0-123.86 84.18-229.676 204.71-257.33 12.558-2.88 21.374-14.182 21.102-27.066s-9.548-23.81-22.22-26.162c-27.996-5.196-56.654-7.834-85.176-7.834-123.938 0-240.458 48.266-328.098 135.904-87.638 87.638-135.902 204.158-135.902 328.096s48.264 240.458 135.902 328.096c87.64 87.638 204.16 135.904 328.098 135.904s240.458-48.266 328.098-135.904c87.638-87.638 135.902-204.158 135.902-328.096 0-28.498-2.638-57.152-7.828-85.17z"></path>
-                            </svg>
-                          </i>
-                          {" "}
-                          <i className="dark-mode-slide-btn mode-icon-default" data-title="Switch to Dark">
-                            <svg className="svg-icon svg-mode-light" aria-hidden="true" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232.447 232.447">
-                              <path fill="currentColor" d={"M116.211,194.8c-4.143,0-7.5,3.357-7.5,7.5v22.643c0,4.143,3.357,7.5,7.5,7.5s7.5-3.357,7.5-7.5V202.3\n C123.711,198.157,120.354,194.8,116.211,194.8z"}></path>
-                              {" "}
-                              <path fill="currentColor" d={"M116.211,37.645c4.143,0,7.5-3.357,7.5-7.5V7.505c0-4.143-3.357-7.5-7.5-7.5s-7.5,3.357-7.5,7.5v22.641\n C108.711,34.288,112.068,37.645,116.211,37.645z"}></path>
-                              {" "}
-                              <path fill="currentColor" d={"M50.054,171.78l-16.016,16.008c-2.93,2.929-2.931,7.677-0.003,10.606c1.465,1.466,3.385,2.198,5.305,2.198\n c1.919,0,3.838-0.731,5.302-2.195l16.016-16.008c2.93-2.929,2.931-7.677,0.003-10.606C57.731,168.852,52.982,168.851,50.054,171.78\n z"}></path>
-                              {" "}
-                              <path fill="currentColor" d={"M177.083,62.852c1.919,0,3.838-0.731,5.302-2.195L198.4,44.649c2.93-2.929,2.931-7.677,0.003-10.606\n c-2.93-2.932-7.679-2.931-10.607-0.003l-16.016,16.008c-2.93,2.929-2.931,7.677-0.003,10.607\n C173.243,62.12,175.163,62.852,177.083,62.852z"}></path>
-                              {" "}
-                              <path fill="currentColor" d={"M37.645,116.224c0-4.143-3.357-7.5-7.5-7.5H7.5c-4.143,0-7.5,3.357-7.5,7.5s3.357,7.5,7.5,7.5h22.645\n C34.287,123.724,37.645,120.366,37.645,116.224z"}></path>
-                              {" "}
-                              <path fill="currentColor" d={"M224.947,108.724h-22.652c-4.143,0-7.5,3.357-7.5,7.5s3.357,7.5,7.5,7.5h22.652c4.143,0,7.5-3.357,7.5-7.5\n S229.09,108.724,224.947,108.724z"}></path>
-                              {" "}
-                              <path fill="currentColor" d={"M50.052,60.655c1.465,1.465,3.384,2.197,5.304,2.197c1.919,0,3.839-0.732,5.303-2.196c2.93-2.929,2.93-7.678,0.001-10.606\n L44.652,34.042c-2.93-2.93-7.679-2.929-10.606-0.001c-2.93,2.929-2.93,7.678-0.001,10.606L50.052,60.655z"}></path>
-                              {" "}
-                              <path fill="currentColor" d={"M182.395,171.782c-2.93-2.929-7.679-2.93-10.606-0.001c-2.93,2.929-2.93,7.678-0.001,10.607l16.007,16.008\n c1.465,1.465,3.384,2.197,5.304,2.197c1.919,0,3.839-0.732,5.303-2.196c2.93-2.929,2.93-7.678,0.001-10.607L182.395,171.782z"}></path>
-                              {" "}
-                              <path fill="currentColor" d={"M116.22,48.7c-37.232,0-67.523,30.291-67.523,67.523s30.291,67.523,67.523,67.523s67.522-30.291,67.522-67.523\n S153.452,48.7,116.22,48.7z M116.22,168.747c-28.962,0-52.523-23.561-52.523-52.523S87.258,63.7,116.22,63.7\n c28.961,0,52.522,23.562,52.522,52.523S145.181,168.747,116.22,168.747z"}></path>
-                            </svg>
-                          </i>
-                        </span>
-                      </div>
-                    </div>
+                    
                   </div>
                 </div>
                 <div className="mobile-qview">
@@ -639,7 +519,7 @@ import SearchForm from "@/components/SearchForm";
                     <li className="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1546">
                       <a href="/about">
                         <span>
-                          About us
+                          About Us
                         </span>
                       </a>
                     </li>
@@ -783,12 +663,8 @@ import SearchForm from "@/components/SearchForm";
                           <img width="24" height="24" src="/img/icons/facebook.svg" alt="facebook-new" />
                         </a>
                         {" "}
-                        <a className="social-link-twitter" aria-label="X" data-title="X" href="https://x.com/journopulse_" target="_blank" rel="noopener nofollow">
-                          <img width="24" height="24" src="/img/icons/x.svg" alt="twitterx--v2" />
-                        </a>
-                        <a className="social-link-youtube" aria-label="YouTube" data-title="YouTube" href="#" target="_blank" rel="noopener nofollow">
-                          <img width="24" height="24" src="/img/icons/youtube.svg" alt="youtube" />
-                        </a>
+                        
+                        
                       </div>
                     </div>
                   </div>

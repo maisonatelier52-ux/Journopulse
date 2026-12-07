@@ -1,7 +1,7 @@
 import SiteShell from "@/components/SiteShell";
 
 const URL = "https://www.journopulse.com/careers";
-const DESC = "Work with JournoPulse: how to pitch stories, apply to write or edit, and the standards we expect from everyone who reports for us.";
+const DESC = "Work with JournoPulse: how to pitch stories, apply to write or edit, and the standards we expect from everyone who reports for us. Read before you apply.";
 export const metadata = {
   title: "Careers and Contributors | JournoPulse",
   description: DESC,

@@ -1,0 +1,45 @@
+{
+ "slug": "huang-tells-congress-no-sensitive-nvidia-data-shared-chip-diversion-questions",
+ "category": "technology",
+ "title": "Huang Tells Congress He Shared No Sensitive Nvidia Data, but Chip Diversion Questions Linger",
+ "tagline": "After a marathon closed-door session, Nvidia's chief executive denied passing confidential information to a suspected Chinese spy, while lawmakers said his answers left export-control concerns unresolved.",
+ "image": {
+  "src": "/img/illustrations/jensen-huang-congress-export-controls-hearing.webp",
+  "alt": "Abstract illustration of a computer chip surrounded by circuit lines, representing the congressional scrutiny of Nvidia's AI chip exports",
+  "format": "webp",
+  "attribution": "JournoPulse editorial illustration",
+  "caption": "Lawmakers are examining whether advanced AI chips reached China despite US export restrictions."
+ },
+ "published": {
+  "text": "Published: December 6, 2026",
+  "datetime": "2026-12-06T10:30:00-05:00"
+ },
+ "updated": {
+  "text": "Last updated: December 6, 2026",
+  "datetime": "2026-12-06T10:30:00-05:00"
+ },
+ "bodyHtml": "<p>Nvidia chief executive Jensen Huang told US lawmakers this week that he never gave sensitive or confidential company information to a woman US officials suspect of working for Chinese intelligence, as Congress presses the chipmaker over whether advanced artificial intelligence chips reached China despite export restrictions.</p><h2>What Huang told lawmakers</h2><p>Huang spent roughly eleven hours in closed-door questioning with House committees on Tuesday, December 1. In a prepared opening statement, he said he did not believe Alice Huang, a former executive at the Singapore-based Nvidia customer Megaspeed, was a Chinese intelligence asset, and that he had never received a defensive intelligence briefing about her from the US government. The two are not related. Beijing has denied that she was a spy.</p><p>He also said Nvidia has not sold restricted chips to any customer it believed was diverting, or would divert, them to China, and that Megaspeed did not divert chips \"to the best of my knowledge.\" Megaspeed has been under US investigation since 2024 over possible export-control violations and has previously denied smuggling claims.</p><h2>Lawmakers question his answers</h2><p>Republican committee leaders said Huang's responses fell short. China Select Committee Chair John Moolenaar said Huang had stopped arguing that chip smuggling was exaggerated, and House Foreign Affairs Committee Chair Brian Mast accused him of wilful blindness to the national-security risks. Committee Democrat Gregory Meeks said Huang acknowledged that advanced chips had made their way into China despite the restrictions.</p><p>Lawmakers also said Huang repeatedly answered \"I don't know\" or \"I don't recall\" on basic questions about Nvidia's dealings with Megaspeed, including how many chips were sold to the company. Reuters has reported that Megaspeed recorded $13.3 billion in contracts over 2024 and 2025 for Nvidia hardware covered by US export restrictions on China.</p><h2>Political backdrop</h2><p>Meeks said Huang also told lawmakers about a $25 million donation connected to a White House ballroom project, which the administration had solicited months before Washington approved sales of Nvidia's H200 chip to China. President Donald Trump has defended Huang, describing his opening statement as truthful, and the administration said last month that it had exonerated him. Huang was reinstated as chief executive about eleven days after resigning amid reports of extramarital affairs, one of which involved Alice Huang.</p><p>Nvidia general counsel Tim Teter was due to face closed-door questions on Wednesday, and Huang was scheduled to testify in public before the Senate Banking Committee on Thursday. Axios reported on December 3 that Huang told that hearing it was \"possible\" chips had been diverted to China.</p><h2>Why investors are watching</h2><p>Nvidia shares lost about a quarter of their value in November, and the drop from their October peak erased roughly $2 trillion in market value, according to Al Jazeera. The company's finance chief, Colette Kress, told an investor conference that growth plans remain intact and that demand continues to outstrip supply. Huang has argued that cutting China off from US chips entirely would strengthen rivals such as Huawei.</p><p><em>Sources: Al Jazeera (AP and Reuters), December 2, 2026; Axios, December 3, 2026; CBS News, December 1, 2026. Statements by lawmakers and company officials are attributed as reported; no wrongdoing has been established.</em></p>",
+ "sources": [
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing",
+   "type": "news"
+  },
+  {
+   "name": "Axios",
+   "url": "https://axios.com/2026/12/03/jensen-huang-hearing",
+   "type": "news"
+  },
+  {
+   "name": "CBS News",
+   "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-alice-huang-congress-hearing/",
+   "type": "news"
+  }
+ ],
+ "author": {
+  "name": "Ryan Sillers",
+  "job": "Senior News Author",
+  "avatar": "/img/illustrations/rayan-author.png",
+  "slug": "ryan-sillers"
+ }
+}

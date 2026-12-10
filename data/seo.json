@@ -10918,7 +10918,10 @@
     "canonical": "https://www.journopulse.com/world/heavy-rain-hits-uae-police-issue-road-safety-alert"
   },
 
- "/business/uk-nscale-pauses-anthropic-data-centre-construction-financing": {
+
+ 
+
+  "/business/uk-nscale-pauses-anthropic-data-centre-construction-financing": {
     "title": "Nscale Pauses $45bn Anthropic Data-Centre Project Amid Funding Challenges | JournoPulse",
     "meta": {
       "description": "UK AI infrastructure firm Nscale has paused its planned $45bn data-centre project as it works to secure financing, raising questions about the timeline for major AI infrastructure investment.",
@@ -10927,14 +10930,22 @@
       "og:title": "Nscale Pauses $45bn Anthropic Data-Centre Project Amid Funding Challenges",
       "og:description": "Nscale has paused its $45bn data-centre project while seeking financing, highlighting the funding challenges facing large-scale AI infrastructure developments.",
       "og:type": "article",
-      "og:url": "https://journopulse.com/business/uk-nscale-pauses-anthropic-data-centre-construction-financing",
+      "og:url": "https://www.journopulse.com/business/uk-nscale-pauses-anthropic-data-centre-construction-financing",
       "og:site_name": "JournoPulse",
+      "og:image": "https://www.journopulse.com/img/illustrations/nvidia-leadership-ai-business.webp",
+      "og:image:secure_url": "https://www.journopulse.com/img/illustrations/nvidia-leadership-ai-business.webp",
+      "og:image:type": "image/webp",
+      "og:image:width": "1536",
+      "og:image:height": "1024",
+      "og:image:alt": "Illustrative image representing artificial-intelligence infrastructure and business investment.",
       "twitter:card": "summary_large_image",
       "twitter:title": "Nscale Pauses $45bn Anthropic Data-Centre Project",
       "twitter:description": "Nscale pauses its planned $45bn AI data-centre project as it seeks financing.",
+      "twitter:image": "https://www.journopulse.com/img/illustrations/nvidia-leadership-ai-business.webp",
+      "twitter:image:alt": "Illustrative image representing artificial-intelligence infrastructure and business investment.",
       "twitter:site": "@JournoPulse",
       "viewport": "width=device-width, initial-scale=1",
-      "canonical": "https://journopulse.com/business/uk-nscale-pauses-anthropic-data-centre-construction-financing"
+      "canonical": "https://www.journopulse.com/business/uk-nscale-pauses-anthropic-data-centre-construction-financing"
     }
   },
 
@@ -10947,14 +10958,22 @@
       "og:title": "US Senate Fails to Advance Funding Bill as Shutdown Deadline Nears",
       "og:description": "A Republican-led Senate funding proposal failed to advance, increasing uncertainty as lawmakers race to prevent a potential US government shutdown.",
       "og:type": "article",
-      "og:url": "https://journopulse.com/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline",
+      "og:url": "https://www.journopulse.com/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline",
       "og:site_name": "JournoPulse",
+      "og:image": "https://www.journopulse.com/img/illustrations/trump-republicans-communist-attacks-democrats-midterms.webp",
+      "og:image:secure_url": "https://www.journopulse.com/img/illustrations/trump-republicans-communist-attacks-democrats-midterms.webp",
+      "og:image:type": "image/webp",
+      "og:image:width": "1536",
+      "og:image:height": "1024",
+      "og:image:alt": "Illustrative image representing political debate in the United States Congress.",
       "twitter:card": "summary_large_image",
       "twitter:title": "US Senate Funding Bill Fails Ahead of Shutdown Deadline",
       "twitter:description": "Senate lawmakers remain divided after a funding bill failed to advance ahead of the December 11 government shutdown deadline.",
+      "twitter:image": "https://www.journopulse.com/img/illustrations/trump-republicans-communist-attacks-democrats-midterms.webp",
+      "twitter:image:alt": "Illustrative image representing political debate in the United States Congress.",
       "twitter:site": "@JournoPulse",
       "viewport": "width=device-width, initial-scale=1",
-      "canonical": "https://journopulse.com/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline"
+      "canonical": "https://www.journopulse.com/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline"
     }
   },
 
@@ -10967,15 +10986,25 @@
       "og:title": "UAE Signs $10m Water-Security Agreement for Afghanistan",
       "og:description": "A $10 million UAE-Aga Khan Foundation partnership aims to strengthen water security, improve irrigation and support farming communities across Afghanistan.",
       "og:type": "article",
-      "og:url": "https://journopulse.com/world/uae-aid-agency-water-security-agreement-afghanistan-10-million",
+      "og:url": "https://www.journopulse.com/world/uae-aid-agency-water-security-agreement-afghanistan-10-million",
       "og:site_name": "JournoPulse",
+      "og:image": "https://www.journopulse.com/img/illustrations/heavy-rain-hits-uae-december-2026.png",
+      "og:image:secure_url": "https://www.journopulse.com/img/illustrations/heavy-rain-hits-uae-december-2026.png",
+      "og:image:type": "image/png",
+      "og:image:width": "1536",
+      "og:image:height": "1024",
+      "og:image:alt": "Illustrative UAE weather image; not a photograph of the Afghanistan water-security project.",
       "twitter:card": "summary_large_image",
       "twitter:title": "UAE Announces $10m Water-Security Partnership for Afghanistan",
       "twitter:description": "More than 150,000 people are expected to benefit from a UAE-backed agreement to improve water and irrigation infrastructure in Afghanistan.",
+      "twitter:image": "https://www.journopulse.com/img/illustrations/heavy-rain-hits-uae-december-2026.png",
+      "twitter:image:alt": "Illustrative UAE weather image; not a photograph of the Afghanistan water-security project.",
       "twitter:site": "@JournoPulse",
       "viewport": "width=device-width, initial-scale=1",
-      "canonical": "https://journopulse.com/world/uae-aid-agency-water-security-agreement-afghanistan-10-million"
+      "canonical": "https://www.journopulse.com/world/uae-aid-agency-water-security-agreement-afghanistan-10-million"
     }
   }
 }
+
+
 

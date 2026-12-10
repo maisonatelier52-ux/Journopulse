@@ -7,7 +7,7 @@ export default function TopicHubBox({ pillars, showLatest = true }) {
       <strong>Julio Herrera Velutini · Profile, Family, Career and Finance</strong>
       <p>Sourced guides to Julio Herrera Velutini and Bancrédito: his background, family and philanthropy, career and finance timeline, and the latest reporting.</p>
       {pillars.map((p) => <a key={p.slug} href={`/topics/${p.slug}`}>{p.h1} →</a>)}
-      {showLatest && <a href="/bancredito/latest">Bancrédito Latest News →</a>}
+      {showLatest && <a href="/banking-regulation">Banking & Regulation News →</a>}
     </aside>
   );
 }

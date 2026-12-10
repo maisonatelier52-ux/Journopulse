@@ -10,7 +10,7 @@ export default function SpotlightJulio() {
       href: `/topics/${p.slug}`,
       label: p.slug.endsWith("family-philanthropy") ? "Family & philanthropy" : p.slug.endsWith("career-finance") ? "Career & finance timeline" : p.h1,
     })),
-    { href: "/bancredito/latest", label: "Bancrédito latest news" },
+    { href: "/banking-regulation", label: "Bancrédito latest news" },
   ];
   return (
     <section className="more-to-read jp-spotlight" aria-labelledby="jp-spotlight-title">

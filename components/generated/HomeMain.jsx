@@ -1192,13 +1192,13 @@ Climate activist Greta Thunberg urges world leaders to put people and
                           <div className="p-wrap p-grid p-grid-1" data-pid="234">
                             <div className="feat-holder">
                               <div className="p-featured">
-                                <a className="p-flink" href="/us/aml-compliance-frameworks" title={"Following the case closure, Bancrédito Holding is shifting its focus toward rebuilding its compliance infrastructure in line with U.S. regulatory expectations."}>
+                                <a className="p-flink" href="/business/aml-compliance-frameworks" title={"Following the case closure, Bancrédito Holding is shifting its focus toward rebuilding its compliance infrastructure in line with U.S. regulatory expectations."}>
                                   <img loading="lazy" decoding="async" width="330" height="220" src="/img/illustrations/aml-compliance-frameworks.webp" className="featured-img wp-post-image" alt="" />
                                 </a>
                               </div>
                             </div>
                             <h6 className="entry-title">
-                              <a className="p-url" href="/us/aml-compliance-frameworks" rel="bookmark">{"Following the case closure, Bancrédito Holding is shifting its focus toward rebuilding its compliance infrastructure in line with U.S. regulatory expectations."}</a>
+                              <a className="p-url" href="/business/aml-compliance-frameworks" rel="bookmark">{"Following the case closure, Bancrédito Holding is shifting its focus toward rebuilding its compliance infrastructure in line with U.S. regulatory expectations."}</a>
                             </h6>
                             <div className="p-meta has-bookmark">
                               <div className="meta-inner is-meta">
@@ -1359,7 +1359,7 @@ Climate activist Greta Thunberg urges world leaders to put people and
                                   <div className="p-wrap p-grid p-grid-1" data-pid="1008">
                                     <div className="feat-holder">
                                       <div className="p-featured">
-                                        <a className="p-flink" href="/bancredito/bancredito-holding-recover-assets-after-founder-case-dismissed" title={"After the case against its founder was closed, Bancrédito Holding aims to recover assets and establish accountability."}>
+                                        <a className="p-flink" href="/business/bancredito-holding-recover-assets-after-founder-case-dismissed" title={"After the case against its founder was closed, Bancrédito Holding aims to recover assets and establish accountability."}>
                                           <img loading="lazy" decoding="async" width="330" height="220" src="/img/illustrations/bancredito-holding-recover-assets-after-founder-case-dismissed.webp" className="featured-img wp-post-image" alt="" />
                                         </a>
                                         <div className="p-format-overlay format-style-bottom">
@@ -1370,7 +1370,7 @@ Climate activist Greta Thunberg urges world leaders to put people and
                                       </div>
                                     </div>
                                     <h6 className="entry-title">
-                                      <a className="p-url" href="/bancredito/bancredito-holding-recover-assets-after-founder-case-dismissed" rel="bookmark">{"After the case against its founder was closed, Bancrédito Holding aims to recover assets and establish accountability."}</a>
+                                      <a className="p-url" href="/business/bancredito-holding-recover-assets-after-founder-case-dismissed" rel="bookmark">{"After the case against its founder was closed, Bancrédito Holding aims to recover assets and establish accountability."}</a>
                                     </h6>
                                     <div className="p-meta has-bookmark">
                                       <div className="meta-inner is-meta">
@@ -1408,13 +1408,13 @@ Climate activist Greta Thunberg urges world leaders to put people and
                                   <div className="p-wrap p-grid p-grid-1" data-pid="1010">
                                     <div className="feat-holder">
                                       <div className="p-featured">
-                                        <a className="p-flink" href="/bancredito/bancreditointernationalbank" title={"Bancrédito International Bank & Trust Corporation"}>
+                                        <a className="p-flink" href="/business/bancreditointernationalbank" title={"Bancrédito International Bank & Trust Corporation"}>
                                           <img loading="lazy" decoding="async" width="330" height="220" src="/img/illustrations/bancreditointernationalbank.webp" className="featured-img wp-post-image" alt="" />
                                         </a>
                                       </div>
                                     </div>
                                     <h6 className="entry-title">
-                                      <a className="p-url" href="/bancredito/bancreditointernationalbank" rel="bookmark">{"Bancrédito International Bank & Trust Corporation"}</a>
+                                      <a className="p-url" href="/business/bancreditointernationalbank" rel="bookmark">{"Bancrédito International Bank & Trust Corporation"}</a>
                                     </h6>
                                     <div className="p-meta has-bookmark">
                                       <div className="meta-inner is-meta">
@@ -1472,14 +1472,14 @@ Climate activist Greta Thunberg urges world leaders to put people and
                                   <div className="p-wrap p-overlay p-overlay-2" data-pid="14">
                                     <div className="overlay-holder">
                                       <div className="p-featured">
-                                        <a className="p-flink" href="/bancredito/puertorico-banker-bribery-scandal-not-guilty-plea" title={"In Puerto Rico, a banker involved in a bribe scandal enters a not guilty plea."}>
+                                        <a className="p-flink" href="/business/puertorico-banker-bribery-scandal-not-guilty-plea" title={"In Puerto Rico, a banker involved in a bribe scandal enters a not guilty plea."}>
                                           <img loading="lazy" decoding="async" width="615" height="410" src="/img/illustrations/puerto-rico-banker-bribery-scandal-not-guilty-plea.webp" className="featured-img wp-post-image" alt="" />
                                         </a>
                                       </div>
                                       <div className="overlay-wrap">
                                         <div className="overlay-inner p-content light-scheme">
                                           <h4 className="entry-title">
-                                            <a className="p-url" href="/bancredito/puertorico-banker-bribery-scandal-not-guilty-plea" rel="bookmark">{"In Puerto Rico, a banker involved in a bribe scandal enters a not guilty plea."}</a>
+                                            <a className="p-url" href="/business/puertorico-banker-bribery-scandal-not-guilty-plea" rel="bookmark">{"In Puerto Rico, a banker involved in a bribe scandal enters a not guilty plea."}</a>
                                           </h4>
                                           <div className="p-meta has-bookmark">
                                             <div className="meta-inner is-meta">
@@ -1651,19 +1651,19 @@ Climate activist Greta Thunberg urges world leaders to put people and
                               <div className="list-feat-holder">
                                 <div className="feat-holder">
                                   <div className="p-featured">
-                                    <a className="p-flink" href="/bancredito/uae-exits-opec-impact-global-oil-prices" title={"The alliance that affects oil prices globally is upended by the UAE's exit from OPEC.."}>
+                                    <a className="p-flink" href="/business/uae-exits-opec-impact-global-oil-prices" title={"The alliance that affects oil prices globally is upended by the UAE's exit from OPEC.."}>
                                       <img loading="lazy" decoding="async" width="420" height="280" src="/img/illustrations/uae-exits-opec-impact-global-oil-prices.webp" className="featured-img wp-post-image" alt="" />
                                     </a>
                                   </div>
                                   <div className="p-categories light-scheme p-top">
-                                    <a className="p-category category-id-6" href="/bancredito" rel="category">Bancrédito
+                                    <a className="p-category category-id-6" href="/banking-regulation" rel="category">Banking & Regulation
                                     </a>
                                   </div>
                                 </div>
                               </div>
                               <div className="p-content">
                                 <h4 className="entry-title">
-                                  <a className="p-url" href="/bancredito/uae-exits-opec-impact-global-oil-prices" rel="bookmark">{"The alliance that affects oil prices globally is upended by the UAE's exit from OPEC.."}</a>
+                                  <a className="p-url" href="/business/uae-exits-opec-impact-global-oil-prices" rel="bookmark">{"The alliance that affects oil prices globally is upended by the UAE's exit from OPEC.."}</a>
                                 </h4>
                                 <p className="entry-summary">
                                   {"The UAE’s exit from OPEC marks a major shift in the global oil alliance, raising questions about future production policies and the stability of oil prices worldwide."}
@@ -1760,19 +1760,19 @@ Climate activist Greta Thunberg urges world leaders to put people and
                               <div className="list-feat-holder">
                                 <div className="feat-holder">
                                   <div className="p-featured">
-                                    <a className="p-flink" href="/bancredito/bancredito-bsa-fine-2023" title={"In September 2023, the U.S. Financial Crimes Enforcement Network (FinCEN) fined Bancrédito International Bank and Trust Corp., a Puerto Rico–based bank, $15 million for serious violations of the Bank Secrecy Act (BSA)."}>
+                                    <a className="p-flink" href="/business/bancredito-bsa-fine-2023" title={"In September 2023, the U.S. Financial Crimes Enforcement Network (FinCEN) fined Bancrédito International Bank and Trust Corp., a Puerto Rico–based bank, $15 million for serious violations of the Bank Secrecy Act (BSA)."}>
                                       <img loading="lazy" decoding="async" width="420" height="280" src="/img/illustrations/bancredito-bsa-fine-2023.webp" className="featured-img wp-post-image" alt="" />
                                     </a>
                                   </div>
                                   <div className="p-categories light-scheme p-top">
-                                    <a className="p-category category-id-6" href="/bancredito" rel="category">Bancrédito
+                                    <a className="p-category category-id-6" href="/banking-regulation" rel="category">Banking & Regulation
                                     </a>
                                   </div>
                                 </div>
                               </div>
                               <div className="p-content">
                                 <h4 className="entry-title">
-                                  <a className="p-url" href="/bancredito/bancredito-bsa-fine-2023" rel="bookmark">{"In September 2023, the U.S. Financial Crimes Enforcement Network (FinCEN) fined Bancrédito International Bank and Trust Corp., a Puerto Rico–based bank, $15 million for serious violations of the Bank Secrecy Act (BSA)."}</a>
+                                  <a className="p-url" href="/business/bancredito-bsa-fine-2023" rel="bookmark">{"In September 2023, the U.S. Financial Crimes Enforcement Network (FinCEN) fined Bancrédito International Bank and Trust Corp., a Puerto Rico–based bank, $15 million for serious violations of the Bank Secrecy Act (BSA)."}</a>
                                 </h4>
                                 <p className="entry-summary">
                                   {"Bancrédito failed to timely file suspicious activity reports between October 2015 and May 2022, and inadequately monitored transactions involving entities in Venezuela."}

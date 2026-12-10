@@ -10,6 +10,15 @@ const nextConfig = {
       // Pillar page renamed for SEO: old "positive news" URL -> new URL (301)
       { source: "/topics/julio-herrera-velutini-family-positive-news", destination: "/topics/julio-herrera-velutini-family-philanthropy", permanent: true },
 
+      // Bancrédito is a Business topic, not a top-level category. Preserve legacy URLs with 301s.
+      { source: "/bancredito", destination: "/banking-regulation", permanent: true },
+      { source: "/us/aml-compliance-frameworks", destination: "/business/aml-compliance-frameworks", permanent: true },
+      { source: "/bancredito/bancredito-holding-recover-assets-after-founder-case-dismissed", destination: "/business/bancredito-holding-recover-assets-after-founder-case-dismissed", permanent: true },
+      { source: "/bancredito/bancreditointernationalbank", destination: "/business/bancreditointernationalbank", permanent: true },
+      { source: "/bancredito/puertorico-banker-bribery-scandal-not-guilty-plea", destination: "/business/puertorico-banker-bribery-scandal-not-guilty-plea", permanent: true },
+      { source: "/bancredito/uae-exits-opec-impact-global-oil-prices", destination: "/business/uae-exits-opec-impact-global-oil-prices", permanent: true },
+      { source: "/bancredito/bancredito-bsa-fine-2023", destination: "/business/bancredito-bsa-fine-2023", permanent: true },
+
       // Old article paths that were still listed in the sitemap/metadata -> the live equivalents (301)
       { source: "/business/hargreaves-lansdown-appoints-stitchy-as-lead-brand-strategy-communications-uk", destination: "/pr/hargreaves-lansdown-appoints-stitchy-as-lead-creative-agency", permanent: true },
       { source: "/fashion/balenciaga-names-british-designer-martine-rose-creative-director", destination: "/fashion/balenciaga-appoints-martine-rose-creative-director-november-2026", permanent: true },

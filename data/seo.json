@@ -1,5 +1,5 @@
 {
-  "/bancredito/bancredito-bsa-fine-2023": {
+  "/business/bancredito-bsa-fine-2023": {
     "title": "Bancrédito Fined $15M by FinCEN for BSA Violations | JournoPulse",
     "meta": {
       "description": "Bancrédito International Bank fined $15M by FinCEN in 2023 for Bank Secrecy Act violations. Full update on Puerto Rico banking enforcement.",
@@ -13,20 +13,20 @@
       "og:type": "article",
       "og:title": "Bancrédito Fined $15M by FinCEN for BSA Violations | JournoPulse",
       "og:description": "Bancrédito International Bank fined $15M by FinCEN in 2023 for Bank Secrecy Act violations. Full update on Puerto Rico banking enforcement.",
-      "og:url": "https://www.journopulse.com/bancredito/bancredito-bsa-fine-2023",
+      "og:url": "https://www.journopulse.com/business/bancredito-bsa-fine-2023",
       "og:image": "https://www.journopulse.com/img/illustrations/bancredito-bsa-fine-2023.webp",
       "og:image:width": "1536",
       "og:image:height": "1024",
       "article:published_time": "2026-03-04T11:03:00+00:00",
       "article:modified_time": "2026-03-04T14:03:00+00:00",
-      "article:section": "Bancrédito",
+      "article:section": "Banking & Regulation",
       "twitter:card": "summary_large_image",
       "twitter:title": "Bancrédito Fined $15M by FinCEN for BSA Violations | JournoPulse",
       "twitter:description": "Bancrédito International Bank fined $15M by FinCEN in 2023 for Bank Secrecy Act violations. Full update on Puerto Rico banking enforcement.",
       "twitter:image": "https://www.journopulse.com/img/illustrations/bancredito-bsa-fine-2023.webp",
       "viewport": "width=device-width, initial-scale=1.0"
     },
-    "canonical": "https://www.journopulse.com/bancredito/bancredito-bsa-fine-2023",
+    "canonical": "https://www.journopulse.com/business/bancredito-bsa-fine-2023",
     "ld": [
       {
         "@context": "https://schema.org",
@@ -71,10 +71,10 @@
           },
           {
             "@type": "NewsArticle",
-            "@id": "https://www.journopulse.com/bancredito/bancredito-bsa-fine-2023#article",
+            "@id": "https://www.journopulse.com/business/bancredito-bsa-fine-2023#article",
             "mainEntityOfPage": {
               "@type": "WebPage",
-              "@id": "https://www.journopulse.com/bancredito/bancredito-bsa-fine-2023"
+              "@id": "https://www.journopulse.com/business/bancredito-bsa-fine-2023"
             },
             "headline": "In September 2023, the U.S. Financial Crimes Enforcement Network (FinCEN) fined Bancrédito International Bank ",
             "description": "Bancrédito International Bank fined $15M by FinCEN in 2023 for Bank Secrecy Act violations. Full update on Puerto Rico banking enforcement.",
@@ -91,11 +91,11 @@
             },
             "isAccessibleForFree": true,
             "inLanguage": "en-US",
-            "articleSection": "Bancrédito"
+            "articleSection": "Banking & Regulation"
           },
           {
             "@type": "BreadcrumbList",
-            "@id": "https://www.journopulse.com/bancredito/bancredito-bsa-fine-2023#breadcrumb",
+            "@id": "https://www.journopulse.com/business/bancredito-bsa-fine-2023#breadcrumb",
             "itemListElement": [
               {
                 "@type": "ListItem",
@@ -106,8 +106,8 @@
               {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "Bancrédito",
-                "item": "https://www.journopulse.com/bancredito"
+                "name": "Business",
+                "item": "https://www.journopulse.com/business"
               },
               {
                 "@type": "ListItem",
@@ -120,7 +120,7 @@
       }
     ]
   },
-  "/bancredito/bancredito-holding-recover-assets-after-founder-case-dismissed": {
+  "/business/bancredito-holding-recover-assets-after-founder-case-dismissed": {
     "title": "Bancrédito Holding Says It Is Pursuing Asset Recovery After Founder’s Case Closed | JournoPulse",
     "meta": {
       "description": "Bancrédito Holding says it is pursuing legal action over asset handling and liquidation. The company’s claims are distinguished from FinCEN’s official 2023 enforcement action.",
@@ -134,20 +134,20 @@
       "og:type": "article",
       "og:title": "Bancrédito Holding Says It Is Pursuing Asset Recovery After Founder’s Case Closed | JournoPulse",
       "og:description": "Bancrédito Holding says it is pursuing legal action over asset handling and liquidation. The company’s claims are distinguished from FinCEN’s official 2023 enforcement action.",
-      "og:url": "https://www.journopulse.com/bancredito/bancredito-holding-recover-assets-after-founder-case-dismissed",
+      "og:url": "https://www.journopulse.com/business/bancredito-holding-recover-assets-after-founder-case-dismissed",
       "og:image": "https://www.journopulse.com/img/illustrations/bancredito-holding-recover-assets-after-founder-case-dismissed.webp",
       "og:image:width": "1536",
       "og:image:height": "1024",
       "article:published_time": "2026-03-19T11:03:00+00:00",
       "article:modified_time": "2026-12-05T07:00:00+00:00",
-      "article:section": "Bancrédito",
+      "article:section": "Banking & Regulation",
       "twitter:card": "summary_large_image",
       "twitter:title": "Bancrédito Holding Says It Is Pursuing Asset Recovery After Founder’s Case Closed | JournoPulse",
       "twitter:description": "Bancrédito Holding says it is pursuing legal action over asset handling and liquidation. The company’s claims are distinguished from FinCEN’s official 2023 enforcement action.",
       "twitter:image": "https://www.journopulse.com/img/illustrations/bancredito-holding-recover-assets-after-founder-case-dismissed.webp",
       "viewport": "width=device-width, initial-scale=1.0"
     },
-    "canonical": "https://www.journopulse.com/bancredito/bancredito-holding-recover-assets-after-founder-case-dismissed",
+    "canonical": "https://www.journopulse.com/business/bancredito-holding-recover-assets-after-founder-case-dismissed",
     "ld": [
       {
         "@context": "https://schema.org",
@@ -192,10 +192,10 @@
           },
           {
             "@type": "NewsArticle",
-            "@id": "https://www.journopulse.com/bancredito/bancredito-holding-recover-assets-after-founder-case-dismissed#article",
+            "@id": "https://www.journopulse.com/business/bancredito-holding-recover-assets-after-founder-case-dismissed#article",
             "mainEntityOfPage": {
               "@type": "WebPage",
-              "@id": "https://www.journopulse.com/bancredito/bancredito-holding-recover-assets-after-founder-case-dismissed"
+              "@id": "https://www.journopulse.com/business/bancredito-holding-recover-assets-after-founder-case-dismissed"
             },
             "headline": "Bancrédito Holding Says It Is Pursuing Asset Recovery After Founder’s Case Closed",
             "description": "Bancrédito Holding says it is pursuing legal action over asset handling and liquidation. The company’s claims are distinguished from FinCEN’s official 2023 enforcement action.",
@@ -212,11 +212,11 @@
             },
             "isAccessibleForFree": true,
             "inLanguage": "en-US",
-            "articleSection": "Bancrédito"
+            "articleSection": "Banking & Regulation"
           },
           {
             "@type": "BreadcrumbList",
-            "@id": "https://www.journopulse.com/bancredito/bancredito-holding-recover-assets-after-founder-case-dismissed#breadcrumb",
+            "@id": "https://www.journopulse.com/business/bancredito-holding-recover-assets-after-founder-case-dismissed#breadcrumb",
             "itemListElement": [
               {
                 "@type": "ListItem",
@@ -227,8 +227,8 @@
               {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "Bancrédito",
-                "item": "https://www.journopulse.com/bancredito"
+                "name": "Business",
+                "item": "https://www.journopulse.com/business"
               },
               {
                 "@type": "ListItem",
@@ -241,129 +241,7 @@
       }
     ]
   },
-  "/bancredito/puertorico-banker-bribery-scandal-not-guilty-plea": {
-    "title": "Puerto Rico Banker Bribery Scandal: Julio Herrera Velutini Pleads Not…",
-    "meta": {
-      "description": "An international banker pleads not guilty in a Puerto Rico bribery scandal involving alleged political payments and corruption tied to a former gvernor…",
-      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-      "googlebot-news": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-      "geo.region": "US-PR",
-      "geo.placename": "San Juan, Puerto Rico",
-      "ICBM": "18.4655, -66.1057",
-      "og:site_name": "JournoPulse",
-      "og:locale": "en_US",
-      "og:type": "article",
-      "og:title": "Puerto Rico Banker Bribery Scandal: Julio Herrera Velutini Pleads Not…",
-      "og:description": "An international banker pleads not guilty in a Puerto Rico bribery scandal involving alleged political payments and corruption tied to a former gvernor…",
-      "og:url": "https://www.journopulse.com/bancredito/puertorico-banker-bribery-scandal-not-guilty-plea",
-      "og:image": "https://www.journopulse.com/img/illustrations/puerto-rico-banker-bribery-scandal-not-guilty-plea.webp",
-      "og:image:width": "1536",
-      "og:image:height": "1024",
-      "article:published_time": "2026-03-19T11:03:00+00:00",
-      "article:modified_time": "2026-03-19T14:03:00+00:00",
-      "article:section": "Bancrédito",
-      "twitter:card": "summary_large_image",
-      "twitter:title": "Puerto Rico Banker Bribery Scandal: Julio Herrera Velutini Pleads Not…",
-      "twitter:description": "An international banker pleads not guilty in a Puerto Rico bribery scandal involving alleged political payments and corruption tied to a former gvernor…",
-      "twitter:image": "https://www.journopulse.com/img/illustrations/puerto-rico-banker-bribery-scandal-not-guilty-plea.webp",
-      "viewport": "width=device-width, initial-scale=1.0",
-      "googlebot": "max-image-preview:large"
-    },
-    "canonical": "https://www.journopulse.com/bancredito/puertorico-banker-bribery-scandal-not-guilty-plea",
-    "ld": [
-      {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "NewsMediaOrganization",
-            "@id": "https://www.journopulse.com/#organization",
-            "name": "JournoPulse",
-            "url": "https://www.journopulse.com/",
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://www.journopulse.com/img/Group8%20(1).svg"
-            },
-            "areaServed": [
-              {
-                "@type": "Place",
-                "name": "Puerto Rico"
-              },
-              {
-                "@type": "Country",
-                "name": "United States"
-              }
-            ]
-          },
-          {
-            "@type": "WebSite",
-            "@id": "https://www.journopulse.com/#website",
-            "url": "https://www.journopulse.com/",
-            "name": "JournoPulse",
-            "inLanguage": "en-US",
-            "publisher": {
-              "@id": "https://www.journopulse.com/#organization"
-            },
-            "potentialAction": {
-              "@type": "SearchAction",
-              "target": {
-                "@type": "EntryPoint",
-                "urlTemplate": "https://www.journopulse.com/search?q={search_term_string}"
-              },
-              "query-input": "required name=search_term_string"
-            }
-          },
-          {
-            "@type": "NewsArticle",
-            "@id": "https://www.journopulse.com/bancredito/puertorico-banker-bribery-scandal-not-guilty-plea#article",
-            "mainEntityOfPage": {
-              "@type": "WebPage",
-              "@id": "https://www.journopulse.com/bancredito/puertorico-banker-bribery-scandal-not-guilty-plea"
-            },
-            "headline": "In Puerto Rico, a banker involved in a bribe scandal enters a not guilty plea.",
-            "description": "An international banker pleads not guilty in a Puerto Rico bribery scandal involving alleged political payments and corruption tied to a former gvernor…",
-            "image": {
-              "@type": "ImageObject",
-              "url": "https://www.journopulse.com/img/illustrations/puerto-rico-banker-bribery-scandal-not-guilty-plea.webp",
-              "width": 1536,
-              "height": 1024
-            },
-            "datePublished": "2026-03-19T11:03:00+00:00",
-            "dateModified": "2026-03-19T14:03:00+00:00",
-            "publisher": {
-              "@id": "https://www.journopulse.com/#organization"
-            },
-            "isAccessibleForFree": true,
-            "inLanguage": "en-US",
-            "articleSection": "Bancrédito"
-          },
-          {
-            "@type": "BreadcrumbList",
-            "@id": "https://www.journopulse.com/bancredito/puertorico-banker-bribery-scandal-not-guilty-plea#breadcrumb",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://www.journopulse.com/"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Bancrédito",
-                "item": "https://www.journopulse.com/bancredito"
-              },
-              {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "Puerto Rico Banker Bribery Scandal: Julio Herrera Velutini Pleads Not…"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  "/bancredito/uae-exits-opec-impact-global-oil-prices": {
+  "/business/uae-exits-opec-impact-global-oil-prices": {
     "title": "UAE Exits OPEC: Global Oil Prices Face Uncertainty as Alliance Shifts",
     "meta": {
       "description": "The UAE’s exit from OPEC signals a major shift in the global oil alliance, raising concerns over supply control, pricing stability, and future energy market…",
@@ -377,20 +255,20 @@
       "og:type": "article",
       "og:title": "UAE Exits OPEC: Global Oil Prices Face Uncertainty as Alliance Shifts",
       "og:description": "The UAE’s exit from OPEC signals a major shift in the global oil alliance, raising concerns over supply control, pricing stability, and future energy market…",
-      "og:url": "https://www.journopulse.com/bancredito/uae-exits-opec-impact-global-oil-prices",
+      "og:url": "https://www.journopulse.com/business/uae-exits-opec-impact-global-oil-prices",
       "og:image": "https://www.journopulse.com/img/illustrations/uae-exits-opec-impact-global-oil-prices.webp",
       "og:image:width": "1536",
       "og:image:height": "1024",
       "article:published_time": "2026-03-19T11:03:00+00:00",
       "article:modified_time": "2026-03-19T14:03:00+00:00",
-      "article:section": "Bancrédito",
+      "article:section": "Banking & Regulation",
       "twitter:card": "summary_large_image",
       "twitter:title": "UAE Exits OPEC: Global Oil Prices Face Uncertainty as Alliance Shifts",
       "twitter:description": "The UAE’s exit from OPEC signals a major shift in the global oil alliance, raising concerns over supply control, pricing stability, and future energy market…",
       "twitter:image": "https://www.journopulse.com/img/illustrations/uae-exits-opec-impact-global-oil-prices.webp",
       "viewport": "width=device-width, initial-scale=1.0"
     },
-    "canonical": "https://www.journopulse.com/bancredito/uae-exits-opec-impact-global-oil-prices",
+    "canonical": "https://www.journopulse.com/business/uae-exits-opec-impact-global-oil-prices",
     "ld": [
       {
         "@context": "https://schema.org",
@@ -435,10 +313,10 @@
           },
           {
             "@type": "NewsArticle",
-            "@id": "https://www.journopulse.com/bancredito/uae-exits-opec-impact-global-oil-prices#article",
+            "@id": "https://www.journopulse.com/business/uae-exits-opec-impact-global-oil-prices#article",
             "mainEntityOfPage": {
               "@type": "WebPage",
-              "@id": "https://www.journopulse.com/bancredito/uae-exits-opec-impact-global-oil-prices"
+              "@id": "https://www.journopulse.com/business/uae-exits-opec-impact-global-oil-prices"
             },
             "headline": "The alliance that affects oil prices globally is upended by the UAE's exit from OPEC..",
             "description": "The UAE’s exit from OPEC signals a major shift in the global oil alliance, raising concerns over supply control, pricing stability, and future energy market…",
@@ -455,11 +333,11 @@
             },
             "isAccessibleForFree": true,
             "inLanguage": "en-US",
-            "articleSection": "Bancrédito"
+            "articleSection": "Banking & Regulation"
           },
           {
             "@type": "BreadcrumbList",
-            "@id": "https://www.journopulse.com/bancredito/uae-exits-opec-impact-global-oil-prices#breadcrumb",
+            "@id": "https://www.journopulse.com/business/uae-exits-opec-impact-global-oil-prices#breadcrumb",
             "itemListElement": [
               {
                 "@type": "ListItem",
@@ -470,7 +348,7 @@
               {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "Bancrédito",
+                "name": "Banking & Regulation",
                 "item": "https://www.journopulse.com/bancredito"
               },
               {
@@ -4356,127 +4234,6 @@
       }
     ]
   },
-  "/us/aml-compliance-frameworks": {
-    "title": "Bancrédito Holding Rebuilds AML Compliance Frameworks Amid Regulatory…",
-    "meta": {
-      "description": "Following case closure, Bancrédito Holding is rebuilding its AML compliance frameworks in line with U.S. regulations, while broader financial markets rethink…",
-      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-      "googlebot-news": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-      "geo.region": "US-PR",
-      "geo.placename": "San Juan, Puerto Rico",
-      "ICBM": "18.4655, -66.1057",
-      "og:site_name": "JournoPulse",
-      "og:locale": "en_US",
-      "og:type": "article",
-      "og:title": "Bancrédito Holding Rebuilds AML Compliance Frameworks Amid Regulatory…",
-      "og:description": "Following case closure, Bancrédito Holding is rebuilding its AML compliance frameworks in line with U.S. regulations, while broader financial markets rethink…",
-      "og:url": "https://www.journopulse.com/us/aml-compliance-frameworks",
-      "og:image": "https://www.journopulse.com/img/illustrations/aml-compliance-frameworks.webp",
-      "og:image:width": "1536",
-      "og:image:height": "1024",
-      "article:published_time": "2026-05-06T11:03:00+00:00",
-      "article:modified_time": "2026-05-06T14:03:00+00:00",
-      "article:section": "U.S. News",
-      "twitter:card": "summary_large_image",
-      "twitter:title": "Bancrédito Holding Rebuilds AML Compliance Frameworks Amid Regulatory…",
-      "twitter:description": "Following case closure, Bancrédito Holding is rebuilding its AML compliance frameworks in line with U.S. regulations, while broader financial markets rethink…",
-      "twitter:image": "https://www.journopulse.com/img/illustrations/aml-compliance-frameworks.webp",
-      "viewport": "width=device-width, initial-scale=1.0"
-    },
-    "canonical": "https://www.journopulse.com/us/aml-compliance-frameworks",
-    "ld": [
-      {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "NewsMediaOrganization",
-            "@id": "https://www.journopulse.com/#organization",
-            "name": "JournoPulse",
-            "url": "https://www.journopulse.com/",
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://www.journopulse.com/img/Group8%20(1).svg"
-            },
-            "areaServed": [
-              {
-                "@type": "Place",
-                "name": "Puerto Rico"
-              },
-              {
-                "@type": "Country",
-                "name": "United States"
-              }
-            ]
-          },
-          {
-            "@type": "WebSite",
-            "@id": "https://www.journopulse.com/#website",
-            "url": "https://www.journopulse.com/",
-            "name": "JournoPulse",
-            "inLanguage": "en-US",
-            "publisher": {
-              "@id": "https://www.journopulse.com/#organization"
-            },
-            "potentialAction": {
-              "@type": "SearchAction",
-              "target": {
-                "@type": "EntryPoint",
-                "urlTemplate": "https://www.journopulse.com/search?q={search_term_string}"
-              },
-              "query-input": "required name=search_term_string"
-            }
-          },
-          {
-            "@type": "NewsArticle",
-            "@id": "https://www.journopulse.com/us/aml-compliance-frameworks#article",
-            "mainEntityOfPage": {
-              "@type": "WebPage",
-              "@id": "https://www.journopulse.com/us/aml-compliance-frameworks"
-            },
-            "headline": "Following the case closure, Bancrédito Holding is shifting its focus toward rebuilding its compliance infrastr",
-            "description": "Following case closure, Bancrédito Holding is rebuilding its AML compliance frameworks in line with U.S. regulations, while broader financial markets rethink…",
-            "image": {
-              "@type": "ImageObject",
-              "url": "https://www.journopulse.com/img/illustrations/aml-compliance-frameworks.webp",
-              "width": 1536,
-              "height": 1024
-            },
-            "datePublished": "2026-05-06T11:03:00+00:00",
-            "dateModified": "2026-05-06T14:03:00+00:00",
-            "publisher": {
-              "@id": "https://www.journopulse.com/#organization"
-            },
-            "isAccessibleForFree": true,
-            "inLanguage": "en-US",
-            "articleSection": "U.S. News"
-          },
-          {
-            "@type": "BreadcrumbList",
-            "@id": "https://www.journopulse.com/us/aml-compliance-frameworks#breadcrumb",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://www.journopulse.com/"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "U.S. News",
-                "item": "https://www.journopulse.com/us"
-              },
-              {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "Bancrédito Holding Rebuilds AML Compliance Frameworks Amid Regulatory…"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
   "/us/asset-recovery-strategies-financial-institutions": {
     "title": "Retail investors are not the only ones leaving the most damaged funds…",
     "meta": {
@@ -6017,106 +5774,6 @@
                 "position": 1,
                 "name": "Home",
                 "item": "https://www.journopulse.com/"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  "/bancredito": {
-    "title": "Bancrédito News & Investigations | JournoPulse",
-    "meta": {
-      "description": "JournoPulse coverage of Bancrédito International Bank: filings, regulators, FinCEN, investigations and the people behind the Puerto Rico institution.",
-      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-      "googlebot-news": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-      "geo.region": "US-PR",
-      "geo.placename": "San Juan, Puerto Rico",
-      "ICBM": "18.4655, -66.1057",
-      "og:site_name": "JournoPulse",
-      "og:locale": "en_US",
-      "og:type": "website",
-      "og:title": "Bancrédito News & Investigations | JournoPulse",
-      "og:description": "JournoPulse coverage of Bancrédito International Bank: filings, regulators, FinCEN, investigations and the people behind the Puerto Rico institution.",
-      "og:url": "https://www.journopulse.com/bancredito",
-      "og:image": "https://www.journopulse.com/img/foundation-project.webp",
-      "og:image:width": "1200",
-      "og:image:height": "630",
-      "twitter:card": "summary_large_image",
-      "twitter:title": "Bancrédito News & Investigations | JournoPulse",
-      "twitter:description": "JournoPulse coverage of Bancrédito International Bank: filings, regulators, FinCEN, investigations and the people behind the Puerto Rico institution.",
-      "twitter:image": "https://www.journopulse.com/img/foundation-project.webp",
-      "viewport": "width=device-width, initial-scale=1.0"
-    },
-    "canonical": "https://www.journopulse.com/bancredito",
-    "ld": [
-      {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "NewsMediaOrganization",
-            "@id": "https://www.journopulse.com/#organization",
-            "name": "JournoPulse",
-            "url": "https://www.journopulse.com/",
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://www.journopulse.com/img/Group8%20(1).svg"
-            },
-            "areaServed": [
-              {
-                "@type": "Place",
-                "name": "Puerto Rico"
-              },
-              {
-                "@type": "Country",
-                "name": "United States"
-              }
-            ]
-          },
-          {
-            "@type": "WebSite",
-            "@id": "https://www.journopulse.com/#website",
-            "url": "https://www.journopulse.com/",
-            "name": "JournoPulse",
-            "inLanguage": "en-US",
-            "publisher": {
-              "@id": "https://www.journopulse.com/#organization"
-            },
-            "potentialAction": {
-              "@type": "SearchAction",
-              "target": {
-                "@type": "EntryPoint",
-                "urlTemplate": "https://www.journopulse.com/search?q={search_term_string}"
-              },
-              "query-input": "required name=search_term_string"
-            }
-          },
-          {
-            "@type": "CollectionPage",
-            "@id": "https://www.journopulse.com/bancredito#webpage",
-            "url": "https://www.journopulse.com/bancredito",
-            "name": "Bancrédito News & Investigations | JournoPulse",
-            "description": "JournoPulse coverage of Bancrédito International Bank: filings, regulators, investigations and the people behind the Puerto Rico institution.",
-            "inLanguage": "en-US",
-            "isPartOf": {
-              "@id": "https://www.journopulse.com/#website"
-            }
-          },
-          {
-            "@type": "BreadcrumbList",
-            "@id": "https://www.journopulse.com/bancredito#breadcrumb",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://www.journopulse.com/"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Bancrédito",
-                "item": "https://www.journopulse.com/bancredito"
               }
             ]
           }
@@ -8301,131 +7958,6 @@
                 "@type": "ListItem",
                 "position": 3,
                 "name": "Democrats Win Congress in 2026 Midterms as Trump Blames Iran War"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  "/business/julio-herrera-velutini-banker-britannia-financial-group-family-banking-dynasty": {
-    "title": "Julio Herrera Velutini: Banking Dynasty & Career | JournoPulse",
-    "meta": {
-      "description": "Julio Herrera Velutini's banking heritage, Britannia Financial Group and family history, with the reported $4.5 billion fortune labelled an unverified family estimate.",
-      "keywords": "Julio Herrera Velutini, Britannia Financial Group, Banco Caracas, Venezuelan banking family",
-      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-      "googlebot-news": "index, follow",
-      "og:site_name": "JournoPulse",
-      "og:locale": "en_US",
-      "og:type": "article",
-      "og:title": "Julio Herrera Velutini: Banking Dynasty & Career | JournoPulse",
-      "og:description": "Julio Herrera Velutini's banking heritage, Britannia Financial Group and family history, with the reported $4.5 billion fortune labelled an unverified family estimate.",
-      "og:url": "https://www.journopulse.com/business/julio-herrera-velutini-banker-britannia-financial-group-family-banking-dynasty",
-      "og:image": "https://www.journopulse.com/img/illustrations/Julio-Herrera-Velutini-19.jpg",
-      "og:image:width": "976",
-      "og:image:height": "1024",
-      "og:image:alt": "Julio Herrera Velutini, founder of Britannia Financial Group",
-      "article:published_time": "2026-11-06T09:00:00+00:00",
-      "article:modified_time": "2026-11-06T09:00:00+00:00",
-      "article:section": "Business",
-      "article:tag": "Julio Herrera Velutini, Britannia Financial Group, Banco Caracas",
-      "twitter:card": "summary_large_image",
-      "twitter:title": "Julio Herrera Velutini: Banking Dynasty & Career | JournoPulse",
-      "twitter:description": "Julio Herrera Velutini's banking heritage, Britannia Financial Group and family history, with the reported $4.5 billion fortune labelled an unverified family estimate.",
-      "twitter:image": "https://www.journopulse.com/img/illustrations/Julio-Herrera-Velutini-19.jpg",
-      "twitter:image:alt": "Julio Herrera Velutini, founder of Britannia Financial Group",
-      "viewport": "width=device-width, initial-scale=1.0"
-    },
-    "canonical": "https://www.journopulse.com/business/julio-herrera-velutini-banker-britannia-financial-group-family-banking-dynasty",
-    "ld": [
-      {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "NewsMediaOrganization",
-            "@id": "https://www.journopulse.com/#organization",
-            "name": "JournoPulse",
-            "url": "https://www.journopulse.com/",
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://www.journopulse.com/img/Group8%20(1).svg"
-            }
-          },
-          {
-            "@type": "WebSite",
-            "@id": "https://www.journopulse.com/#website",
-            "url": "https://www.journopulse.com/",
-            "name": "JournoPulse",
-            "inLanguage": "en-US",
-            "publisher": {
-              "@id": "https://www.journopulse.com/#organization"
-            }
-          },
-          {
-            "@type": "Person",
-            "@id": "https://www.journopulse.com/#julio-herrera-velutini",
-            "name": "Julio Herrera Velutini",
-            "jobTitle": "Founder, Britannia Financial Group",
-            "url": "https://www.journopulse.com/topics/julio-herrera-velutini"
-          },
-          {
-            "@type": "NewsArticle",
-            "@id": "https://www.journopulse.com/business/julio-herrera-velutini-banker-britannia-financial-group-family-banking-dynasty#article",
-            "mainEntityOfPage": {
-              "@type": "WebPage",
-              "@id": "https://www.journopulse.com/business/julio-herrera-velutini-banker-britannia-financial-group-family-banking-dynasty"
-            },
-            "headline": "Julio Herrera Velutini: Banking Dynasty, Career and Reported $4.5 Billion Fortune",
-            "description": "Julio Herrera Velutini’s banking heritage, Britannia Financial Group and family history, with the reported $4.5 billion fortune clearly labelled as an unverified family estimate.",
-            "image": [
-              "https://www.journopulse.com/img/illustrations/julio-herrera-velutini.jpg",
-              "https://www.journopulse.com/img/illustrations/julio-herrera-velutini-4x3.jpg",
-              "https://www.journopulse.com/img/illustrations/julio-herrera-velutini-1x1.jpg"
-            ],
-            "datePublished": "2026-11-06T09:00:00+00:00",
-            "dateModified": "2026-11-06T09:00:00+00:00",
-            "publisher": {
-              "@id": "https://www.journopulse.com/#organization"
-            },
-            "keywords": "Julio Herrera Velutini, Britannia Financial Group, Banco Caracas",
-            "about": {
-              "@id": "https://www.journopulse.com/#julio-herrera-velutini"
-            },
-            "mentions": [
-              {
-                "@type": "Organization",
-                "name": "Britannia Financial Group"
-              },
-              {
-                "@type": "Organization",
-                "name": "Banco Caracas"
-              }
-            ],
-            "isAccessibleForFree": true,
-            "inLanguage": "en-US",
-            "articleSection": "Business"
-          },
-          {
-            "@type": "BreadcrumbList",
-            "@id": "https://www.journopulse.com/business/julio-herrera-velutini-banker-britannia-financial-group-family-banking-dynasty#breadcrumb",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://www.journopulse.com/"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Business",
-                "item": "https://www.journopulse.com/business"
-              },
-              {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "Julio Herrera Velutini: Banker Behind a Centuries-Old Dynasty",
-                "item": "https://www.journopulse.com/business/julio-herrera-velutini-banker-britannia-financial-group-family-banking-dynasty"
               }
             ]
           }
@@ -11384,5 +10916,66 @@
       "viewport": "width=device-width, initial-scale=1"
     },
     "canonical": "https://www.journopulse.com/world/heavy-rain-hits-uae-police-issue-road-safety-alert"
+  },
+
+ "/business/uk-nscale-pauses-anthropic-data-centre-construction-financing": {
+    "title": "Nscale Pauses $45bn Anthropic Data-Centre Project Amid Funding Challenges | JournoPulse",
+    "meta": {
+      "description": "UK AI infrastructure firm Nscale has paused its planned $45bn data-centre project as it works to secure financing, raising questions about the timeline for major AI infrastructure investment.",
+      "robots": "index, follow",
+      "googlebot-news": "index, follow",
+      "og:title": "Nscale Pauses $45bn Anthropic Data-Centre Project Amid Funding Challenges",
+      "og:description": "Nscale has paused its $45bn data-centre project while seeking financing, highlighting the funding challenges facing large-scale AI infrastructure developments.",
+      "og:type": "article",
+      "og:url": "https://journopulse.com/business/uk-nscale-pauses-anthropic-data-centre-construction-financing",
+      "og:site_name": "JournoPulse",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Nscale Pauses $45bn Anthropic Data-Centre Project",
+      "twitter:description": "Nscale pauses its planned $45bn AI data-centre project as it seeks financing.",
+      "twitter:site": "@JournoPulse",
+      "viewport": "width=device-width, initial-scale=1",
+      "canonical": "https://journopulse.com/business/uk-nscale-pauses-anthropic-data-centre-construction-financing"
+    }
+  },
+
+  "/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline": {
+    "title": "US Senate Fails to Advance Funding Bill as Government Shutdown Deadline Nears | JournoPulse",
+    "meta": {
+      "description": "The US Senate failed to advance its year-end government funding package after a procedural vote fell short of the 60-vote threshold, leaving negotiations unresolved ahead of the December 11 shutdown deadline.",
+      "robots": "index, follow",
+      "googlebot-news": "index, follow",
+      "og:title": "US Senate Fails to Advance Funding Bill as Shutdown Deadline Nears",
+      "og:description": "A Republican-led Senate funding proposal failed to advance, increasing uncertainty as lawmakers race to prevent a potential US government shutdown.",
+      "og:type": "article",
+      "og:url": "https://journopulse.com/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline",
+      "og:site_name": "JournoPulse",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "US Senate Funding Bill Fails Ahead of Shutdown Deadline",
+      "twitter:description": "Senate lawmakers remain divided after a funding bill failed to advance ahead of the December 11 government shutdown deadline.",
+      "twitter:site": "@JournoPulse",
+      "viewport": "width=device-width, initial-scale=1",
+      "canonical": "https://journopulse.com/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline"
+    }
+  },
+
+  "/world/uae-aid-agency-water-security-agreement-afghanistan-10-million": {
+    "title": "UAE Signs $10m Water-Security Agreement to Support Afghanistan | JournoPulse",
+    "meta": {
+      "description": "The UAE Aid Agency has signed a $10 million agreement with the Aga Khan Foundation to improve water and irrigation infrastructure in Afghanistan, with more than 150,000 people expected to benefit.",
+      "robots": "index, follow",
+      "googlebot-news": "index, follow",
+      "og:title": "UAE Signs $10m Water-Security Agreement for Afghanistan",
+      "og:description": "A $10 million UAE-Aga Khan Foundation partnership aims to strengthen water security, improve irrigation and support farming communities across Afghanistan.",
+      "og:type": "article",
+      "og:url": "https://journopulse.com/world/uae-aid-agency-water-security-agreement-afghanistan-10-million",
+      "og:site_name": "JournoPulse",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "UAE Announces $10m Water-Security Partnership for Afghanistan",
+      "twitter:description": "More than 150,000 people are expected to benefit from a UAE-backed agreement to improve water and irrigation infrastructure in Afghanistan.",
+      "twitter:site": "@JournoPulse",
+      "viewport": "width=device-width, initial-scale=1",
+      "canonical": "https://journopulse.com/world/uae-aid-agency-water-security-agreement-afghanistan-10-million"
+    }
   }
 }
+

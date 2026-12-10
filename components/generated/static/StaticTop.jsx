@@ -41,8 +41,8 @@ export default function StaticTop() {
             puertorico
           </a>
           {" "}
-          <a href="/bancredito">
-            Bancredito
+          <a href="/banking-regulation">
+            Banking & Regulation
           </a>
           {" "}
           <a href="/about">

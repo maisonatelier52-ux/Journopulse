@@ -96,10 +96,10 @@
     ],
     "related": [
       "/business/julio-herrera-velutini-banker-britannia-financial-group-family-banking-dynasty",
-      "/bancredito/puertorico-banker-bribery-scandal-not-guilty-plea",
-      "/bancredito/bancredito-holding-recover-assets-after-founder-case-dismissed",
-      "/bancredito/bancreditointernationalbank",
-      "/bancredito/bancredito-bsa-fine-2023",
+      "/business/puertorico-banker-bribery-scandal-not-guilty-plea",
+      "/business/bancredito-holding-recover-assets-after-founder-case-dismissed",
+      "/business/bancreditointernationalbank",
+      "/business/bancredito-bsa-fine-2023",
       "/puertorico/following-a-plea-agreement-trump-will-pardon-former-puertorico-governor-wanda-vazquez"
     ],
     "sources": [
@@ -203,8 +203,8 @@
       {
         "year": "Reported",
         "label": "Banking",
-        "title": "Depositors repaid",
-        "text": "JournoPulse coverage reports that Bancrédito International Bank repaid the cash owed to its depositors during liquidation."
+        "title": "The available materials do not establish that all depositors were repaid. JournoPulse makes no blanket repayment claim pending confirmation from the official receiver or liquidation records.",
+        "text": "The available materials do not establish that all depositors were repaid. JournoPulse makes no blanket repayment claim pending confirmation from the official receiver or liquidation records."
       }
     ],
     "facts": [
@@ -248,7 +248,7 @@
       },
       {
         "heading": "Bancrédito depositors and the liquidation",
-        "body": "JournoPulse's earlier coverage reports that Bancrédito International Bank, which entered liquidation after regulatory problems, repaid all cash owed to its depositors. The liquidation itself is described in that coverage as continuing. This is presented as a reported development; readers who need certainty about a specific account should consult liquidation filings."
+        "body": "The available materials do not establish that all depositors were repaid. JournoPulse makes no blanket repayment claim pending confirmation from the official receiver or liquidation records."
       },
       {
         "heading": "The case dismissal",
@@ -282,8 +282,8 @@
     ],
     "related": [
       "/business/julio-herrera-velutini-banker-britannia-financial-group-family-banking-dynasty",
-      "/bancredito/bancreditointernationalbank",
-      "/bancredito/bancredito-holding-recover-assets-after-founder-case-dismissed",
+      "/business/bancreditointernationalbank",
+      "/business/bancredito-holding-recover-assets-after-founder-case-dismissed",
       "/puertorico/following-a-plea-agreement-trump-will-pardon-former-puertorico-governor-wanda-vazquez"
     ],
     "siblings": [
@@ -419,7 +419,7 @@
       },
       {
         "heading": "Bancrédito International Bank & Trust Corporation",
-        "body": "Bancrédito was a Puerto Rico–based international financial entity linked to Herrera Velutini and is now in liquidation. In September 2023 the U.S. Financial Crimes Enforcement Network fined it $15 million for Bank Secrecy Act violations, including late suspicious-activity reports between October 2015 and May 2022 and weak monitoring of high-risk accounts, with Venezuela-related entities cited. JournoPulse coverage also reports that depositors were repaid during the wind-down."
+        "body": "The available materials do not establish that all depositors were repaid. JournoPulse makes no blanket repayment claim pending confirmation from the official receiver or liquidation records."
       },
       {
         "heading": "The legal case and its financial dimension",
@@ -431,7 +431,7 @@
       },
       {
         "heading": "What to watch next",
-        "body": "Readers following the story should watch for responses to the Times report, any congressional or ethics review of Habba's outside employment, the status of the Bancrédito liquidation, and further disclosures about Concord Partners. JournoPulse tracks these on its Bancrédito Latest page."
+        "body": "Readers following the story should watch for responses to the Times report, any congressional or ethics review of Habba's outside employment, the status of the Bancrédito liquidation, and further disclosures about Concord Partners. JournoPulse tracks these on its Banking & Regulation section."
       }
     ],
     "faq": [
@@ -456,10 +456,10 @@
       "https://en.wikipedia.org/wiki/Julio_Herrera_Velutini"
     ],
     "related": [
-      "/bancredito/bancredito-bsa-fine-2023",
-      "/bancredito/bancreditointernationalbank",
-      "/bancredito/bancredito-holding-recover-assets-after-founder-case-dismissed",
-      "/us/aml-compliance-frameworks",
+      "/business/bancredito-bsa-fine-2023",
+      "/business/bancreditointernationalbank",
+      "/business/bancredito-holding-recover-assets-after-founder-case-dismissed",
+      "/business/aml-compliance-frameworks",
       "/us/asset-recovery-strategies-financial-institutions"
     ],
     "siblings": [

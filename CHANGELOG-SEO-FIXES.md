@@ -56,3 +56,9 @@ Based on `JournoPulse_Complete_SEO_Audit_2026-11-27.pdf`. Nothing here guarantee
 - **"Add 2–4 quality news stories"**: not written here. News must come from verified sources and an editor's sign-off; invented or unsourced stories would damage the site. Send topics + source links and they can be drafted for editor review, then added with `node scripts/add-article.mjs`.
 - Real ad creatives, author social links and bios, the real FAA hero image: need your assets.
 - `next build` could not be run here (the installed `node_modules` are for another operating system). The validator passes, every new page was rendered to HTML in Node with exactly one H1 and no undefined values, and all JS/JSX parses. Run `npm run build` on your machine before deploying.
+
+
+## Follow-up correction – 2026-12-10
+- Removed the three India-focused draft additions; retained the original news archive.
+- Removed Bancrédito from the top-level category registry. Its four banking/legal stories now sit under Business → Banking & Regulation; the OPEC story sits under Business → Economy & Markets.
+- Added permanent redirects for all five former `/bancredito/...` article URLs and the former category/latest paths. Existing article content and slugs remain in the project.

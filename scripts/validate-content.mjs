@@ -398,7 +398,10 @@ try {
     if (
       r.destination.startsWith("/") &&
       !r.destination.startsWith("/topics") &&
-      !routes.has(r.destination)
+      !routes.has(r.destination) &&
+      !HUBS[r.destination.slice(1)] &&
+      !CATEGORY_ORDER.includes(r.destination.slice(1)) &&
+      !STATIC_KEYS.has(r.destination)
     ) {
       err(`redirect destination ${r.destination} is not a live article`);
     }

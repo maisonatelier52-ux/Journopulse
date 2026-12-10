@@ -125,7 +125,7 @@ export default function Page() {
                 Sports
               </li>
               <li>
-                Bancredito
+                Banking & Regulation
               </li>
               <li>
                 puertorico

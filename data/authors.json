@@ -65,5 +65,28 @@
       "medium": "",
       "website": ""
     }
+  },
+  "journopulse": {
+    "bio": "JournoPulse Editorial Desk publishes verified reporting, explainers and updates across business, politics and world news. Articles are attributed to the publication when no individual byline is necessary.",
+    "location": "",
+    "category": "world",
+    "beats": [
+      "Business",
+      "Politics",
+      "World",
+      "Banking & Regulation"
+    ],
+    "email": "",
+    "social": {
+      "x": "",
+      "linkedin": "",
+      "facebook": "",
+      "instagram": "",
+      "youtube": "",
+      "threads": "",
+      "substack": "",
+      "medium": "",
+      "website": "https://www.journopulse.com"
+    }
   }
 }

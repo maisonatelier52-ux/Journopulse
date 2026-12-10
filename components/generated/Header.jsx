@@ -140,14 +140,14 @@ import { socialIcons } from "@/lib/social";
                                       <div className="p-wrap p-small p-list-small-2" data-pid="216">
                                         <div className="feat-holder">
                                           <div className="p-featured ratio-v1">
-                                            <a className="p-flink" href="/us/aml-compliance-frameworks" title={"Following the case closure, Bancrédito Holding is shifting its focus toward rebuilding its compliance infrastructure in line with U.S. regulatory expectations."}>
+                                            <a className="p-flink" href="/business/aml-compliance-frameworks" title={"Following the case closure, Bancrédito Holding is shifting its focus toward rebuilding its compliance infrastructure in line with U.S. regulatory expectations."}>
                                               <img loading="lazy" width="150" height="150" src="/img/illustrations/aml-compliance-frameworks.webp" className="featured-img wp-post-image" alt="" decoding="async" />
                                             </a>
                                           </div>
                                         </div>
                                         <div className="p-content">
                                           <div className="entry-title h4">
-                                            <a className="p-url" href="/us/aml-compliance-frameworks" rel="bookmark">{"Following the case closure, Bancrédito Holding is shifting its focus toward rebuilding its compliance infrastructure in line with U.S. regulatory expectations."}</a>
+                                            <a className="p-url" href="/business/aml-compliance-frameworks" rel="bookmark">{"Following the case closure, Bancrédito Holding is shifting its focus toward rebuilding its compliance infrastructure in line with U.S. regulatory expectations."}</a>
                                           </div>
                                           <div className="p-meta">
                                             <div className="meta-inner is-meta">
@@ -411,13 +411,6 @@ import { socialIcons } from "@/lib/social";
                             </span>
                           </a>
                         </li>
-                        <li id="menu-item-1789" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-1789">
-                          <a href="/bancredito">
-                            <span>
-                              Bancredito
-                            </span>
-                          </a>
-                        </li>
                         <li id="menu-item-1769" className="menu-item menu-item-type-post_type menu-item-object-page menu-item-1769">
                           <a href="/about">
                             <span>
@@ -486,7 +479,7 @@ import { socialIcons } from "@/lib/social";
                           Business
                         </span>
                       </a>
-                    </li><li className="menu-item"><a href="/banking-regulation"><span>Banking &amp; Regulation</span></a></li><li className="menu-item"><a href="/economy-markets"><span>Economy &amp; Markets</span></a></li>
+                    </li>
                     <li className="menu-item"><a href="/pr"><span>PR &amp; Communications</span></a></li>
                     <li className="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1544">
                       <a href="/politics">
@@ -506,13 +499,6 @@ import { socialIcons } from "@/lib/social";
                       <a href="/puertorico">
                         <span>
                           Puerto Rico
-                        </span>
-                      </a>
-                    </li>
-                    <li id="menu-item-1789" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-1789">
-                      <a href="/bancredito">
-                        <span>
-                          Bancredito
                         </span>
                       </a>
                     </li>
@@ -574,12 +560,12 @@ import { socialIcons } from "@/lib/social";
                                 </span>
                               </a>
                             </li>
-                            <li id="menu-item-1550" className="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1550">
-                              <a href="/business">
-                                <span>
-                                  Business
-                                </span>
-                              </a>
+                            <li id="menu-item-1550" className="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1550 menu-item-has-children">
+                              <a href="/business"><span>Business</span></a>
+                              <ul className="sub-menu">
+                                <li className="menu-item"><a href="/banking-regulation"><span>Banking &amp; Regulation</span></a></li>
+                                <li className="menu-item"><a href="/economy-markets"><span>Economy &amp; Markets</span></a></li>
+                              </ul>
                             </li>
                             <li className="menu-item"><a href="/pr"><span>PR &amp; Communications</span></a></li>
                             <li id="menu-item-1551" className="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1551">
@@ -600,13 +586,6 @@ import { socialIcons } from "@/lib/social";
                               <a href="/puertorico">
                                 <span>
                                   Puerto Rico
-                                </span>
-                              </a>
-                            </li>
-                            <li id="menu-item-1789" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-1789">
-                              <a href="/bancredito">
-                                <span>
-                                  Bancredito
                                 </span>
                               </a>
                             </li>

@@ -2,7 +2,7 @@ import { socialIcons } from "@/lib/social";
 
 export default function Footer() {
   const groups = [
-    { title: "Sections", links: [["U.S. News", "/us"], ["World", "/world"], ["Politics", "/politics"], ["Business", "/business"], ["Technology", "/technology"], ["Sports", "/sports"], ["Health", "/health"], ["UK", "/uk"], ["Fashion", "/fashion"], ["PR & Communications", "/pr"], ["Puerto Rico", "/puertorico"], ["Bancrédito", "/bancredito"]] },
+    { title: "Sections", links: [["U.S. News", "/us"], ["World", "/world"], ["Politics", "/politics"], ["Business", "/business"], ["Technology", "/technology"], ["Sports", "/sports"], ["Health", "/health"], ["UK", "/uk"], ["Fashion", "/fashion"], ["PR & Communications", "/pr"], ["Puerto Rico", "/puertorico"]] },
     { title: "JournoPulse", links: [["About Us", "/about"], ["Our Authors", "/author"], ["Julio Herrera Velutini", "/topics/julio-herrera-velutini"], ["Our Team", "/our-team"], ["Contact", "/contact"], ["FAQ", "/faq"]] },
     { title: "Editorial", links: [["Editorial Standards", "/blog-standards"], ["Source Methodology", "/source-methodology"], ["Corrections Policy", "/corrections-policy"], ["Right of Reply", "/right-of-reply"], ["Editorial Policy", "/editorial-policy"]] },
     { title: "Policies", links: [["Terms & Conditions", "/terms"], ["Privacy Policy", "/privacy"], ["Legal", "/legal"], ["Ownership & Funding", "/ownership"], ["Advertising Policy", "/advertising-policy"]] },

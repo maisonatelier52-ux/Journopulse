@@ -392,9 +392,9 @@ export default function PillarPage({ p }) {
                     </a>
                   );
                 })}
-                <a className="pl-related-card" href="/bancredito/latest">
+                <a className="pl-related-card" href="/banking-regulation">
                   <span className="pl-related-category">Latest</span>
-                  <h3>Bancrédito Latest News</h3>
+                  <h3>Banking & Regulation News</h3>
                   <span className="pl-related-cta">See the latest <span aria-hidden="true">→</span></span>
                 </a>
               </div>

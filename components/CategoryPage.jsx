@@ -51,14 +51,6 @@ export default function CategoryPage({ category }) {
             <h1 className="cate-sec-long-time-title">{meta.h1}</h1>
             <p className="cate-sec-long-time-intro">{meta.intro}</p>
 
-            {category === "bancredito" && (
-              <p className="cate-sec-long-time-intro">
-                <a href="/bancredito/latest">
-                  <strong>Read the Bancrédito latest news and timeline →</strong>
-                </a>
-              </p>
-            )}
-
             {category === "pr" && (
               <div className="pr-category-topics">
                 <span>Corporate PR</span>

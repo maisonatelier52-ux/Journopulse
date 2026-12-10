@@ -1,7 +1,6 @@
 import { allArticles } from "@/lib/articles";
 import { getAuthors } from "@/lib/authors";
 import { allPillars } from "@/lib/pillars";
-import { LATEST_UPDATED } from "@/lib/bancreditoLatest";
 import { buildSitemapEntries } from "@/lib/contentCore.mjs";
 
 // Explicit registry of static pages. Nothing is derived from data/seo.json any more, so a stale
@@ -17,6 +16,5 @@ export default function sitemap() {
     staticPages: STATIC_PAGES,
     authors: getAuthors(),
     pillars: allPillars,
-    latestHub: LATEST_UPDATED,
   });
 }

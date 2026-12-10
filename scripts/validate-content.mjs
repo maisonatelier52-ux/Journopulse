@@ -225,7 +225,12 @@ for (const [k, v] of Object.entries(seo)) {
     err(`seo.json: stale key ${k} (no such page)`);
   }
 
-  if (routes.has(k) && v.canonical !== ORIGIN + k) {
+  // Support both SEO canonical schemas:
+  // 1. canonical at the top level
+  // 2. canonical inside meta
+  const canonical = v?.meta?.canonical ?? v?.canonical;
+
+  if (routes.has(k) && canonical !== ORIGIN + k) {
     err(`seo.json: canonical mismatch for ${k}`);
   }
 

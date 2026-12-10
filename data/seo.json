@@ -10919,9 +10919,7 @@
   },
 
 
- 
-
-  "/business/uk-nscale-pauses-anthropic-data-centre-construction-financing": {
+"/business/uk-nscale-pauses-anthropic-data-centre-construction-financing": {
     "title": "Nscale Pauses $45bn Anthropic Data-Centre Project Amid Funding Challenges | JournoPulse",
     "meta": {
       "description": "UK AI infrastructure firm Nscale has paused its planned $45bn data-centre project as it works to secure financing, raising questions about the timeline for major AI infrastructure investment.",
@@ -10930,7 +10928,7 @@
       "og:title": "Nscale Pauses $45bn Anthropic Data-Centre Project Amid Funding Challenges",
       "og:description": "Nscale has paused its $45bn data-centre project while seeking financing, highlighting the funding challenges facing large-scale AI infrastructure developments.",
       "og:type": "article",
-      "og:url": "https://www.journopulse.com/business/uk-nscale-pauses-anthropic-data-centre-construction-financing",
+     "og:url": "https://www.journopulse.com/business/uk-nscale-pauses-anthropic-data-centre-construction-financing",
       "og:site_name": "JournoPulse",
       "og:image": "https://www.journopulse.com/img/illustrations/nvidia-leadership-ai-business.webp",
       "og:image:secure_url": "https://www.journopulse.com/img/illustrations/nvidia-leadership-ai-business.webp",
@@ -10949,7 +10947,7 @@
     }
   },
 
-  "/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline": {
+  "/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline":{
     "title": "US Senate Fails to Advance Funding Bill as Government Shutdown Deadline Nears | JournoPulse",
     "meta": {
       "description": "The US Senate failed to advance its year-end government funding package after a procedural vote fell short of the 60-vote threshold, leaving negotiations unresolved ahead of the December 11 shutdown deadline.",
@@ -10958,7 +10956,7 @@
       "og:title": "US Senate Fails to Advance Funding Bill as Shutdown Deadline Nears",
       "og:description": "A Republican-led Senate funding proposal failed to advance, increasing uncertainty as lawmakers race to prevent a potential US government shutdown.",
       "og:type": "article",
-      "og:url": "https://www.journopulse.com/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline",
+     "og:url": "https://www.journopulse.com/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline",
       "og:site_name": "JournoPulse",
       "og:image": "https://www.journopulse.com/img/illustrations/trump-republicans-communist-attacks-democrats-midterms.webp",
       "og:image:secure_url": "https://www.journopulse.com/img/illustrations/trump-republicans-communist-attacks-democrats-midterms.webp",
@@ -10973,11 +10971,11 @@
       "twitter:image:alt": "Illustrative image representing political debate in the United States Congress.",
       "twitter:site": "@JournoPulse",
       "viewport": "width=device-width, initial-scale=1",
-      "canonical": "https://www.journopulse.com/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline"
+       "canonical": "https://www.journopulse.com/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline"
     }
   },
 
-  "/world/uae-aid-agency-water-security-agreement-afghanistan-10-million": {
+"/world/uae-aid-agency-water-security-agreement-afghanistan-10-million":  {
     "title": "UAE Signs $10m Water-Security Agreement to Support Afghanistan | JournoPulse",
     "meta": {
       "description": "The UAE Aid Agency has signed a $10 million agreement with the Aga Khan Foundation to improve water and irrigation infrastructure in Afghanistan, with more than 150,000 people expected to benefit.",
@@ -11001,8 +10999,7 @@
       "twitter:image:alt": "Illustrative UAE weather image; not a photograph of the Afghanistan water-security project.",
       "twitter:site": "@JournoPulse",
       "viewport": "width=device-width, initial-scale=1",
-      "canonical": "https://www.journopulse.com/world/uae-aid-agency-water-security-agreement-afghanistan-10-million"
-    }
+      "canonical": "https://www.journopulse.com/world/uae-aid-agency-water-security-agreement-afghanistan-10-million"    }
   }
 }
 

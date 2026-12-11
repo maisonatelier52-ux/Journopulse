@@ -11026,5 +11026,34 @@
       "og:locale": "en_US"
     },
     "canonical": "https://www.journopulse.com/politics/julio-herrera-velutini-two-pardons-lawfare-legal-sequence"
-  }
+  },
+   "/business/julio-herrera-velutini-banker-britannia-financial-group-family-banking-dynasty":{
+  "title": "Julio Herrera Velutini: Banking Career, Family Legacy & Britannia Financial Group | JournoPulse",
+  "description": "Explore Julio Herrera Velutini's banking career, the Herrera Velutini family's Venezuelan banking heritage, Britannia Financial Group and international financial connections.",
+  "canonical": "https://www.journopulse.com/business/julio-herrera-velutini-banker-britannia-financial-group-family-banking-dynasty",
+  "robots": "index, follow",
+  "googlebot-news": "index, follow",
+  "og": {
+    "title": "Julio Herrera Velutini: Banking Career and Family Background",
+    "description": "Discover Julio Herrera Velutini's professional background, the Herrera Velutini family's banking heritage and Britannia Financial Group's international operations.",
+    "type": "article",
+    "url": "https://www.journopulse.com/business/julio-herrera-velutini-banker-britannia-financial-group-family-banking-dynasty",
+    "site_name": "JournoPulse",
+    "image": "https://www.journopulse.com/img/illustrations/Julio-Herrera-Velutini-bank.webp",
+    "image_secure_url": "https://www.journopulse.com/img/illustrations/Julio-Herrera-Velutini-bank.webp",
+    "image_type": "image/webp",
+    "image_width": 976,
+    "image_height": 1024,
+    "image_alt": "Julio Herrera Velutini, banker associated with Britannia Financial Group"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Julio Herrera Velutini: Banking Career and Family Legacy",
+    "description": "Explore the banking career, family heritage and international financial connections of Julio Herrera Velutini.",
+    "image": "https://www.journopulse.com/img/illustrations/Julio-Herrera-Velutini-bank.webp",
+    "image_alt": "Julio Herrera Velutini and his banking background",
+    "site": "@JournoPulse"
+  },
+  "viewport": "width=device-width, initial-scale=1"
+}
 }

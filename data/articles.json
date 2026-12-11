@@ -33,7 +33,6 @@
     "author": {
       "name": "JournoPulse",
       "job": "Editorial Desk",
-      
       "slug": "journopulse"
     },
     "keywords": [
@@ -43,69 +42,67 @@
       "United Kingdom"
     ]
   },
- 
-{
-  "slug": "us-senate-funding-bill-fails-to-advance-shutdown-deadline",
-  "category": "politics",
-  "route": "/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline",
-  "categoryName": "Politics",
-  "title": "US Senate Fails to Advance Its Own Funding Plan as Shutdown Deadline Nears",
-  "tagline": "A Republican-led Senate procedural vote fell short of the 60 votes needed to advance a year-end funding package, leaving negotiations unresolved ahead of the government shutdown deadline.",
-  "image": {
-    "src": "/img/illustrations/trump-republicans-communist-attacks-democrats-midterms.webp",
-    "alt": "Illustrative image representing political debate in the United States Congress.",
-    "width": 1536,
-    "height": 1024
-  },
-  "imageCaption": "Illustrative image; not a photograph of the specific Senate vote.",
-  "published": {
-    "text": "Published: December 10, 2026",
-    "datetime": "2026-12-10T09:00:00+00:00"
-  },
-  "updated": {
-    "text": "Last updated: December 10, 2026",
-    "datetime": "2026-12-10T10:30:00+00:00"
-  },
-  "bodyHtml": "<p>The United States Senate failed to advance its own year-end government funding package, adding uncertainty to negotiations aimed at preventing a federal shutdown. Reuters reported on December 10 that the Republican-led chamber's procedural vote did not reach the 60-vote threshold required to move the measure forward.</p>\n<h2>What Was in the Proposal?</h2>\n<p>The package was designed to fund federal agencies through March 19, 2027, and included policy measures covering agriculture, defence and other areas. The failed procedural vote means the proposal did not proceed at that stage; it does not, by itself, mean that a government shutdown has begun.</p>\n<h2>How the Senate Vote Unfolded</h2>\n<p>The Senate procedural motion failed by 45 votes to 50, falling short of the 60 votes required to advance the funding package. The result prevented the legislation from moving forward at that stage, leaving negotiations over federal spending unresolved.</p>\n<p>Six Republicans, including John Kennedy, Mike Lee, Rand Paul, Eric Schmitt, Rick Scott and Senate Majority Leader John Thune, opposed advancing the measure. Thune switched his vote from yes to no, preserving the procedural option to bring the proposal back for consideration.</p>\n<h2>Republican Opposition and Senate Divisions</h2>\n<p>The Republican opposition highlighted disagreements within the party over the proposed funding strategy. The procedural vote should not be interpreted as a final rejection of every possible funding agreement. Senators can continue negotiations and consider another legislative route.</p>\n<h2>House Passes a Different Funding Proposal</h2>\n<p>The House of Representatives had approved a separate temporary funding measure by a vote of 344 to 74. The proposal would extend funding for most federal agencies through March 19, 2027, while providing full-year funding for certain government operations, including military construction, the Department of Veterans Affairs and the legislative branch.</p>\n<p>The contrasting approaches in the two chambers created another challenge for congressional leaders. Any agreement must secure approval from both the House and Senate before being sent to the president.</p>\n<h2>Why Democrats Objected to the Senate Package</h2>\n<p>Some Senate Democrats said they were unwilling to advance the broader package before receiving and reviewing its complete legislative text. Others indicated that they preferred consideration of the narrower funding proposal approved by the House.</p>\n<p>Disagreements also involved additional policy provisions included in the broader legislation, making negotiations more complicated than a straightforward temporary funding extension.</p>\n<h2>Government Shutdown Deadline</h2>\n<p>Existing federal funding was scheduled to expire at the end of Friday, December 11, 2026. Without an enacted funding extension or another approved measure, parts of the federal government could face a shutdown.</p>\n<p>A failed procedural vote does not itself trigger a shutdown. The outcome depends on whether Congress passes and the president signs an alternative funding measure before the deadline.</p>\n<h2>What Happens Next?</h2>\n<p>Lawmakers have several possible routes: reconsidering the Senate proposal, negotiating changes to the legislation or advancing the House-approved temporary funding measure.</p>\n<p>The immediate priority is to find a proposal that can pass both chambers in time. Until legislation is approved and signed, the possibility of a partial government shutdown remains unresolved.</p>\n<h2>What a Shutdown Could Mean</h2>\n<p>If funding authority expires without replacement legislation, federal agencies could implement contingency plans. The effect on government employees and public services would depend on the agencies involved, available funding and the duration of any shutdown.</p>\n<p>Some government operations may continue under separate funding arrangements or legal requirements, while other activities could be paused. The precise impact would become clearer if a shutdown actually occurred.</p>\n<h2>Source and Reporting Note</h2>\n<p>This article summarises reporting from Reuters, the Associated Press and Anadolu Agency published on December 9 and 10, 2026. Vote figures and legislative developments reflect the information available at the time of the reports. A failed procedural vote is distinct from a final legislative rejection or an actual government shutdown.</p>",
-  "sources": [
-    {
-      "name": "Reuters",
-      "title": "US Senate fails to advance its own government funding bill to avert a shutdown",
-      "date": "December 10, 2026",
-      "url": "https://www.reuters.com/world/us/us-senate-fails-advance-its-own-government-funding-bill-avert-shutdown-2026-12-10/"
+  {
+    "slug": "us-senate-funding-bill-fails-to-advance-shutdown-deadline",
+    "category": "politics",
+    "route": "/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline",
+    "categoryName": "Politics",
+    "title": "US Senate Fails to Advance Its Own Funding Plan as Shutdown Deadline Nears",
+    "tagline": "A Republican-led Senate procedural vote fell short of the 60 votes needed to advance a year-end funding package, leaving negotiations unresolved ahead of the government shutdown deadline.",
+    "image": {
+      "src": "/img/illustrations/trump-republicans-communist-attacks-democrats-midterms.webp",
+      "alt": "Illustrative image representing political debate in the United States Congress.",
+      "width": 1536,
+      "height": 1024
     },
-    {
-      "name": "Associated Press",
-      "title": "The House passes a short-term government funding bill to avoid a looming shutdown",
-      "date": "December 10, 2026",
-      "url": "https://www.opb.org/article/2026/12/09/the-house-passes-a-short-term-government-funding-bill-to-avoid-a-looming-shutdown/"
+    "imageCaption": "Illustrative image; not a photograph of the specific Senate vote.",
+    "published": {
+      "text": "Published: December 10, 2026",
+      "datetime": "2026-12-10T09:00:00+00:00"
     },
-    {
-      "name": "Anadolu Agency",
-      "title": "US Senate fails to advance government funding bill to avert Dec. 11 shutdown",
-      "date": "December 10, 2026",
-      "url": "https://www.aa.com.tr/en/americas/us-senate-fails-to-advance-government-funding-bill-to-avert-dec-11-shutdown/4153785"
-    }
-  ],
-  "author": {
-    "name": "JournoPulse",
-    "job": "Editorial Desk",
-    "slug": "journopulse"
+    "updated": {
+      "text": "Last updated: December 10, 2026",
+      "datetime": "2026-12-10T10:30:00+00:00"
+    },
+    "bodyHtml": "<p>The United States Senate failed to advance its own year-end government funding package, adding uncertainty to negotiations aimed at preventing a federal shutdown. Reuters reported on December 10 that the Republican-led chamber's procedural vote did not reach the 60-vote threshold required to move the measure forward.</p>\n<h2>What Was in the Proposal?</h2>\n<p>The package was designed to fund federal agencies through March 19, 2027, and included policy measures covering agriculture, defence and other areas. The failed procedural vote means the proposal did not proceed at that stage; it does not, by itself, mean that a government shutdown has begun.</p>\n<h2>How the Senate Vote Unfolded</h2>\n<p>The Senate procedural motion failed by 45 votes to 50, falling short of the 60 votes required to advance the funding package. The result prevented the legislation from moving forward at that stage, leaving negotiations over federal spending unresolved.</p>\n<p>Six Republicans, including John Kennedy, Mike Lee, Rand Paul, Eric Schmitt, Rick Scott and Senate Majority Leader John Thune, opposed advancing the measure. Thune switched his vote from yes to no, preserving the procedural option to bring the proposal back for consideration.</p>\n<h2>Republican Opposition and Senate Divisions</h2>\n<p>The Republican opposition highlighted disagreements within the party over the proposed funding strategy. The procedural vote should not be interpreted as a final rejection of every possible funding agreement. Senators can continue negotiations and consider another legislative route.</p>\n<h2>House Passes a Different Funding Proposal</h2>\n<p>The House of Representatives had approved a separate temporary funding measure by a vote of 344 to 74. The proposal would extend funding for most federal agencies through March 19, 2027, while providing full-year funding for certain government operations, including military construction, the Department of Veterans Affairs and the legislative branch.</p>\n<p>The contrasting approaches in the two chambers created another challenge for congressional leaders. Any agreement must secure approval from both the House and Senate before being sent to the president.</p>\n<h2>Why Democrats Objected to the Senate Package</h2>\n<p>Some Senate Democrats said they were unwilling to advance the broader package before receiving and reviewing its complete legislative text. Others indicated that they preferred consideration of the narrower funding proposal approved by the House.</p>\n<p>Disagreements also involved additional policy provisions included in the broader legislation, making negotiations more complicated than a straightforward temporary funding extension.</p>\n<h2>Government Shutdown Deadline</h2>\n<p>Existing federal funding was scheduled to expire at the end of Friday, December 11, 2026. Without an enacted funding extension or another approved measure, parts of the federal government could face a shutdown.</p>\n<p>A failed procedural vote does not itself trigger a shutdown. The outcome depends on whether Congress passes and the president signs an alternative funding measure before the deadline.</p>\n<h2>What Happens Next?</h2>\n<p>Lawmakers have several possible routes: reconsidering the Senate proposal, negotiating changes to the legislation or advancing the House-approved temporary funding measure.</p>\n<p>The immediate priority is to find a proposal that can pass both chambers in time. Until legislation is approved and signed, the possibility of a partial government shutdown remains unresolved.</p>\n<h2>What a Shutdown Could Mean</h2>\n<p>If funding authority expires without replacement legislation, federal agencies could implement contingency plans. The effect on government employees and public services would depend on the agencies involved, available funding and the duration of any shutdown.</p>\n<p>Some government operations may continue under separate funding arrangements or legal requirements, while other activities could be paused. The precise impact would become clearer if a shutdown actually occurred.</p>\n<h2>Source and Reporting Note</h2>\n<p>This article summarises reporting from Reuters, the Associated Press and Anadolu Agency published on December 9 and 10, 2026. Vote figures and legislative developments reflect the information available at the time of the reports. A failed procedural vote is distinct from a final legislative rejection or an actual government shutdown.</p>",
+    "sources": [
+      {
+        "name": "Reuters",
+        "title": "US Senate fails to advance its own government funding bill to avert a shutdown",
+        "date": "December 10, 2026",
+        "url": "https://www.reuters.com/world/us/us-senate-fails-advance-its-own-government-funding-bill-avert-shutdown-2026-12-10/"
+      },
+      {
+        "name": "Associated Press",
+        "title": "The House passes a short-term government funding bill to avoid a looming shutdown",
+        "date": "December 10, 2026",
+        "url": "https://www.opb.org/article/2026/12/09/the-house-passes-a-short-term-government-funding-bill-to-avoid-a-looming-shutdown/"
+      },
+      {
+        "name": "Anadolu Agency",
+        "title": "US Senate fails to advance government funding bill to avert Dec. 11 shutdown",
+        "date": "December 10, 2026",
+        "url": "https://www.aa.com.tr/en/americas/us-senate-fails-to-advance-government-funding-bill-to-avert-dec-11-shutdown/4153785"
+      }
+    ],
+    "author": {
+      "name": "JournoPulse",
+      "job": "Editorial Desk",
+      "slug": "journopulse"
+    },
+    "keywords": [
+      "US Senate funding bill",
+      "US government shutdown",
+      "Senate procedural vote",
+      "John Thune",
+      "US Congress",
+      "Republican senators",
+      "Democratic senators",
+      "House funding proposal",
+      "December 2026 politics",
+      "United States politics"
+    ]
   },
-  "keywords": [
-    "US Senate funding bill",
-    "US government shutdown",
-    "Senate procedural vote",
-    "John Thune",
-    "US Congress",
-    "Republican senators",
-    "Democratic senators",
-    "House funding proposal",
-    "December 2026 politics",
-    "United States politics"
-  ]
-},
-
   {
     "slug": "uae-aid-agency-water-security-agreement-afghanistan-10-million",
     "category": "world",
@@ -140,7 +137,6 @@
     "author": {
       "name": "JournoPulse",
       "job": "Editorial Desk",
-     
       "slug": "journopulse"
     },
     "keywords": [
@@ -150,7 +146,67 @@
       "United Arab Emirates"
     ]
   },
-  
+  {
+    "slug": "julio-herrera-velutini-two-pardons-lawfare-legal-sequence",
+    "category": "politics",
+    "subcategory": "courts-justice",
+    "route": "/politics/julio-herrera-velutini-two-pardons-lawfare-legal-sequence",
+    "categoryName": "Politics",
+    "subcategoryName": "Courts & Justice",
+    "title": "Julio Herrera Velutini’s Two Pardons: What the Court Record Shows",
+    "image": {
+      "src": "/img/illustrations/julio-herrera-velutini-two-pardons-courts-justice.jpg",
+      "alt": "Julio Herrera Velutini in a navy suit, blue tie and sunglasses",
+      "width": 1600,
+      "height": 900
+    },
+    "imageCaption": "Photograph supplied for this article.",
+    "published": {
+      "text": "Published: December 10, 2026",
+      "datetime": "2026-12-10T23:00:00+05:30"
+    },
+    "updated": {
+      "text": "Last updated: December 11, 2026",
+      "datetime": "2026-12-11T10:00:00+05:30"
+    },
+    "sections": [
+      "courts-justice"
+    ],
+    "tagline": "The public warrants confirm two separate grants. Sánchez’s account explains why the defense says a second intervention became necessary.",
+    "bodyHtml": "<p><strong>Two presidential pardon warrants sit behind the argument Julio Herrera Velutini's defense is now making about lawfare. They give the debate a firmer starting point than speculation about who knew whom or which event happened first in a newspaper narrative.</strong></p>\n<p>The Justice Department publishes a January 15 warrant referencing the 2022 case and a January 20 warrant naming the separate 2025 misdemeanor case. Both grant full and unconditional pardons to Herrera Velutini. The existence of two instruments is a documented fact. The explanation for why the second became necessary comes from his attorney.</p>\n<p>In HispanoPost's December 8 interview report, Lily Ann Sánchez said prosecutors took the position that the first pardon did not cover the misdemeanor. The defense therefore returned to the president to obtain an additional grant expressly addressing it.</p>\n<blockquote><p>“President Trump had to sign two pardons,” she said.</p></blockquote>\n<h2>The record and the interpretation</h2>\n<p>Sánchez described the prosecution's position as improper. In the defense's telling, the episode shows a determination to keep the case alive after the president had already intervened.</p>\n<p><strong>The published warrants establish their dates and case references. They do not independently establish the prosecutor's intentions or resolve every dispute about the first instrument's legal reach.</strong> That distinction allows the defense's criticism to be stated accurately without converting its interpretation into a court ruling.</p>\n<p>Still, its question is substantial. Why did a case that had already moved from serious charges to a misdemeanor require a further presidential act before it could finally end?</p>\n<p>For the defense, the answer belongs to a broader account of institutional resistance. Sánchez argues that the misdemeanor resolution itself reflected the weakness of the original prosecution and that continued proceedings after the first pardon extended an already unjust experience.</p>\n<p>Those are disputed assessments. They are also central to understanding what the lawfare allegation actually concerns: the use of a legal process, in the defendants' view, to maintain pressure beyond what the underlying conduct justified.</p>\n<h2>The court’s recorded disposition</h2>\n<p>The next documented step was a January 27 judgment of dismissal in the misdemeanor case, No. 3:25-cr-00297. The court marked the case dismissed as moot in view of the pardon and Herrera Velutini's acceptance of it.</p>\n<p>That describes the outcome of this case. It should not be inflated into a guarantee about every possible proceeding or investigation involving any person connected to the controversy.</p>\n<p>Nor was the dismissal a trial verdict on the original accusations. Herrera Velutini had entered a misdemeanor guilty plea in 2025. A pardon is legally distinct from an acquittal, as the Justice Department's clemency guidance explains when distinguishing forgiveness from innocence.</p>\n<p><strong>Accuracy about that limit does not weaken the defense's right to challenge the prosecution. It makes the challenge intelligible.</strong> The defense says the process was politically motivated and disproportionate; the documents establish the clemency steps and the resulting dismissal.</p>\n<h2>The missing perspective in the public argument</h2>\n<p>Much of the renewed controversy concerns Alina Habba Mildon's reported employment by Concord Partners and family donations. Sánchez denies any connection between Habba's role and the clemency process, identifying Christopher Kise as the attorney who handled it.</p>\n<p>That controversy can be investigated without making the prosecution's own history disappear. The legal sequence is part of the story even when it complicates a more dramatic account of money and access.</p>\n<p>Former FBI agent Mark Rossini told HispanoPost that the defendants experienced the case as political from beginning to end. His account presents clemency as relief from that process, rather than evidence of a new offense.</p>\n<p>Readers can assess that interpretation critically while recognizing that two questions deserve separate answers: whether the prosecution was fair, and whether any improper conduct surrounded the pardon. Suspicion about the latter cannot settle the former.</p>\n<p><strong>The two warrants do not prove lawfare. They do establish a sequence that any serious account must confront.</strong> A debate conducted around those documents, the defense's explanation, and the court's actual disposition would be more informative than one driven by implication alone.</p>",
+    "sources": [
+      {
+        "name": "U.S. Department of Justice",
+        "title": "January 15 and January 20 pardon warrants; clemency guidance",
+        "type": "official records referenced in supplied article"
+      },
+      {
+        "name": "U.S. District Court",
+        "title": "January 27 judgment of dismissal, case No. 3:25-cr-00297",
+        "type": "court record referenced in supplied article"
+      },
+      {
+        "name": "HispanoPost",
+        "title": "December 8 interview report with attorney Lily Ann Sánchez",
+        "type": "interview report referenced in supplied article"
+      }
+    ],
+    "author": {
+      "name": "JournoPulse",
+      "job": "Editorial Desk",
+      "slug": "journopulse"
+    },
+    "keywords": [
+      "Julio Herrera Velutini",
+      "Julio Herrera Velutini pardon",
+      "two presidential pardons",
+      "Trump pardon",
+      "Puerto Rico banker case",
+      "court dismissal",
+      "executive clemency",
+      "Courts & Justice"
+    ]
+  },
   {
     "slug": "huang-tells-congress-no-sensitive-nvidia-data-shared-chip-diversion-questions",
     "category": "technology",
@@ -1640,7 +1696,7 @@
     "title": "Julio Herrera Velutini: Banking Career and Family Background",
     "tagline": "From Venezuela's historic banking institutions to London's international financial sector, explore Julio Herrera Velutini's career, family heritage and Britannia Financial Group.",
     "image": {
-      "src": "/img/illustrations/Julio-Herrera-Velutini-19.jpg",
+      "src": "/img/illustrations/Julio-Herrera-Velutini-bank.webp",
       "alt": "Julio Herrera Velutini, banker and head of Britannia Financial Group",
       "width": 976,
       "height": 1024,

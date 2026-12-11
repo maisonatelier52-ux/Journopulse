@@ -23,7 +23,7 @@ export default function PopularNews({ exclude }) {
             {g.items.map((a) => (
               <li key={a.route}>
                 <a href={a.route}>{a.title}</a>
-                <span className="jp-popular-meta">{a.categoryName} · {formatDate(a)}</span>
+                <span className="jp-popular-meta">{a.subcategoryName || a.categoryName} · {formatDate(a)}</span>
               </li>
             ))}
           </ol>

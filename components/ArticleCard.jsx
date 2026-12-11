@@ -19,7 +19,7 @@ export default function ArticleCard({ a }) {
         </a>
 
         <span className="cat-sec-grid-layout-category">
-          {CATEGORY_LABELS[a.category] || a.categoryName}
+          {a.subcategoryName || CATEGORY_LABELS[a.category] || a.categoryName}
         </span>
       </div>
 

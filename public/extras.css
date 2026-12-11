@@ -121,7 +121,7 @@
 .jp-byline span{color:#666}
 .jp-profile-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:40px;align-items:start;margin-top:18px}
 .jp-profile-hero{margin:0 0 22px}
-.jp-profile-hero img{width:100%;height:auto;max-height:560px;object-fit:cover;object-position:top;display:block;border-radius:6px}
+.jp-profile-hero img{width:100%;height:auto;max-height:560px;object-fit:cover;display:block;border-radius:6px}
 .jp-profile-hero figcaption{font-size:.85rem;color:#666;margin-top:6px}
 .jp-facts{background:#faf6ee;border:1px solid #eadfc8;border-radius:8px;padding:18px 20px;margin:0 0 24px}
 .jp-facts h2{font-size:1rem;text-transform:uppercase;letter-spacing:.08em;margin:0 0 12px}

@@ -13,7 +13,7 @@ function StoryList({ title, subtitle, items, className = "" }) {
       <ol>{items.map((a, i) => (
         <li key={a.route}>
           <span className="jp-editorial-rank">{String(i + 1).padStart(2, "0")}</span>
-          <div><a href={a.route}>{a.title}</a><small>{a.categoryName || a.category} · {formatDate(a)}</small></div>
+          <div><a href={a.route}>{a.title}</a><small>{a.subcategoryName || a.categoryName || a.category} · {formatDate(a)}</small></div>
         </li>
       ))}</ol>
     </section>

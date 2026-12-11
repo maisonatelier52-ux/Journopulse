@@ -34,10 +34,10 @@ export default function ArticleView({ a }) {
     <main className="site-wrap jp-article-page">
       <article className={`jp-article ${"category-" + a.category}`} id={"post-" + a.slug}>
         <nav className="jp-article-breadcrumb" aria-label="Breadcrumb">
-          <a href="/">Home</a><span aria-hidden="true">/</span><a href={`/${a.category}`}>{categoryLabel}</a><span aria-hidden="true">/</span><span aria-current="page">{a.title}</span>
+          <a href="/">Home</a><span aria-hidden="true">/</span><a href={`/${a.category}`}>{categoryLabel}</a><span aria-hidden="true">/</span>{a.subcategory ? <><a href={`/${a.subcategory}`}>{a.subcategoryName}</a><span aria-hidden="true">/</span></> : null}<span aria-current="page">{a.title}</span>
         </nav>
         <header className="jp-article-header">
-          <a className="jp-article-category" href={`/${a.category}`}>{categoryLabel}</a>
+          <a className="jp-article-category" href={`/${a.subcategory || a.category}`}>{a.subcategoryName || categoryLabel}</a>
           <h1>{a.title}</h1>
           {a.tagline ? <p className="jp-article-dek">{a.tagline}</p> : null}
           <div className="jp-article-byline">

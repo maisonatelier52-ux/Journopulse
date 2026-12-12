@@ -1,0 +1,41 @@
+{
+ "slug": "house-vote-stalls-ai-chip-export-controls-ndaa-december-2026",
+ "category": "technology",
+ "title": "House Vote Stalls AI Chip Export Controls Attached to Defense Bill",
+ "metaTitle": "House Vote Stalls AI Chip Export Controls | JournoPulse",
+ "metaDescription": "A 197-224 House rule vote has stalled the defense bill carrying new AI chip export controls on China. Here is what was blocked and what comes next.",
+ "tagline": "Lawmakers rejected the rule needed to debate the defense bill, leaving three chip-control measures in limbo.",
+ "keywords": [
+  "AI chip export controls",
+  "NDAA 2027",
+  "Chip Security Act",
+  "MATCH Act",
+  "Nvidia China"
+ ],
+ "image": {
+  "src": "/img/illustrations/house-vote-stalls-ai-chip-export-controls-ndaa-december-2026.webp",
+  "alt": "Illustration of a computer chip"
+ },
+ "imageCaption": "Illustration: JournoPulse.",
+ "author": {
+  "name": "JournoPulse",
+  "job": "Editorial Desk",
+  "slug": "journopulse"
+ },
+ "published": {
+  "text": "Published: December 12, 2026",
+  "datetime": "2026-12-12T10:00:00+05:30"
+ },
+ "updated": {
+  "text": "Last updated: December 12, 2026",
+  "datetime": "2026-12-12T10:00:00+05:30"
+ },
+ "bodyHtml": "<p>Efforts to tighten limits on advanced AI chips reaching China hit an obstacle when the US House voted 197-224 on Thursday, December 10, against the rule needed to debate the annual defense bill.</p>\n<p>Fourteen Republicans joined Democrats in opposing the rule. The vote was procedural: the House did not vote on the defense bill itself or directly on the chip measures.</p>\n<h2>What was in the package</h2>\n<p>The National Defense Authorization Act carries language from three proposals, the MATCH Act, the AI Overwatch Act and the Chip Security Act. Together they would place new restrictions on AI chips, chipmaking equipment and remote access to computing power.</p>\n<h2>What comes next</h2>\n<p>House leaders can rewrite the rule and schedule another vote, so the provisions are delayed rather than dead. If the bill slips into next year, the restrictions would slip with it. China has criticised the measures and warned of countermeasures.</p>\n<p>Read more in our <a href=\"/technology\">Technology section</a>.</p>",
+ "sources": [
+  {
+   "name": "CNBC: Chip export control bills in peril",
+   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+   "type": "News report"
+  }
+ ]
+}

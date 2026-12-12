@@ -28,7 +28,7 @@ export default function ProfileArticle({ a }) {
         <h1 className="jp-profile-title">{a.title}</h1>
         <p className="jp-profile-dek">{a.tagline}</p>
         <div className="jp-byline">
-          {a.author?.avatar ? <img src={a.author.avatar} alt="" width="44" height="44" /> : null}
+          {a.author?.avatar && a.author.slug !== "journopulse" ? <img src={a.author.avatar} alt="" width="44" height="44" /> : null}
           <div>
             {a.author?.name ? (a.author.slug ? <a href={`/author/${a.author.slug}`} rel="author">{a.author.name}</a> : <strong>{a.author.name}</strong>) : null}
             <span><time dateTime={a.published.datetime}>{fmt(a.published.datetime)}</time>{a.updated.datetime !== a.published.datetime && <> · Updated <time dateTime={a.updated.datetime}>{fmt(a.updated.datetime)}</time></>}</span>

@@ -145,10 +145,12 @@ export default async function AuthorPage({ params }) {
           <span>{au.name}</span>
         </nav>
 
-        <section className="jpa-banner" aria-labelledby="jpa-name">
-          <div className="jpa-photo">
-            <img src={au.avatar} alt={au.name} width="156" height="156" />
-          </div>
+        <section className={au.avatar ? "jpa-banner" : "jpa-banner jpa-no-photo"} aria-labelledby="jpa-name">
+          {au.avatar ? (
+            <div className="jpa-photo">
+              <img src={au.avatar} alt={au.name} width="156" height="156" />
+            </div>
+          ) : null}
 
           <div className="jpa-id">
             <h1 id="jpa-name">

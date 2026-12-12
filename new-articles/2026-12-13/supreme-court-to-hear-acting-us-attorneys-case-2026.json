@@ -1,0 +1,50 @@
+{
+ "slug": "supreme-court-to-hear-acting-us-attorneys-case-2026",
+ "category": "politics",
+ "title": "Supreme Court to Decide How Far Presidents Can Go With Acting US Attorneys",
+ "metaTitle": "Supreme Court Takes Acting US Attorneys Case | JournoPulse",
+ "metaDescription": "The Supreme Court has agreed to hear the Trump administration’s appeal over acting US attorneys, a dispute about who can run federal prosecutors’ offices.",
+ "tagline": "The justices consolidated two cases after three federal appeals courts ruled that the administration had overstepped.",
+ "keywords": [
+  "acting US attorneys",
+  "Supreme Court",
+  "federal prosecutors",
+  "appointments power"
+ ],
+ "image": {
+  "src": "/img/illustrations/supreme-court-to-hear-acting-us-attorneys-case-2026.webp",
+  "alt": "Illustration of courthouse columns"
+ },
+ "imageCaption": "Illustration: JournoPulse.",
+ "author": {
+  "name": "JournoPulse",
+  "job": "Editorial Desk",
+  "slug": "journopulse"
+ },
+ "published": {
+  "text": "Published: December 13, 2026",
+  "datetime": "2026-12-13T09:00:00+05:30"
+ },
+ "updated": {
+  "text": "Last updated: December 13, 2026",
+  "datetime": "2026-12-13T09:00:00+05:30"
+ },
+ "bodyHtml": "<p>The US Supreme Court has agreed to decide a dispute over the Trump administration’s power to temporarily install its chosen lawyers as top federal prosecutors.</p>\n<p>In an order issued on Friday, December 11, the justices granted and consolidated United States v. Jackson and United States v. Office of the New York State Attorney General.</p>\n<h2>Why it matters</h2>\n<p>The country has 93 US Attorney’s offices, which bring federal criminal cases and represent the government in civil matters. Three federal appeals courts have concluded that the administration overstepped in its efforts to control who runs them.</p>\n<h2>The question behind the case</h2>\n<p>US attorneys normally take office after Senate confirmation. Federal law allows temporary arrangements, and the fight is over how far the executive branch may use them. A ruling could affect how offices are led when a nominee has not been confirmed.</p>\n<p>Agreeing to hear a case is not a ruling on the merits. Follow updates in <a href=\"/courts-justice\">Courts &amp; Justice</a>.</p>",
+ "sources": [
+  {
+   "name": "Supreme Court orders, December 11, 2026",
+   "url": "https://supremecourt.report/orders/2026-12-11-misc.html",
+   "type": "Court order list"
+  },
+  {
+   "name": "Bloomberg: Supreme Court to weigh acting US attorney power",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/supreme-court-to-weigh-trump-s-power-to-tap-acting-us-attorneys",
+   "type": "News report"
+  }
+ ],
+ "subcategory": "courts-justice",
+ "subcategoryName": "Courts & Justice",
+ "sections": [
+  "courts-justice"
+ ]
+}

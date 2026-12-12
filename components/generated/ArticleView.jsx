@@ -42,7 +42,7 @@ export default function ArticleView({ a }) {
           {a.tagline ? <p className="jp-article-dek">{a.tagline}</p> : null}
           <div className="jp-article-byline">
             {isLive ? <span className="jp-live-badge"><span aria-hidden="true" /> LIVE UPDATES</span> : null}
-            {author?.avatar ? <img src={author.avatar} alt="" width="52" height="52" loading="lazy" decoding="async" /> : null}
+            {author?.avatar && author.slug !== "journopulse" ? <img src={author.avatar} alt="" width="52" height="52" loading="lazy" decoding="async" /> : null}
             <div className="jp-article-author-copy">
               {author?.name ? (author.slug ? <a className="jp-article-author" href={`/author/${author.slug}`}>{author.name}</a> : <span className="jp-article-author">{author.name}</span>) : null}
               {author?.job ? <span className="jp-article-author-role">{author.job}</span> : null}

@@ -1,0 +1,41 @@
+{
+ "slug": "nvidia-retain-ownership-ai-systems-chip-smuggling-2026",
+ "category": "technology",
+ "title": "Nvidia Plans to Keep Ownership of Some AI Systems to Curb Chip Smuggling",
+ "metaTitle": "Nvidia’s New Plan to Curb AI Chip Smuggling | JournoPulse",
+ "metaDescription": "Nvidia says it will retain ownership of AI systems supplied to regional cloud providers and inspect them, as pressure grows over chips reaching China.",
+ "tagline": "The new compliance model targets regional cloud companies, while the largest cloud providers are exempt.",
+ "keywords": [
+  "Nvidia",
+  "chip smuggling",
+  "AI compliance",
+  "export controls",
+  "cloud providers"
+ ],
+ "image": {
+  "src": "/img/illustrations/nvidia-retain-ownership-ai-systems-chip-smuggling-2026.webp",
+  "alt": "Illustration of a processor and circuit lines"
+ },
+ "imageCaption": "Illustration: JournoPulse.",
+ "author": {
+  "name": "JournoPulse",
+  "job": "Editorial Desk",
+  "slug": "journopulse"
+ },
+ "published": {
+  "text": "Published: December 13, 2026",
+  "datetime": "2026-12-13T10:00:00+05:30"
+ },
+ "updated": {
+  "text": "Last updated: December 13, 2026",
+  "datetime": "2026-12-13T10:00:00+05:30"
+ },
+ "bodyHtml": "<p>Nvidia has announced a new compliance model under which it will retain ownership of AI systems supplied to regional cloud providers and carry out physical inspections of them.</p>\n<p>Chief executive Jensen Huang presented the approach as a way to stop restricted chips being smuggled to China. The largest cloud companies, often called hyperscalers, are exempt.</p>\n<h2>Why now</h2>\n<p>The announcement comes amid congressional scrutiny of how advanced chips have reached China. Lawmakers have expressed doubt that the company can enforce export controls by itself.</p>\n<h2>What could change for customers</h2>\n<p>Smaller cloud firms could face more checks before and after they receive hardware. That may slow some international projects, although the practical effect will depend on the contract terms.</p>\n<p>Meanwhile, legislation on the same issue has <a href=\"/technology/house-vote-stalls-ai-chip-export-controls-ndaa-december-2026\">stalled in the House</a>.</p>",
+ "sources": [
+  {
+   "name": "Daily Tech News Show: Nvidia announces compliance model",
+   "url": "https://dailytechnewsshow.com/2026/12/11/nvidia-ceo-announces-new-compliance-model-to-curb-ai-chip-smuggling-dth/",
+   "type": "News report"
+  }
+ ]
+}

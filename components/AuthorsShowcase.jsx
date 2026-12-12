@@ -23,7 +23,7 @@ export default function AuthorsShowcase({ as = "h2", limit, showAll = false }) {
             return (
               <article className="jpas-card" key={au.slug}>
                 <a className="jpas-main" href={`/author/${au.slug}`}>
-                  <img src={au.avatar} alt={au.name} width="76" height="76" loading="lazy" decoding="async" />
+                  {au.avatar ? <img src={au.avatar} alt={au.name} width="76" height="76" loading="lazy" decoding="async" /> : null}
                   <span className="jpas-text">
                     <strong>{au.name}</strong>
                     <small>{au.job || "Journalist"}</small>

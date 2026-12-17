@@ -11116,35 +11116,37 @@
   "viewport": "width=device-width, initial-scale=1"
 },
 
-"/technology/alice-huang-nvidia-china-spy-indictment-commerce-secretary": {
-  "title": "Nvidia Case: Alice Huang Could Face Indictment Soon | JournoPulse",
-  "description": "US Commerce Secretary Howard Lutnick says Alice Huang and an associate could soon face indictment as investigators examine alleged Nvidia AI chip diversions to China.",
-  "canonical": "https://www.journopulse.com/technology/alice-huang-nvidia-china-spy-indictment-commerce-secretary",
-  "robots": "index, follow",
-  "googlebot-news": "index, follow",
-  "og": {
-    "title": "Suspected Chinese Spy in Nvidia Case Could Be Indicted Soon",
-    "description": "Howard Lutnick tells senators that Alice Huang and an associate could face indictment in an investigation involving Nvidia AI chips and China.",
-    "type": "article",
-    "url": "https://www.journopulse.com/technology/alice-huang-nvidia-china-spy-indictment-commerce-secretary",
-    "site_name": "JournoPulse",
-    "image": "https://www.journopulse.com/img/illustrations/alice-huang-nvidia-china-spy-indictment.webp",
-    "image_secure_url": "https://www.journopulse.com/img/illustrations/alice-huang-nvidia-china-spy-indictment.webp",
-    "image_type": "image/webp",
-    "image_width": 1672,
-    "image_height": 941,
-    "image_alt": "Nvidia AI chips and US-China technology security investigation."
-  },
-  "twitter": {
-    "card": "summary_large_image",
-    "title": "Nvidia Investigation: Alice Huang Could Be Indicted Soon",
-    "description": "Lutnick says indictments could be coming soon as US investigators examine alleged Nvidia chip diversions to China.",
-    "image": "https://www.journopulse.com/img/illustrations/alice-huang-nvidia-china-spy-indictment.webp",
-    "image_alt": "Editorial illustration of Nvidia chip investigation.",
-    "site": "@JournoPulse"
-  },
-  "viewport": "width=device-width, initial-scale=1"
+  "/technology/alice-huang-nvidia-china-spy-indictment-commerce-secretary": {
+    "title": "Nvidia Case: Alice Huang Could Face Indictment Soon | JournoPulse",
+    "description": "US Commerce Secretary Howard Lutnick says Alice Huang and an associate could soon face indictment as investigators examine alleged Nvidia AI chip diversions to China.",
+    "canonical": "https://www.journopulse.com/technology/alice-huang-nvidia-china-spy-indictment-commerce-secretary",
+    "robots": "index, follow",
+    "googlebot-news": "index, follow",
+    "og": {
+      "title": "Suspected Chinese Spy in Nvidia Case Could Be Indicted Soon",
+      "description": "Howard Lutnick tells senators that Alice Huang and an associate could face indictment in an investigation involving Nvidia AI chips and China.",
+      "type": "article",
+      "url": "https://www.journopulse.com/technology/alice-huang-nvidia-china-spy-indictment-commerce-secretary",
+      "site_name": "JournoPulse",
+      "image": "https://www.journopulse.com/img/illustrations/alice-huang-nvidia-china-spy-indictment.webp",
+      "image_secure_url": "https://www.journopulse.com/img/illustrations/alice-huang-nvidia-china-spy-indictment.webp",
+      "image_type": "image/webp",
+      "image_width": 1672,
+      "image_height": 941,
+      "image_alt": "Editorial illustration representing the Nvidia AI chip investigation and US-China technology security."
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Nvidia Investigation: Alice Huang Could Be Indicted Soon",
+      "description": "Lutnick says indictments could be coming soon as US investigators examine alleged Nvidia chip diversions to China.",
+      "image": "https://www.journopulse.com/img/illustrations/alice-huang-nvidia-china-spy-indictment.webp",
+      "image_alt": "Editorial illustration of the Nvidia chip investigation.",
+      "site": "@JournoPulse"
+    },
+    "viewport": "width=device-width, initial-scale=1"
+  }
 }
 
 
-}
+
+

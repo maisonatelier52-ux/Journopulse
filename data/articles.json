@@ -1,6 +1,68 @@
 [
  
 {
+  "slug": "alice-huang-nvidia-china-spy-indictment-commerce-secretary",
+  "category": "technology",
+  "categoryName": "Technology",
+  "title": "Suspected Chinese Spy in Nvidia Case Could Be Indicted Soon, Lutnick Says",
+  "metaTitle": "Nvidia Case: Alice Huang Could Face Indictment Soon | JournoPulse",
+  "metaDescription": "US Commerce Secretary Howard Lutnick says Alice Huang and an associate could soon face indictment in an investigation involving Nvidia AI chips allegedly diverted to China.",
+  "tagline": "Howard Lutnick tells senators that indictments may be imminent as scrutiny grows over alleged Nvidia chip diversions to China.",
+  "keywords": [
+    "Alice Huang indictment",
+    "Nvidia investigation",
+    "Jensen Huang affair",
+    "suspected Chinese spy",
+    "Howard Lutnick Senate hearing",
+    "Nvidia AI chip smuggling",
+    "Megaspeed investigation",
+    "China chip export controls",
+    "US China technology security"
+  ],
+  "image": {
+    "src": "/img/illustrations/alice-huang-nvidia-china-spy-indictment.webp",
+    "alt": "Editorial illustration representing the Nvidia investigation, AI semiconductor chips and US-China technology security concerns",
+    "width": 1672,
+    "height": 941
+  },
+  "imageCaption": "Illustration: JournoPulse.",
+  "author": {
+    "name": "JournoPulse",
+    "job": "Editorial Desk",
+    "slug": "journopulse"
+  },
+  "published": {
+    "text": "Published: December 17, 2026",
+    "datetime": "2026-12-17T21:00:00+05:30"
+  },
+  "updated": {
+    "text": "Last updated: December 17, 2026",
+    "datetime": "2026-12-17T21:00:00+05:30"
+  },
+  "bodyHtml": "<p>US Commerce Secretary Howard Lutnick has told lawmakers that Alice Huang, a former executive associated with Singapore-based technology company Megaspeed, could soon face indictment in an investigation involving Nvidia artificial intelligence chips allegedly diverted to China.</p><p>Lutnick made the remarks during a Senate Banking Committee hearing on December 17, where lawmakers questioned the Commerce Department's handling of export controls and the investigation into suspected chip smuggling. He also identified Kang Wei as another individual who could face charges.</p><h2>What Lutnick Told Senators</h2><p>During his testimony, Lutnick said he expected indictments against Alice Huang and her associate very soon. His comments came as senators examined whether advanced Nvidia chips had reached Chinese customers through intermediaries despite US export restrictions.</p><p>The secretary defended his department's handling of the investigation and rejected allegations that Commerce had deliberately delayed enforcement actions against companies suspected of facilitating restricted chip transfers.</p><h2>Why Alice Huang Is Under Investigation</h2><p>Alice Huang, who has been associated with Singapore-based cloud computing company Megaspeed, became the focus of a national security investigation following reports about her relationship with Nvidia CEO Jensen Huang and alleged links to Chinese intelligence.</p><p>US authorities are examining possible foreign-agent violations and the alleged diversion of advanced semiconductor technology. The Justice Department investigation also involves questions about whether export-controlled AI hardware was transferred to China through intermediary businesses.</p><p>Alice Huang has not been convicted of any offence, and the allegations against her have not been established in court. China has rejected claims that she was involved in an espionage operation.</p><h2>Nvidia Chips and the Alleged China Connection</h2><p>Investigators are examining whether advanced Nvidia AI chips were diverted to China through Megaspeed and associated companies. The case has raised concerns about the effectiveness of US export controls designed to restrict China's access to high-performance computing technology.</p><p>The investigation also examines the role of intermediaries, export licensing decisions and the ability of authorities to track advanced semiconductor products after they leave manufacturers and distributors.</p><h2>Congress Questions the Commerce Department</h2><p>Senators from both parties questioned Lutnick about when his department became aware of concerns involving Megaspeed and whether stronger restrictions should have been introduced earlier.</p><p>Lutnick denied obstructing the investigation and defended the department's enforcement decisions. Lawmakers are seeking further records and explanations about the handling of suspected chip diversions and export-control warnings.</p><h2>What Happens Next?</h2><p>The Justice Department will determine whether the available evidence supports criminal charges. Although Lutnick said indictments could come soon, no indictment should be treated as filed until prosecutors formally bring charges.</p><p>The investigation could have wider implications for US semiconductor export policy, Nvidia's business relationships and Washington's efforts to protect sensitive artificial intelligence technology.</p><p>Read more technology and AI developments in the <a href=\"/technology\">JournoPulse Technology section</a>.</p>",
+  "sources": [
+    {
+      "name": "Associated Press: Lutnick says Alice Huang and associate could soon be indicted",
+      "url": "https://apnews.com/article/84cbf14c570a3165ab23866abc760a57",
+      "type": "News report"
+    },
+    {
+      "name": "CBS News: DOJ investigating Alice Huang for potential foreign agent violations",
+      "url": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/",
+      "type": "News report"
+    },
+    {
+      "name": "The Washington Post: Lutnick faces questions over Nvidia investigation",
+      "url": "https://www.washingtonpost.com/politics/2026/12/17/its-howard-lutnicks-turn-barrel/",
+      "type": "News report"
+    }
+  ],
+  "route": "/technology/alice-huang-nvidia-china-spy-indictment-commerce-secretary",
+  "url": "https://www.journopulse.com/technology/alice-huang-nvidia-china-spy-indictment-commerce-secretary",
+  "categoryHref": "/technology"
+},
+
+{
   "slug": "trump-vetoes-epstein-files-bill-minutes-before-deadline",
   "category": "politics",
   "title": "Trump Vetoes Epstein Files Bill Minutes Before Deadline",

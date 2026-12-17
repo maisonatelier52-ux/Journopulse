@@ -1298,22 +1298,41 @@ Climate activist Greta Thunberg urges world leaders to put people and
                                   <div className="p-wrap p-grid p-grid-1" data-pid="134">
                                     <div className="feat-holder">
                                       <div className="p-featured">
-                                        <a className="p-flink" href="/sports/mexico-vs-ecuador-2-0-round-of-16-2026-world-cup" title={"Mexico defeats Ecuador 2-0 to go to the round of 16, ending a 40-year knockout drought."}>
-                                          <img loading="lazy" decoding="async" width="330" height="220" src="/img/illustrations/mexico-vs-ecuador-2-0-round-of-16-2026-world-cup.webp" className="featured-img wp-post-image" alt="" />
-                                        </a>
+                                       <a
+  className="p-flink"
+  href="/politics/trump-vetoes-epstein-files-bill-minutes-before-deadline"
+  title="Trump vetoes Epstein Files bill minutes before deadline, setting up a potential showdown with Congress."
+>
+  <img
+    loading="lazy"
+    decoding="async"
+    width="330"
+    height="220"
+    src="/img/illustrations/trump-epstein-files-veto.webp"
+    className="featured-img wp-post-image"
+    alt="Donald Trump and the US Capitol representing the Epstein Files bill veto"
+  />
+</a>
                                       </div>
                                     </div>
                                     <h6 className="entry-title">
-                                      <a className="p-url" href="/sports/mexico-vs-ecuador-2-0-round-of-16-2026-world-cup" rel="bookmark">
-                                        {" "}Mexico defeats Ecuador 2-0 to go to the round of 16, ending a 40-year knockout drought..{" "}
-                                      </a>
+                                     <a
+  className="p-url"
+  href="/politics/trump-vetoes-epstein-files-bill-minutes-before-deadline"
+  rel="bookmark"
+>
+  Trump Vetoes Epstein Files Bill Minutes Before Deadline
+</a>
                                     </h6>
                                     <div className="p-meta has-bookmark">
                                       <div className="meta-inner is-meta">
                                         <div className="meta-el meta-date mobile-last-meta">
-                                          <time className="date published" dateTime="2021-09-01T07:41:34+00:00">
-                                            July 01, 26
-                                          </time>
+                                          <time
+  className="date published"
+  dateTime="2026-12-17T10:49:00+05:30"
+>
+  December 17, 26
+</time>
                                         </div>
                                       </div>
                                       <span className="rb-bookmark bookmark-trigger" data-pid="134">

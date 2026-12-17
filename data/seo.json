@@ -11084,5 +11084,36 @@
         "site": "@JournoPulse"
       },
       "viewport": "width=device-width, initial-scale=1"
-    }
+    },
+
+"/politics/trump-vetoes-epstein-files-bill-minutes-before-deadline": {
+  "title": "Trump Vetoes Epstein Files Bill Before Deadline | JournoPulse",
+  "description": "Donald Trump vetoes the Epstein Files Transparency Act II minutes before its deadline, raising questions about congressional oversight and the release of remaining Epstein records.",
+  "canonical": "https://www.journopulse.com/politics/trump-vetoes-epstein-files-bill-minutes-before-deadline",
+  "robots": "index, follow",
+  "googlebot-news": "index, follow",
+  "og": {
+    "title": "Trump Vetoes Epstein Files Bill Minutes Before Deadline",
+    "description": "Trump rejects the bipartisan Epstein Files Transparency Act II, setting up a potential congressional veto override.",
+    "type": "article",
+    "url": "https://www.journopulse.com/politics/trump-vetoes-epstein-files-bill-minutes-before-deadline",
+    "site_name": "JournoPulse",
+    "image": "https://www.journopulse.com/img/illustrations/trump-epstein-files-veto.webp",
+    "image_secure_url": "https://www.journopulse.com/img/illustrations/trump-epstein-files-veto.webp",
+    "image_type": "image/webp",
+    "image_width": 1672,
+    "image_height": 941,
+    "image_alt": "Donald Trump and the US Capitol representing the Epstein files bill veto."
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Trump Vetoes Epstein Files Bill Before Deadline",
+    "description": "The president's last-minute veto sets up a potential showdown with Congress over Epstein-related records.",
+    "image": "https://www.journopulse.com/img/illustrations/trump-epstein-files-veto.webp",
+    "image_alt": "Editorial illustration of the Epstein files bill veto.",
+    "site": "@JournoPulse"
+  },
+  "viewport": "width=device-width, initial-scale=1"
+}
+
 }

@@ -1,5 +1,67 @@
 [
- {
+ 
+{
+  "slug": "trump-vetoes-epstein-files-bill-minutes-before-deadline",
+  "category": "politics",
+  "title": "Trump Vetoes Epstein Files Bill Minutes Before Deadline",
+  "metaTitle": "Trump Vetoes Epstein Files Bill Before Deadline | JournoPulse",
+  "metaDescription": "Donald Trump vetoes the Epstein Files Transparency Act II minutes before its deadline, setting up a potential showdown with Congress over the release of remaining records.",
+  "tagline": "The last-minute veto challenges a bipartisan push for greater transparency over remaining Jeffrey Epstein investigation records.",
+  "keywords": [
+    "Trump Epstein files veto",
+    "Epstein Files Transparency Act II",
+    "Donald Trump latest news",
+    "Jeffrey Epstein documents",
+    "Epstein files release",
+    "US Congress veto",
+    "Trump veto December 2026",
+    "Epstein investigation records"
+  ],
+  "image": {
+    "src": "/img/illustrations/trump-epstein-files-veto.webp",
+    "alt": "Editorial illustration showing Donald Trump, the US Capitol and a veto document representing the Epstein files legislation",
+    "width": 1672,
+    "height": 941
+  },
+  "imageCaption": "Illustration: JournoPulse.",
+  "author": {
+    "name": "JournoPulse",
+    "job": "Editorial Desk",
+    "slug": "journopulse"
+  },
+  "published": {
+    "text": "Published: December 17, 2026",
+    "datetime": "2026-12-17T10:49:00+05:30"
+  },
+  "updated": {
+    "text": "Last updated: December 17, 2026",
+    "datetime": "2026-12-17T10:49:00+05:30"
+  },
+  "bodyHtml": "<p>US President Donald Trump has vetoed the Epstein Files Transparency Act II, rejecting legislation that would have expanded the legal mechanisms for obtaining records related to convicted sex offender Jeffrey Epstein. The veto was communicated to the House of Representatives shortly before midnight on December 16, just ahead of the deadline for the legislation to take effect without his signature.</p><p>The decision sets up a potential confrontation between the White House and Congress after lawmakers approved the measure with overwhelming bipartisan support.</p><h2>What the Epstein Files Bill Would Have Changed</h2><p>The legislation, known as the Epstein Files Transparency Act II, was designed to strengthen enforcement of the original Epstein Files Transparency Act. It would allow Epstein survivors, members of Congress and state attorneys general to challenge Justice Department decisions to withhold records or make redactions.</p><p>The measure also addresses access to certain unredacted records for victims and state and local prosecutors. Its supporters argue that additional legal oversight is necessary to establish whether the government has fully complied with existing disclosure requirements.</p><h2>Congress Approved the Measure Overwhelmingly</h2><p>The House of Representatives passed the bill by a 419-4 vote on December 1. The Senate subsequently approved it unanimously on December 2, demonstrating support across party lines.</p><p>The legislation followed criticism of the Justice Department's handling of Epstein-related records. The department has maintained that certain information must remain protected to safeguard victims' identities, preserve privileged communications and comply with court orders.</p><h2>Why Trump Vetoed the Legislation</h2><p>In his veto message, Trump argued that the legislation was flawed and raised concerns about victim privacy, court orders and the treatment of federal officials. His administration has maintained that the Justice Department has already released permissible records under the original transparency law.</p><p>Supporters of the new measure, however, say additional enforcement mechanisms are needed to address concerns about withheld documents and incomplete disclosures.</p><h2>Can Congress Override Trump's Veto?</h2><p>Congress could still attempt to override the presidential veto. That would require a two-thirds majority in both the House and Senate. Given the strong support the legislation received during its original passage, the possibility of an override has become a central part of the political debate.</p><p>The coming congressional response will determine whether the legislation can advance despite the president's opposition.</p><h2>What Happens Next?</h2><p>The veto puts renewed attention on the release of records connected to Epstein's criminal activities and the government's handling of the investigation. Lawmakers from both parties have called for greater transparency, while privacy protections for survivors remain a major consideration.</p><p>The outcome of any override effort could have significant implications for congressional oversight and public access to government records.</p><p>Read more US political developments in the <a href=\"/politics\">JournoPulse Politics section</a>.</p>",
+  "sources": [
+    {
+      "name": "CBS News: Trump vetoes Epstein files bill minutes before midnight deadline",
+      "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+      "type": "News report"
+    },
+    {
+      "name": "Reuters: Trump vetoes new bill requiring release of Epstein files",
+      "url": "https://www.investing.com/news/politics-news/trump-vetoes-new-bill-requiring-release-of-epstein-files-5091637",
+      "type": "News report"
+    },
+    {
+      "name": "Axios: Trump vetoes bill calling for release of more Epstein files",
+      "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto",
+      "type": "News report"
+    }
+  ],
+  "route": "/politics/trump-vetoes-epstein-files-bill-minutes-before-deadline",
+  "url": "https://www.journopulse.com/politics/trump-vetoes-epstein-files-bill-minutes-before-deadline",
+  "categoryName": "Politics",
+  "categoryHref": "/politics"
+},
+
+    {
   "slug": "house-vote-stalls-ai-chip-export-controls-ndaa-december-2026",
   "category": "technology",
   "title": "House Vote Stalls AI Chip Export Controls Attached to Defense Bill",

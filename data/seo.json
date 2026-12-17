@@ -11144,8 +11144,41 @@
       "site": "@JournoPulse"
     },
     "viewport": "width=device-width, initial-scale=1"
+  },
+
+
+  "/technology/tiktok-fined-1-91bn-addictive-features-eu": {
+    "title": "TikTok Fined €1.91bn by EU Over Addictive Design | JournoPulse",
+    "description": "The EU has fined TikTok €1.91 billion over addictive design features and ordered changes to infinite scrolling, screen-time controls and protections for minors.",
+    "canonical": "https://www.journopulse.com/technology/tiktok-fined-1-91bn-addictive-features-eu",
+    "robots": "index, follow",
+    "googlebot-news": "index, follow",
+    "og": {
+      "title": "TikTok Fined €1.91bn by EU and Ordered to Change Addictive Features",
+      "description": "European regulators target TikTok's infinite scrolling, autoplay and personalised feeds in a major Digital Services Act enforcement decision.",
+      "type": "article",
+      "url": "https://www.journopulse.com/technology/tiktok-fined-1-91bn-addictive-features-eu",
+      "site_name": "JournoPulse",
+      "image": "https://www.journopulse.com/img/illustrations/tiktok-eu-addictive-features-fine.webp",
+      "image_secure_url": "https://www.journopulse.com/img/illustrations/tiktok-eu-addictive-features-fine.webp",
+      "image_type": "image/webp",
+      "image_width": 1672,
+      "image_height": 941,
+      "image_alt": "TikTok smartphone, European Union flag and €1.91 billion fine representing the EU action over addictive app features."
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "TikTok Fined €1.91bn by EU Over Addictive Features",
+      "description": "The EU orders TikTok to change features linked to excessive use as the platform challenges the €1.91 billion penalty.",
+      "image": "https://www.journopulse.com/img/illustrations/tiktok-eu-addictive-features-fine.webp",
+      "image_alt": "TikTok and European Union €1.91 billion fine editorial illustration.",
+      "site": "@JournoPulse"
+    },
+    "viewport": "width=device-width, initial-scale=1"
   }
 }
+
+
 
 
 

@@ -62,6 +62,62 @@
   "categoryHref": "/technology"
 },
 
+
+{
+  "slug": "tiktok-fined-1-91bn-addictive-features-eu",
+  "category": "technology",
+  "categoryName": "Technology",
+  "route": "/technology/tiktok-fined-1-91bn-addictive-features-eu",
+  "title": "TikTok Fined €1.91bn by EU and Ordered to Change Addictive Features",
+  "metaTitle": "TikTok Fined €1.91bn by EU Over Addictive Design | JournoPulse",
+  "metaDescription": "The European Union has fined TikTok €1.91 billion over addictive design features and ordered changes to infinite scrolling, screen-time controls and protections for minors.",
+  "tagline": "EU regulators order TikTok to redesign features they say encourage excessive use, while the company prepares to challenge the record penalty.",
+  "keywords": [
+    "TikTok EU fine",
+    "TikTok €1.91 billion fine",
+    "TikTok addictive features",
+    "European Commission",
+    "Digital Services Act",
+    "TikTok infinite scroll",
+    "TikTok child safety",
+    "social media regulation",
+    "ByteDance",
+    "EU technology news"
+  ],
+  "image": {
+    "src": "/img/illustrations/tiktok-eu-addictive-features-fine.webp",
+    "alt": "TikTok logo on a smartphone with European Union symbols representing the €1.91 billion fine over addictive app design.",
+    "width": 1672,
+    "height": 941,
+    "format": "webp"
+  },
+  "author": {
+    "name": "JournoPulse",
+    "role": "Editorial Desk",
+    "slug": "journopulse"
+  },
+  "published": "2026-12-17T21:28:00+05:30",
+  "updated": "2026-12-17T21:28:00+05:30",
+  "bodyHtml": "<p>The European Union has fined TikTok €1.91 billion over what regulators describe as harmful and addictive design features, marking a major enforcement action under the bloc's Digital Services Act (DSA).</p><p>The European Commission said TikTok had failed to adequately assess and address risks associated with features that can encourage prolonged and excessive use. The decision focuses on the platform's design and its potential impact on users, particularly children and vulnerable people.</p><h2>Why the EU fined TikTok</h2><p>Regulators identified several features, including infinite scrolling, autoplay, short-form videos and highly personalised recommendation feeds. According to the Commission, these design elements can make it difficult for users to stop watching and may encourage compulsive patterns of use.</p><p>The Commission also raised concerns about the effectiveness of TikTok's existing screen-time management and parental-control tools, saying they did not adequately reduce the risks identified in its investigation.</p><h2>Changes TikTok has been ordered to consider</h2><p>The EU decision requires TikTok to change aspects of its service to reduce the risks associated with addictive design. Measures include disabling key features such as infinite scrolling, introducing more effective screen-time breaks and strengthening safeguards to prevent minors from using the app during night-time hours.</p><p>TikTok must submit an action plan by May 2027. Failure to comply with the requirements could expose the company to further penalties, including additional daily fines under the applicable rules.</p><h2>TikTok plans to appeal the decision</h2><p>TikTok, which is owned by China-based ByteDance, strongly disagrees with the European Commission's decision. The company has said it believes its proposals to address regulators' concerns were not properly considered and intends to challenge the fine through the EU courts.</p><p>The dispute highlights the growing tension between social media companies and regulators over platform design, user well-being and protections for younger audiences.</p><h2>A wider push to regulate social media design</h2><p>The case is part of a broader effort by governments and regulators to hold major technology platforms accountable for the effects of their products on users. The EU's Digital Services Act requires large online platforms to assess and address systemic risks linked to their services.</p><p>The decision does not amount to a ban on TikTok in the European Union. Instead, it requires changes to how the platform operates for users in the bloc. The outcome of TikTok's planned legal challenge could have wider implications for how social media services are designed and regulated.</p><p><strong>What happens next:</strong> TikTok is expected to challenge the penalty, while the company must prepare its action plan for the European Commission by May 2027.</p>",
+  "sources": [
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-2026-12-17/"
+    },
+    {
+      "name": "BBC News",
+      "url": "https://www.bbc.com/news"
+    },
+    {
+      "name": "European Commission",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act"
+    }
+  ],
+  "url": "https://www.journopulse.com/technology/tiktok-fined-1-91bn-addictive-features-eu",
+  "categoryHref": "/technology"
+},
+
+
 {
   "slug": "trump-vetoes-epstein-files-bill-minutes-before-deadline",
   "category": "politics",

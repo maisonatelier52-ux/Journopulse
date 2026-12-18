@@ -353,7 +353,8 @@
     
 }
 
-.team-left h1 {
+.team-left h1,
+.team-left h2 {
     font-family: "Playfair Display", serif;
     font-size: 2.3rem;
     font-weight: 800;
@@ -513,7 +514,8 @@
         gap: 40px;
     }
 
-    .team-left h1 {
+    .team-left h1,
+.team-left h2 {
         font-size: 3.5rem;
     }
 

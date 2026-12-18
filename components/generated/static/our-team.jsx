@@ -32,9 +32,9 @@ export default function Page() {
           </div>
           <section className="team-intro">
             <div className="team-left">
-              <h1>
+              <h2>
                 Our Team
-              </h1>
+              </h2>
               <p>
                 {" "}At JournoPulse, our journalists, editors, fact-checkers, and analysts collaborate across the globe to deliver accurate, fearless, and independent journalism that informs, empowers, and inspires readers.{" "}
               </p>
@@ -49,20 +49,16 @@ export default function Page() {
             </div>
           </section>
           <div className="jp-leader-card">
-            <div className="jp-leader-image">
-              <img src="/img/illustrations/rayan-author.png" alt="Ryan Sillers" width="100px" height="100px" style={{objectFit: "cover", borderRadius: "50%"}} />
-            </div>
             <div className="jp-leader-content">
-              <h3>
-                Ryan Sillers
-              </h3>
+              <h2>
+                JournoPulse Editorial Desk
+              </h2>
               <span className="jp-role" style={{fontSize: "12px"}}>
-                {" "}SENIOR NEWS AUTHOR AT JOURNOPULSE{" "}
+                {" "}EDITORIAL DESK{" "}
               </span>
               <p>
-                {" "}Ryan Sillers covers breaking news, politics, business, and major global developments for JournoPulse. Known for clear, fact-driven reporting, he focuses on delivering timely news and meaningful context that helps readers understand the stories shaping the world today.{" "}
+                {" "}All JournoPulse stories are published under the JournoPulse Editorial Desk. The desk covers breaking news, politics, business, technology and major global developments, with sourced, fact-checked reporting reviewed by our editors before publication.
               </p>
-
             </div>
           </div>
           <section className="jp-staff">
@@ -130,9 +126,7 @@ export default function Page() {
               </span>
             </div>
             <div className="jp-author-list">
-              <a href="/author/alina-morgan" className="jp-author-link">Alina Morgan</a>
-              <a href="/author/jeremy-sodergren" className="jp-author-link">Jeremy Sodergren</a>
-              <a href="/author" className="jp-author-link">All Authors</a>
+              <a href="/author/journopulse" className="jp-author-link">JournoPulse Editorial Desk</a>
             </div>
           </section>
           <div className="last-updated">

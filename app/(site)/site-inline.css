@@ -135,3 +135,21 @@
     display: inline-block;
     margin-left: -9%;
 }
+
+/* Generic grid section for categories beyond the five designed homepage slots (mirrors the Business grid rules). */
+.elementor-1840 .jp-cat-sec>.elementor-container{max-width:1280px}
+.elementor-1840 .jp-cat-sec .elementor-column-gap-custom .elementor-column>.elementor-element-populated{padding:20px}
+.elementor-1840 .jp-cat-sec{margin-top:0;margin-bottom:10px}
+.elementor-1840 .jp-cat-sec .elementor-widget-journopulse-grid-1>.elementor-widget-container{margin:0 0 10px}
+.elementor-1840 .jp-cat-sec .elementor-widget-journopulse-grid-1{--feat-ratio:80;--title-size:13px;--counter-zero:decimal-leading-zero}
+.elementor-1840 .jp-cat-sec .is-gap-custom{margin-left:-10px;margin-right:-10px;--colgap:10px}
+.elementor-1840 .jp-cat-sec .is-gap-custom .block-inner>*{padding-left:10px;padding-right:10px}
+.elementor-1840 .jp-cat-sec .p-wrap{--el-spacing:5px}
+@media(max-width:1024px){
+  .elementor-1840 .jp-cat-sec{margin-bottom:0}
+  .elementor-1840 .jp-cat-sec .elementor-widget-journopulse-grid-1>.elementor-widget-container{margin:0}
+  .elementor-1840 .jp-cat-sec .elementor-widget-journopulse-grid-1{--feat-ratio:56}
+}
+@media(max-width:767px){
+  .elementor-1840 .jp-cat-sec .elementor-widget-journopulse-grid-1{--title-size:12px}
+}

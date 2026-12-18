@@ -365,7 +365,8 @@
     margin-bottom:50px;
 }
 
-.section-title h1{
+.section-title h1,
+.section-title h2{
     font-size:30px;
     margin-bottom:15px;
         font-family: 'Merriweather', serif;
@@ -439,7 +440,8 @@
 /* Mobile */
 @media(max-width:768px){
 
-    .section-title h1{
+    .section-title h1,
+.section-title h2{
         font-size:32px;
     }
 

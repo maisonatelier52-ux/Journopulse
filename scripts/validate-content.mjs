@@ -403,6 +403,7 @@ try {
     if (
       r.destination.startsWith("/") &&
       !r.destination.startsWith("/topics") &&
+      !r.destination.startsWith("/author/") &&
       !routes.has(r.destination) &&
       !HUBS[r.destination.slice(1)] &&
       !CATEGORY_ORDER.includes(r.destination.slice(1)) &&

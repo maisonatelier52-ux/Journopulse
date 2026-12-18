@@ -898,3 +898,6 @@
 .latest-timeline p{margin:0 0 6px;line-height:1.55}
 .latest-timeline a{font-size:14px;font-weight:600}
 .latest-note{font-size:13px;opacity:.7}
+
+/* Topics index: card titles are h2 for a correct heading order (h1 > h2); keep the former h3 look. */
+.pl-grid-index .pl-ent h2 { font-size: 1.17em; font-weight: 700; margin: 0.6em 0 0.4em; line-height: 1.3; }

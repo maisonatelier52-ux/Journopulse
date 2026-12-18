@@ -5,7 +5,7 @@ import {
   avatarFor
 } from "@/lib/authors";
 
-export default function ArticleCard({ a }) {
+export default function ArticleCard({ a, as: Heading = "h3" }) {
   if (!a) return null;
 
   const author =
@@ -46,9 +46,9 @@ export default function ArticleCard({ a }) {
       </div>
 
       <a href={a.route || "#"}>
-        <h3 className="cat-sec-grid-layout-title">
+        <Heading className="cat-sec-grid-layout-title">
           {a.title}
-        </h3>
+        </Heading>
       </a>
 
       <p className="cat-sec-grid-layout-desc">

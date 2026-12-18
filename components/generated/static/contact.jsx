@@ -35,9 +35,9 @@ export default function Page() {
           </div>
           <div className="contact-wrapper">
             <div className="section-title">
-              <h1>
+              <h2>
                 Get in Touch with JournoPulse
-              </h1>
+              </h2>
               <p>
                 {" "}JournoPulse is an independent digital newsroom dedicated to delivering trustworthy reporting. We welcome news tips, corrections, editorial feedback, and inquiries from readers, journalists, and organizations.{" "}
               </p>

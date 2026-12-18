@@ -1,1894 +1,401 @@
-export default function HomeMain() {
+import { allArticles } from "@/lib/articles";
+import { CATEGORY_LABELS, CATEGORY_ORDER, HOME_HIDDEN_CATEGORIES } from "@/lib/categoryRegistry.mjs";
+import { isIndexable, publishedMs } from "@/lib/contentCore.mjs";
+
+// HOMEPAGE SECTIONS ARE BUILT FROM data/articles.json.
+// Every category gets its own section; inside a section the newest story is always first.
+// Sections are ordered by their freshest story, so a newly added article lifts its category to the top.
+// The 5 hand-designed layouts below keep the original element ids (the CSS is tied to them);
+// any further categories reuse the "grid" layout through the generic .jp-cat-sec class.
+// Heading order on this page: h1 (LatestStories) > h2 (section title) > h3 (story titles).
+
+const HIDDEN = new Set(HOME_HIDDEN_CATEGORIES);
+const live = allArticles.filter((a) => isIndexable(a) && !HIDDEN.has(a.category));
+const byNewest = (list) => [...list].sort((x, y) => publishedMs(y) - publishedMs(x));
+
+// 1) The "Latest News" block at the top of the page (LatestStories) already shows the newest stories,
+//    so they are NOT repeated again inside the category sections below.
+const LATEST_SHOWN = new Set(byNewest(live).slice(0, 6).map((a) => a.route));
+
+// 2) Natural content of each category (newest first, minus what is already shown at the top).
+const natural = CATEGORY_ORDER
+  .filter((c) => !HIDDEN.has(c))
+  .map((c) => ({ key: c, label: CATEGORY_LABELS[c] || c, items: byNewest(live.filter((a) => a.category === c && !LATEST_SHOWN.has(a.route))) }))
+  .filter((s) => s.items.length > 0);
+
+// 3) Layout slots, in page order, with how many stories each one needs to be completely filled (no blank cells).
+//    TriRow = left 6 / centre 7 / right 5, then grid 6, lead 7, overlay 4, list 6, extras 6.
+const SLOTS = [6, 7, 5, 6, 7, 4, 6, 6, 6, 6, 6, 6];
+const OVERLAY_SLOT = 5;
+
+// Sections with enough stories go first (freshest first); thin sections go into the small / last slots.
+const full = natural.filter((s) => s.items.length >= 6).sort((a, b) => publishedMs(b.items[0]) - publishedMs(a.items[0]));
+const thin = natural.filter((s) => s.items.length < 6).sort((a, b) => b.items.length - a.items.length || publishedMs(b.items[0]) - publishedMs(a.items[0]));
+const ordered = [];
+const poolFull = [...full];
+const poolThin = [...thin];
+SLOTS.forEach((cap, i) => {
+  if (!poolFull.length && !poolThin.length) return;
+  let pick;
+  if (i === OVERLAY_SLOT && poolThin.some((t) => t.items.length >= 4)) {
+    // the 4-story slot takes the smallest thin section that still has 4 stories of its own
+    const fit = poolThin.filter((t) => t.items.length >= 4).sort((x, y) => x.items.length - y.items.length)[0];
+    poolThin.splice(poolThin.indexOf(fit), 1);
+    pick = fit;
+  }
+  else if (poolFull.length) pick = poolFull.shift();
+  else pick = poolThin.shift();
+  ordered.push({ ...pick, cap });
+});
+
+// 4) Stories not used by any section are available to top up short sections with RELATED news (never blank cells).
+const usedByNatural = new Set(ordered.flatMap((s) => s.items.slice(0, s.cap).map((a) => a.route)));
+let spare = byNewest(live.filter((a) => !LATEST_SHOWN.has(a.route) && !usedByNatural.has(a.route)));
+
+const STOP = new Set("the a an and or of to in on for with from by at as is are was were be it its this that after over amid says say new more than into out up us".split(" "));
+const words = (a) => new Set(`${a.title} ${a.tagline || ""} ${(a.keywords || []).join(" ")}`.toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter((w) => w.length > 3 && !STOP.has(w)));
+
+// Used only to top up a thin section: which other categories are closest to it, and topic words that signal a good match.
+const NEIGHBOURS = {
+  health: ["us", "world", "technology"], fashion: ["business", "sports", "world"], puertorico: ["us", "politics", "business"],
+  sports: ["world", "us"], technology: ["business", "world"], business: ["technology", "politics"], politics: ["us", "world"], world: ["politics", "us"], us: ["politics", "world"],
+};
+const HINTS = {
+  health: "health disease outbreak virus medical vaccine hospital mental anxiety cruise measles infection patients",
+  fashion: "fashion luxury brand retail shopping designer runway style market consumer",
+  puertorico: "puerto rico governor court federal energy electricity banking caribbean",
+};
+
+function topUp(section) {
+  let items = section.items.slice(0, section.cap);
+  if (items.length >= section.cap) return { ...section, items };
+  const ctx = new Set(items.flatMap((a) => [...words(a)]));
+  `${section.label} ${HINTS[section.key] || ""}`.toLowerCase().split(/\W+/).forEach((w) => w.length > 3 && ctx.add(w));
+  const near = NEIGHBOURS[section.key] || [];
+  const ranked = spare
+    .map((a) => ({ a, score: [...words(a)].filter((w) => ctx.has(w)).length * 3 + (near.includes(a.category) ? 2 : 0) }))
+    .sort((x, y) => y.score - x.score || publishedMs(y.a) - publishedMs(x.a));
+  const need = section.cap - items.length;
+  const take = ranked.slice(0, need).map((r) => ({ ...r.a, _related: true }));
+  const taken = new Set(take.map((a) => a.route));
+  spare = spare.filter((a) => !taken.has(a.route));
+  return { ...section, items: [...items, ...take] };
+}
+
+const sections = ordered.map(topUp);
+
+const dateLabel = (a) =>
+  new Date(a.published?.datetime || a.updated?.datetime).toLocaleDateString("en-US", {
+    month: "short", day: "2-digit", year: "2-digit", timeZone: "UTC",
+  });
+
+const sizeVar = (v) => ({ "--title-size": `var(--${v}-fsize)` });
+const imgSrc = (a) => a.image?.src;
+const imgAlt = (a) => a.image?.alt || a.title;
+
+function Bookmark() {
   return (
-    <>
-      <main className="site-wrap">
-        <div data-elementor-type="wp-page" data-elementor-id="1840" className="elementor elementor-1840">
-          <section className="elementor-section elementor-top-section elementor-element elementor-element-cae99fa elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="cae99fa" data-element_type="section">
-            <div className="elementor-container elementor-column-gap-custom">
-              <div className="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-93b2167" data-id="93b2167" data-element_type="column">
-                <div className="elementor-widget-wrap elementor-element-populated">
-                  <div className="elementor-element elementor-element-9026557 elementor-widget elementor-widget-journopulse-grid-1" data-id="9026557" data-element_type="widget" data-widget_type="journopulse-grid-1.default">
-                    <div className="elementor-widget-container">
-                      <div id="uid_9026557" className="block-wrap block-grid block-grid-1 rb-columns rb-col-4 rb-tcol-4 rb-mcol-2 is-gap-custom bottom-border is-b-border-dark-dot no-last-bb meta-s-default">
-                        <div className="block-inner">
-                          <div className="p-wrap p-grid p-grid-1" data-pid="9001">
-                            <div className="feat-holder">
-                              <div className="p-featured">
-                                <a className="p-flink" href="/politics/democrats-win-house-and-senate-2026-midterms-trump-blames-iran-war" title={"Democrats win Congress in 2026 midterm sweep as Trump and Vance blame the Iran war"}>
-                                  <img loading="lazy" decoding="async" width="420" height="280" src="/img/illustrations/democrats-win-congress-2026-midterms-trump-iran-war.webp" className="featured-img wp-post-image" alt="2026 midterm results: Democrats win the House and Senate" />
-                                </a>
-                              </div>
-                            </div>
-                            <h3 className="entry-title is-p-protected">
-                              <a className="p-url" href="/politics/democrats-win-house-and-senate-2026-midterms-trump-blames-iran-war" rel="bookmark">
-                                {" "}Democrats win Congress in 2026 midterm sweep as Trump and Vance blame the Iran war{" "}
-                              </a>
-                            </h3>
-                            <div className="p-meta has-bookmark">
-                              <div className="meta-inner is-meta">
-                                <div className="meta-el meta-date mobile-last-meta tablet-last-meta">
-                                  <time className="date published" dateTime="2026-11-06T09:00:00+00:00">
-                                    November 06, 26
-                                  </time>
-                                </div>
-                              </div>
-                              <span className="rb-bookmark bookmark-trigger" data-pid="23">
-                                <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                              </span>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-grid p-grid-1" data-pid="59">
-                            <div className="feat-holder">
-                              <div className="p-featured">
-                                
-<a
-  className="p-flink"
-  href="/health/us-measles-outbreak-threatens-elimination-status-2026"
-  title="US Measles Outbreak Threatens America's Elimination Status"
->
-  <img
-    loading="lazy"
-    decoding="async"
-    width="420"
-    height="280"
-    src="/img/illustrations/us-measles-vaccination-outbreak.webp"
-    className="featured-img wp-post-image"
-    alt="US measles outbreak and MMR vaccination campaign"
-  />
-</a>
+    <span className="rb-bookmark bookmark-trigger" aria-hidden="true">
+      <img width="50" height="50" src="/img/icons/bookmark.svg" alt="" />
+    </span>
+  );
+}
 
-                              </div>
-                            </div>
-                            
-<h3 className="entry-title is-p-protected">
-  <a
-    className="p-url"
-    href="/health/us-measles-outbreak-threatens-elimination-status-2026"
-    rel="bookmark"
-  >
-    {" "}US Measles Outbreak Threatens America's Elimination Status{" "}
-  </a>
-</h3>
-
-                            <div className="p-meta has-bookmark">
-                              <div className="meta-inner is-meta">
-                                <a className="meta-el meta-avatar tablet-hide mobile-hide" href="/author/jeremy-sodergren" rel="nofollow" aria-label="Visit posts by Jeremy Sodergren"><img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/jeremy-sodergren-author.webp" className="photo avatar" alt="" /></a>
-                                <div className="meta-el meta-author tablet-hide mobile-hide">
-                                  <a href="/author/jeremy-sodergren">
-                                    Jeremy Sodergren
-                                  </a>
-                                </div>
-                                <div className="meta-el meta-date mobile-last-meta tablet-last-meta">
-                                  
-<time
-  className="date published"
-  dateTime="2026-11-13T08:15:00+00:00"
->
-  Nov 13, 26
-</time>
-
-                                </div>
-                              </div>
-                              <span className="rb-bookmark bookmark-trigger" data-pid="23">
-                                <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                              </span>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-grid p-grid-1" data-pid="62">
-                            <div className="feat-holder">
-                              <div className="p-featured">
-                                <a className="p-flink" href="/politics/trump-republicans-communist-attacks-democrats-midterms" title={"Before the midterm elections, Trump and Republicans resume their communist assaults on Democrats."}>
-                                  <img loading="lazy" decoding="async" width="420" height="280" src="/img/illustrations/trump-republicans-communist-attacks-democrats-midterms.webp" className="featured-img wp-post-image" alt="" />
-                                </a>
-                              </div>
-                            </div>
-                            <h3 className="entry-title">
-                              <a className="p-url" href="/politics/trump-republicans-communist-attacks-democrats-midterms" rel="bookmark">
-                                <p className="MuiTypography-root MuiTypography-bodyMedium MuiTypography-paragraph css-ol95ic">
-                                  {" "}Before the midterm elections, Trump and Republicans resume their communist assaults on Democrats.
-                                </p>
-                              </a>
-                            </h3>
-                            <div className="p-meta has-bookmark">
-                              <div className="meta-inner is-meta">
-                                <div className="meta-el meta-date mobile-last-meta tablet-last-meta">
-                                  <time className="date published" dateTime="2021-08-28T09:00:40+00:00">
-                                    NOVEMBER 15, 26
-                                  </time>
-                                </div>
-                              </div>
-                              <span className="rb-bookmark bookmark-trigger" data-pid="23">
-                                <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                              </span>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-grid p-grid-1" data-pid="23">
-                            <div className="feat-holder">
-                              <div className="p-featured">
-                               <a
-  className="p-flink"
-  href="/us/faa-smart-ai-system-raises-questions-after-nationwide-ground-stop"
-  title="Questions Swirl Around FAA’s New SMART AI System, Though Officials Say No Link to Ground Stop"
->
-  <img
-    loading="lazy"
-    decoding="async"
-    width="420"
-    height="280"
-    src="/img/illustrations/faa-smart-ai-air-traffic-control.webp"
-    className="featured-img wp-post-image"
-    alt="FAA SMART AI air traffic control system monitoring US flight routes"
-  />
-</a>
-                              </div>
-                            </div>
-                            <h3 className="entry-title">
-                             <a
-  className="p-url"
-  href="/us/faa-smart-ai-system-raises-questions-after-nationwide-ground-stop"
-  rel="bookmark"
->
-  Questions Swirl Around FAA’s New SMART AI System, Though Officials Say No Link to Ground Stop
-</a>
-                            </h3>
-                            <div className="p-meta has-bookmark">
-                              <div className="meta-inner is-meta">
-                                <div className="meta-el meta-date mobile-last-meta tablet-last-meta">
-                                  <time
-  className="date published"
-  dateTime="2026-11-16T09:00:00+00:00"
->
-  Nov 16, 26
-</time>
-                                </div>
-                              </div>
-                              <span className="rb-bookmark bookmark-trigger" data-pid="23">
-                                <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                              </span>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-          <section className="elementor-section elementor-top-section elementor-element elementor-element-3ee1e91 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="3ee1e91" data-element_type="section">
-            <div className="elementor-container elementor-column-gap-custom">
-              <div className="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-ebbdac4 rb-sticky elementor-hidden-tablet elementor-hidden-mobile" data-id="ebbdac4" data-element_type="column">
-                <div className="elementor-widget-wrap elementor-element-populated">
-                  <div className="elementor-element elementor-element-449e71a elementor-widget elementor-widget-journopulse-heading" data-id="449e71a" data-element_type="widget" data-widget_type="journopulse-heading.default">
-                    <div className="elementor-widget-container">
-                      <div id="uid_449e71a" className="block-h heading-layout-7">
-                        <div className="heading-inner">
-                          <h3 className="heading-title">
-                            <a className="h-link" href="/technology">
-                              Technology
-                            </a>
-                          </h3>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="elementor-element elementor-element-af97078 elementor-widget elementor-widget-journopulse-grid-1" data-id="af97078" data-element_type="widget" data-widget_type="journopulse-grid-1.default">
-                    <div className="elementor-widget-container">
-                      <div id="uid_af97078" className="block-wrap block-grid block-grid-1 rb-columns rb-col-1 is-gap-20 ecat-bg-4 meta-s-default">
-                        <div className="block-inner">
-                          <div className="p-wrap p-grid p-grid-1" data-pid="1093">
-                            <div className="feat-holder">
-                              <div className="p-featured">
-                                <a
-  className="p-flink"
-  href="/pr/comms-pros-advise-against-nvidia-bringing-back-jensen-huang-ceo"
-  title="Comms Pros Advise Against Nvidia Bringing Back Jensen Huang as CEO: He's Not a Rock Star"
->
-  <img
-    loading="lazy"
-    decoding="async"
-    width="420"
-    height="280"
-    src="/img/illustrations/nvidia-jensen-huang-ceo-pr-advice.webp"
-    className="featured-img wp-post-image"
-    alt="Nvidia leadership and corporate communications editorial illustration"
-  />
-</a>
-                              </div>
-                              <div className="p-categories light-scheme p-top">
-                                <a className="p-category category-id-13" href="/business" rel="category">Business
-                                </a>
-                              </div>
-                            </div>
-                            <h4 className="entry-title">
-                              <a
-  className="p-url"
-  href="/pr/comms-pros-advise-against-nvidia-bringing-back-jensen-huang-ceo"
-  rel="bookmark"
->
-  {" "}
-  Comms Pros Advise Against Nvidia Bringing Back Jensen Huang as CEO: ‘He’s Not a Rock Star’
-  {" "}
-</a>
-                            </h4>
-                            <p className="entry-summary">
-  Communications professionals question the reputational risks of bringing Jensen Huang back as Nvidia CEO, highlighting leadership credibility, corporate reputation and public trust…
-</p>
-                            <div className="review-meta is-meta is-rstyle-0 type-star has-bookmark">
-                              <div className="review-meta-inner"></div>
-                              <span className="rb-bookmark bookmark-trigger" data-pid="23">
-                                <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                              </span>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  
-                  <div className="elementor-element elementor-element-2511861 elementor-widget elementor-widget-journopulse-list-small-2" data-id="2511861" data-element_type="widget" data-widget_type="journopulse-list-small-2.default">
-                    <div className="elementor-widget-container">
-                      <div id="uid_2511861" className="block-wrap block-small block-list block-list-small-2 rb-columns rb-col-1 rb-tcol-2 rb-mcol-1 is-gap-custom p-middle ecat-text is-feat-left meta-s-default">
-                        <div className="block-inner">
-                          <div className="p-wrap p-small p-list-small-2" data-pid="152">
-                            <div className="feat-holder">
-                              <div className="p-featured ratio-v1">
-                                <a
-  className="p-flink"
-  href="/business/nvidia-shares-rally-after-jensen-huang-return-november-2026"
-  title="Nvidia Shares Rally After Board Reinstates Jensen Huang as CEO"
->
-  <img
-    loading="lazy"
-    decoding="async"
-    width="150"
-    height="150"
-    src="/img/illustrations/us-ai-market-rally-november-2026.webp"
-    className="featured-img wp-post-image"
-    alt="Nvidia shares rally after Jensen Huang returns as CEO"
-  />
-</a>
-                              </div>
-                            </div>
-                            <div className="p-content">
-                              <div className="p-categories p-top">
-                                <a className="p-category category-id-13" href="/business" rel="category">Business
-                                </a>
-                              </div>
-                              <h6 className="entry-title">
-                               <a
-  className="p-url"
-  href="/business/nvidia-shares-rally-after-jensen-huang-return-november-2026"
-  rel="bookmark"
->
-  {" "}Nvidia Shares Rally After Board Reinstates Jensen Huang as CEO{" "}
-</a>
-                              </h6>
-                              <div className="p-meta has-bookmark">
-                                <div className="meta-inner is-meta">
-                                  <div className="meta-el meta-date">
-                                    <time className="date published" dateTime="2026-11-24T00:00:00+00:00">
-  Nov 24, 26
-</time>
-                                  </div>
-                                </div>
-                                <span className="rb-bookmark bookmark-trigger" data-pid="152">
-                                  <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                </span>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-small p-list-small-2" data-pid="155">
-                            <div className="feat-holder">
-                              <div className="p-featured ratio-v1">
-                                
-<a
-  className="p-flink"
-  href="/world/melania-trump-reunites-seventh-group-ukrainian-russian-children-november-2026"
-  title="Melania Trump reunites seventh group of Ukrainian and Russian children with their families"
->
-  <img
-    loading="lazy"
-    decoding="async"
-    width="150"
-    height="150"
-    src="/img/illustrations/melania-trump-family-reunification-november-2026.webp"
-    className="featured-img wp-post-image"
-    alt="Families reunited through Melania Trump's humanitarian initiative"
-  />
-</a>
-
-                              </div>
-                            </div>
-                            <div className="p-content">
-                              <div className="p-categories p-top">
-                                <a className="p-category category-id-13" href="/world" rel="category">World
-                                </a>
-                              </div>
-                              <h6 className="entry-title">
-                                
-<a
-  className="p-url"
-  href="/world/melania-trump-reunites-seventh-group-ukrainian-russian-children-november-2026"
->
-  {" "}Melania Trump reunites seventh group of Ukrainian and Russian children with their families.{" "}
-</a>
-
-                              </h6>
-                              
-                            </div>
-                          </div>
-                          <div className="p-wrap p-small p-list-small-2" data-pid="143">
-                            <div className="feat-holder">
-                              <div className="p-featured ratio-v1">
-                                <a className="p-flink" href="/technology/india-joins-us-effort-safe-technologies-supply-chains" title={"India joins the US-led effort to create supply chains for safe technologies.."}>
-                                  <img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/india-joins-us-effort-safe-technologies-supply-chains.webp" className="featured-img wp-post-image" alt="" />
-                                </a>
-                              </div>
-                            </div>
-                            <div className="p-content">
-                              <div className="p-categories p-top">
-                                <a className="p-category category-id-13" href="/technology" rel="category">Technology
-                                </a>
-                              </div>
-                              <h6 className="entry-title">
-                                <a className="p-url" href="/technology/india-joins-us-effort-safe-technologies-supply-chains" rel="bookmark">
-                                  {" "}India joins the US-led effort to create supply chains for safe technologies.{" "}
-                                </a>
-                              </h6>
-                              <div className="p-meta has-bookmark">
-                                <div className="meta-inner is-meta">
-                                  <div className="meta-el meta-date">
-                                    <time className="date published" dateTime="2021-08-29T02:14:36+00:00">
-                                      Feb 24, 26
-                                    </time>
-                                  </div>
-                                </div>
-                                <span className="rb-bookmark bookmark-trigger" data-pid="23">
-                                  <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                </span>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-small p-list-small-2" data-pid="1055">
-                            <div className="feat-holder">
-                              <div className="p-featured ratio-v1">
-                                <a className="p-flink" href="/technology/wall-street-selling-ai-losers-asian-equities-neutral" title={"Following Wall Street's hefty selling of possible AI losers, Asian equities are neutral."}>
-                                  <img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/wall-street-selling-ai-losers-asian-equities-neutral.webp" className="featured-img wp-post-image" alt="" />
-                                </a>
-                              </div>
-                            </div>
-                            <div className="p-content">
-                              <div className="p-categories p-top">
-                                <a className="p-category category-id-13" href="/technology" rel="category">Technology
-                                </a>
-                              </div>
-                              <h6 className="entry-title">
-                                <a className="p-url" href="/technology/wall-street-selling-ai-losers-asian-equities-neutral" rel="bookmark">{"Following Wall Street's hefty selling of possible AI losers, Asian equities are neutral."}</a>
-                              </h6>
-                              <div className="p-meta has-bookmark">
-                                <div className="meta-inner is-meta">
-                                  <div className="meta-el meta-date">
-                                    <time className="date published" dateTime="2026-03-03T14:03:00+00:00">Mar 03, 26</time>
-                                  </div>
-                                </div>
-                                <span className="rb-bookmark bookmark-trigger" data-pid="1055">
-                                  <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                </span>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-small p-list-small-2" data-pid="175">
-                            <div className="feat-holder">
-                              <div className="p-featured ratio-v1">
-                                <a className="p-flink" href="/technology/softbank-group-predicts-strong-return-on-investment-from-ai-growth" title={"SoftBank Group, a technology investor in Japan, predicts a return on investment from the AI growth."}>
-                                  <img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/softbank-group-predicts-strong-return-on-investment-from-ai-growth.webp" className="featured-img wp-post-image" alt="" />
-                                </a>
-                              </div>
-                            </div>
-                            <div className="p-content">
-                              <div className="p-categories p-top">
-                                <a className="p-category category-id-13" href="/technology" rel="category">Technology
-                                </a>
-                              </div>
-                              <h6 className="entry-title">
-                                <a className="p-url" href="/technology/softbank-group-predicts-strong-return-on-investment-from-ai-growth" rel="bookmark">
-                                  {" "}SoftBank Group, a technology investor in Japan, predicts a return on investment from the AI growth.{" "}
-                                </a>
-                              </h6>
-                              <div className="p-meta has-bookmark">
-                                <div className="meta-inner is-meta">
-                                  <div className="meta-el meta-date">
-                                    <time className="date published" dateTime="2021-08-06T09:03:00+00:00">
-                                      Feb 24, 26
-                                    </time>
-                                  </div>
-                                </div>
-                                <span className="rb-bookmark bookmark-trigger" data-pid="175">
-                                  <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                </span>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-9b599a9" data-id="9b599a9" data-element_type="column">
-                <div className="elementor-widget-wrap elementor-element-populated">
-                  <div className="elementor-element elementor-element-c43914c elementor-widget elementor-widget-journopulse-heading" data-id="c43914c" data-element_type="widget" data-widget_type="journopulse-heading.default">
-                    <div className="elementor-widget-container">
-                      <div id="uid_c43914c" className="block-h heading-layout-10">
-                        <div className="heading-inner">
-                          <h3 className="heading-title">
-                            <span>
-                              Featured Stories
-                            </span>
-                          </h3>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="elementor-element elementor-element-9765932 elementor-widget elementor-widget-journopulse-classic-1" data-id="9765932" data-element_type="widget" data-widget_type="journopulse-classic-1.default">
-                    <div className="elementor-widget-container">
-                      <div id="uid_9765932" className="block-wrap block-big block-classic block-classic-1 rb-columns rb-col-1 rb-tcol-1 rb-mcol-1 bottom-border is-b-border-dark-dot no-last-bb ecat-bg-4 ecat-size-big meta-s-default">
-                        <div className="block-inner">
-                          <div className="p-wrap p-grid p-classic-1 p-grid-1" data-pid="1350">
-                            <div className="feat-holder">
-                              <div className="p-featured">
-                                <a
-  className="p-flink"
-  href="/uk/labour-mps-rebellion-rosebank-oilfield-north-sea-drilling"
-  title="Labour Faces Major Rebellion as MPs Challenge Government Over Rosebank Oilfield"
->
-  <img
-    loading="lazy"
-    decoding="async"
-    width="860"
-    height="573"
-    src="/img/illustrations/labour-rosebank-oilfield-uk-politics.webp"
-    className="featured-img wp-post-image"
-    alt="UK Labour MPs debate the Rosebank oilfield and North Sea energy policy"
-  />
-</a>
-                              </div>
-                              <div className="p-categories light-scheme p-top">
-                                <a className="p-category category-id-13" href="/politics" rel="category">Politics
-                                </a>
-                              </div>
-                            </div>
-                            <h2 className="entry-title h1">
-<a
-  className="p-url"
-  href="/uk/labour-mps-rebellion-rosebank-oilfield-north-sea-drilling"
-  rel="bookmark"
->
-  Labour Faces Major Rebellion as MPs Challenge Government Over Rosebank Oilfield
-</a>                            </h2>
-                            <p className="entry-summary">
-  {"Labour faces growing internal opposition over the controversial Rosebank oilfield, as MPs challenge the government's North Sea drilling policy amid concerns over climate commitments, energy security and jobs. The dispute…"}
-</p>
-                            <div className="p-meta has-bookmark">
-                              <div className="meta-inner is-meta">
-                                <div className="meta-el meta-date">
-<time
-  className="date published"
-  dateTime="2026-11-16T09:00:00+00:00"
->
-  Nov 16, 26
-</time>                                </div>
-                              </div>
-                              <span className="rb-bookmark bookmark-trigger" data-pid="1350">
-                                <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                              </span>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="elementor-element elementor-element-7950d62 elementor-widget elementor-widget-journopulse-list-small-2" data-id="7950d62" data-element_type="widget" data-widget_type="journopulse-list-small-2.default">
-                    <div className="elementor-widget-container">
-                      <div id="uid_7950d62" className="block-wrap block-small block-list block-list-small-2 rb-columns rb-col-1 rb-tcol-1 rb-mcol-1 is-gap-custom p-middle ecat-bg-4 is-feat-left meta-s-default">
-                        <div className="block-inner">
-                          <div className="p-wrap p-small p-list-small-2" data-pid="228">
-                            <div className="feat-holder">
-                              <div className="p-featured ratio-v1">
-                                
-<a
-  className="p-flink"
-  href="/pr/hargreaves-lansdown-appoints-stitchy-as-lead-creative-agency"
-  title="Hargreaves Lansdown Appoints Stitchy to Lead Brand Strategy and Communications in the UK"
->
-  <img
-    loading="lazy"
-    decoding="async"
-    width="330"
-    height="220"
-    src="/img/illustrations/hargreaves-lansdown-stitchy-brand-communications.webp"
-    className="featured-img wp-post-image"
-    alt="Hargreaves Lansdown and Stitchy creative agency partnership and brand communications"
-  />
-</a>
-
-                              </div>
-                            </div>
-                            <div className="p-content">
-                              <div className="p-categories p-top">
-                                <a className="p-category category-id-14" href="/pr" rel="category">Pr&Communication
-                                </a>
-                              </div>
-                              <h3 className="entry-title">
-                                
-<a
-  className="p-url"
-  href="/pr/hargreaves-lansdown-appoints-stitchy-as-lead-creative-agency"
-  rel="bookmark"
->
-  {"Hargreaves Lansdown Appoints Stitchy to Lead Brand Strategy and Communications in the UK"}
-</a>
-
-                              </h3>
-                              <div className="p-meta has-bookmark">
-                                <div className="meta-inner is-meta">
-                                  <div className="meta-el meta-author">
-                                    <a href="/author/jeremy-sodergren">
-                                      Jeremy Sodergren
-                                    </a>
-                                  </div>
-                                  <div className="meta-el meta-date">
-                                    <time
-  className="date published"
-  dateTime="2026-11-20T00:00:00+00:00"
->
-  Nov 20, 26
-</time>
-                                  </div>
-                                </div>
-                                <span className="rb-bookmark bookmark-trigger" data-pid="228">
-                                  <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                </span>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-small p-list-small-2" data-pid="1025">
-                            <div className="feat-holder">
-                              <div className="p-featured ratio-v1">
-                                <a
-  className="p-flink"
-  href="/pr/boots-launches-2026-christmas-brand-promotion-campaign"
-  title="Boots Launches Bold Christmas Brand Campaign to Strengthen Its UK Market Position"
-  aria-label="Read Boots UK Christmas Brand Promotion 2026 news"
->
-  <img
-    loading="lazy"
-    decoding="async"
-    width="330"
-    height="220"
-    src="/img/illustrations/boots-uk-christmas-brand-promotion-2026.webp"
-    className="featured-img wp-post-image"
-    alt="Boots UK Christmas 2026 brand promotion campaign featuring festive gifts, beauty products and seasonal retail marketing"
-    title="Boots Christmas Brand Promotion Campaign 2026"
-  />
-</a>
-                              </div>
-                            </div>
-                            <div className="p-content">
-                              <div className="p-categories p-top">
-                                <a className="p-category category-id-6" href="/pr" rel="category">Pr&Communication
-                                </a>
-                              </div>
-                              <h3 className="entry-title">
-                                <a className="p-url"  href="/pr/boots-launches-2026-christmas-brand-promotion-campaign" rel="bookmark">{"Boots Launches Bold Christmas Brand Campaign to Strengthen Its UK Market Position."}</a>
-                              </h3>
-                              <div className="p-meta has-bookmark">
-                                <div className="meta-inner is-meta">
-                                  <div className="meta-el meta-author">
-                                    <a href="/author/jeremy-sodergren">
-                                      Jeremy Sodergren
-                                    </a>
-                                  </div>
-                                  <div className="meta-el meta-date">
-<time
-  className="date published"
-  dateTime="2026-11-20T00:00:00+00:00"
->
-  Nov 20, 26
-</time>                                  </div>
-                                </div>
-                                <span className="rb-bookmark bookmark-trigger" data-pid="1025">
-                                  <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                </span>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-small p-list-small-2" data-pid="981">
-                            <div className="feat-holder">
-                              <div className="p-featured ratio-v1">
-                                <a className="p-flink" href="/politics/iran-us-strait-of-hormuz-conflict-limits-of-escalating-bombing" title={"Iran and the US close in over the Strait of Hormuz, demonstrating the limitations of stepping up bombing"}>
-                                  <img loading="lazy" decoding="async" width="330" height="220" src="/img/illustrations/iran-us-strait-of-hormuz-conflict-limits-of-escalating-bombing.webp" className="featured-img wp-post-image" alt="" />
-                                </a>
-                              </div>
-                            </div>
-                            <div className="p-content">
-                              <div className="p-categories p-top">
-                                <a className="p-category category-id-6" href="/politics" rel="category">Politics
-                                </a>
-                              </div>
-                              <h3 className="entry-title">
-                                <a className="p-url" href="/politics/iran-us-strait-of-hormuz-conflict-limits-of-escalating-bombing" rel="bookmark">
-                                  {" "}Iran and the US close in over the Strait of Hormuz, demonstrating the limitations of stepping up bombing.
-                                </a>
-                              </h3>
-                              <div className="p-meta has-bookmark">
-                                <div className="meta-inner is-meta">
-                                  <div className="meta-el meta-date">
-                                    <time className="date published" dateTime="2021-09-09T08:17:00+00:00">
-                                      July 21, 26
-                                    </time>
-                                  </div>
-                                </div>
-                                <span className="rb-bookmark bookmark-trigger" data-pid="981">
-                                  <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                </span>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-small p-list-small-2" data-pid="1079">
-                            <div className="feat-holder">
-                              <div className="p-featured ratio-v1">
-                                <a
-  className="p-flink"
-  href="/sports/college-football-playoff-expands-24-teams-2027"
-  title="College Football Playoff expands to 24 teams beginning in the 2027-28 season."
->
-  <img
-    loading="lazy"
-    decoding="async"
-    width="330"
-    height="220"
-    src="/img/illustrations/college-football-playoff-expands-24-teams-2027.png"
-    className="featured-img wp-post-image"
-    alt="College football championship stadium with trophy and expanded playoff bracket."
-  />
-</a>
-                              </div>
-                            </div>
-                            <div className="p-content">
-                              <div className="p-categories p-top">
-                                <a className="p-category category-id-13" href="/sports" rel="category">Sports
-                                </a>
-                              </div>
-                              <h3 className="entry-title">
-
-<a
-  className="p-url"
-  href="/sports/college-football-playoff-expands-24-teams-2027"
-  rel="bookmark"
->
-  {"College Football Playoff expands to 24 teams, bringing a major shake-up to the 2027 season."}
-</a>
-                              </h3>
-                              <div className="p-meta has-bookmark">
-                                <div className="meta-inner is-meta">
-                                  <div className="meta-el meta-date">
-<time className="date published" dateTime="2026-11-10T12:25:00+00:00">
-  Nov 10, 26
-</time>                                  </div>
-                                </div>
-                                <span className="rb-bookmark bookmark-trigger" data-pid="1079">
-                                  <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                </span>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-small p-list-small-2" data-pid="163">
-                            <div className="feat-holder">
-                              <div className="p-featured ratio-v1">
-                                <a className="p-flink" href="/business/puerto-rico-electricity-bill-increase-luma-93-million-fuel-costs-november-2026" title={"Puerto Rico Faces Potential Electricity Bill Increase as LUMA Reports $93 Million in Additional Fuel Costs."}>
-                                  <img loading="lazy" decoding="async" width="330" height="220" src="/img/illustrations/puerto-rico-electricity-grid-update.webp" className="featured-img wp-post-image" alt="" />
-                                </a>
-                              </div>
-                            </div>
-                            <div className="p-content">
-                              <div className="p-categories p-top">
-                                <a className="p-category category-id-13" href="/business" rel="category">Puertorico
-                                </a>
-                              </div>
-                              <h3 className="entry-title">
-                                <a className="p-url" href="/business/puerto-rico-electricity-bill-increase-luma-93-million-fuel-costs-november-2026" rel="bookmark">
-                                  {" "}Puerto Rico Faces Potential Electricity Bill Increase as LUMA Reports $93 Million in Additional Fuel Costs..
-                                </a>
-                              </h3>
-                              <div className="p-meta has-bookmark">
-                                <div className="meta-inner is-meta">
-                                  <div className="meta-el meta-author">
-                                    <a href="/author/jeremy-sodergren">
-                                      Jeremy Sodergren
-                                    </a>
-                                  </div>
-                                  <div className="meta-el meta-date">
-                                    <time className="date published" dateTime="2026-11-26T08:01:50+00:00">
-                                      November 26, 26
-                                    </time>
-                                  </div>
-                                </div>
-                                <span className="rb-bookmark bookmark-trigger" data-pid="163">
-                                  <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                </span>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-small p-list-small-2" data-pid="1154">
-                            <div className="feat-holder">
-                              <div className="p-featured ratio-v1">
-                                <a className="p-flink" href="/sports/usa-defeats-canada-olympic-mens-hockey-gold-hughes-overtime" title={"The United States defeats Canada to win the first men's hockey gold in the Olympics since 1980 after Hughes scored in overtime."}>
-                                  <img loading="lazy" decoding="async" width="330" height="220" src="/img/illustrations/usa-defeats-canada-olympic-mens-hockey-gold-hughes-overtime.webp" className="featured-img wp-post-image" alt="" />
-                                </a>
-                              </div>
-                            </div>
-                            <div className="p-content">
-                              <div className="p-categories p-top">
-                                <a className="p-category category-id-7" href="/sports" rel="category">Sports
-                                </a>
-                              </div>
-                              <h3 className="entry-title">
-                                <a className="p-url" href="/sports/usa-defeats-canada-olympic-mens-hockey-gold-hughes-overtime" rel="bookmark">
-                                  {" "}The United States defeats Canada to win the first men's hockey gold in the Olympics since 1980 after Hughes scored in overtime.
-                                </a>
-                              </h3>
-                              <div className="p-meta has-bookmark">
-                                <div className="meta-inner is-meta">
-                                  <div className="meta-el meta-date">
-                                    <time className="date published" dateTime="2021-09-05T12:33:06+00:00">
-                                      Feb 24, 26
-                                    </time>
-                                  </div>
-                                </div>
-                                <span className="rb-bookmark bookmark-trigger" data-pid="1154">
-                                  <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                </span>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-4042e46 rb-sticky" data-id="4042e46" data-element_type="column">
-                <div className="elementor-widget-wrap elementor-element-populated">
-                  <div className="elementor-element elementor-element-d6ccfc2 elementor-widget elementor-widget-journopulse-heading" data-id="d6ccfc2" data-element_type="widget" data-widget_type="journopulse-heading.default">
-                    <div className="elementor-widget-container">
-                      <div id="uid_d6ccfc2" className="block-h heading-layout-11">
-                        <div className="heading-inner">
-                          <h3 className="heading-title">
-                            <span>
-                              EDITOR'S PICK
-                            </span>
-                          </h3>
-                          <div className="heading-tagline h6">
-                            <span className="heading-tagline-label">
-                              FEATURED
-                            </span>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="elementor-element elementor-element-4bdbe57 elementor-widget elementor-widget-journopulse-list-small-1" data-id="4bdbe57" data-element_type="widget" data-widget_type="journopulse-list-small-1.default">
-                    <div className="elementor-widget-container">
-                      <div id="uid_4bdbe57" className="block-wrap block-small block-list block-list-small-1 rb-columns rb-col-1 rb-tcol-1 rb-mcol-1 is-gap-custom bottom-border is-b-border-dark-dot no-last-bb meta-s-default">
-                        <div className="block-inner">
-                          <div className="p-wrap p-small p-list-small-1" data-pid="56">
-                            <div className="p-content">
-                              <h6 className="entry-title is-p-protected">
-                                <a className="p-url" href="/world/greta-thunberg-urges-leaders-planet-over-profits-cop31" rel="bookmark">
-                                  {" "}Greta Thunberg Urges Leaders to Put the Planet Over Profits at COP31.
-                                </a>
-                              </h6>
-                              <p className="entry-summary">
-Climate activist Greta Thunberg urges world leaders to put people and
-      the planet before profits as she arrives at COP31 climate talks in
-      Antalya, Turkey, calling for meaningful climate action.                              </p>
-                              <div className="p-meta has-bookmark">
-                                <div className="meta-inner is-meta">
-                                  <div className="meta-el meta-tax meta-bold">
-                                    <i className="rbi rbi-archive" aria-hidden="true"></i>
-                                    {" "}
-                                    <a className="meta-separate term-i-10" href="/world">
-                                      World News
-                                    </a>
-                                  </div>
-                                  <div className="meta-el meta-date">
-                                    <time className="date published" dateTime="2026-11-11T09:00:00+00:00">
-                                      November 11, 26
-                                    </time>
-                                  </div>
-                                </div>
-                                <span className="rb-bookmark bookmark-trigger" data-pid="56">
-                                  <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                </span>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-small p-list-small-1" data-pid="237">
-                            <div className="p-content">
-                              <h6 className="entry-title">
-                                <a className="p-url" href="/us/blizzard-prompts-boston-globe-halt-printing-first-time-153-years" rel="bookmark">
-                                  {" "}Blizzard prompts Boston Globe management to call off printing paper for first time in 153 years{" "}
-                                </a>
-                              </h6>
-                              <p className="entry-summary">
-                                A powerful blizzard forced management at The Boston Globe to suspend its print edition for the first time in its 153-year history..…
-                              </p>
-                              <div className="review-meta is-meta is-rstyle--1 type-score has-bookmark">
-                                <div className="review-meta-inner">
-                                  <span className="rline-wrap">
-                                    <span className="rline activated"></span>
-                                    <span className="rline activated"></span>
-                                    <span className="rline activated"></span>
-                                    <span className="rline activated"></span>
-                                    <span className="rline activated"></span>
-                                  </span>
-                                </div>
-                                <span className="rb-bookmark bookmark-trigger" data-pid="237">
-                                  <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                </span>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-small p-list-small-1" data-pid="1087">
-                            <div className="p-content">
-                              <h6 className="entry-title">
-                                <a className="p-url" href="/fashion/met-gala-next-dress-code-fashion-is-art-revealed" rel="bookmark">
-                                  {" "}The next dress code, "Fashion is Art," is revealed to Met Gala attendees and the general public.{" "}
-                                </a>
-                              </h6>
-                              <p className="entry-summary">
-                                The topic for this year's much-anticipated fashion event is "Fashion is Art," which has been formally revealed to guests and the general public ahead of the annual fundraiser at the Metropolitan Museum of Art.…
-                              </p>
-                              <div className="review-meta is-meta is-rstyle--1 type-star has-bookmark">
-                                <span className="rb-bookmark bookmark-trigger" data-pid="1087">
-                                  <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                </span>
-                              </div>
-                            </div>
-                          </div>
-                         
-<div className="p-wrap p-small p-list-small-1" data-pid="1301">
-  <div className="p-thumb">
-    <a
-      className="p-url"
-      href="/fashion/balenciaga-appoints-martine-rose-creative-director-november-2026"
-      rel="bookmark"
-    >
-      <img
-        loading="lazy"
-        decoding="async"
-        src="/img/illustrations/balenciaga-martine-rose-creative-director.png"
-        alt="Martine Rose named Balenciaga's new creative director"
-        width="300"
-        height="200"
-      />
-    </a>
-  </div>
-
-  <div className="p-content">
-    <h6 className="entry-title">
-      <a
-        className="p-url"
-        href="/fashion/balenciaga-appoints-martine-rose-creative-director-november-2026"
-        rel="bookmark"
-      >
-        Balenciaga Names British Designer Martine Rose as Its New Creative Director
-      </a>
-    </h6>
-
-    <p className="entry-summary">
-      British designer Martine Rose takes the creative director role at
-      Balenciaga, marking a major leadership change for the luxury fashion
-      house and a new chapter in its creative direction.
-    </p>
-
+function Meta({ a, showCat = false, dateClass = "meta-el meta-date" }) {
+  return (
     <div className="p-meta has-bookmark">
       <div className="meta-inner is-meta">
-        <div className="meta-el meta-tax meta-bold">
-          <i className="rbi rbi-archive" aria-hidden="true"></i>
-          {" "}
-          <a className="meta-separate term-i-6" href="/fashion">
-            Fashion
-          </a>
-        </div>
-
-        <div className="meta-el meta-date">
-          <time
-            className="date published"
-            dateTime="2026-11-11T09:00:00+00:00"
-          >
-            Nov 11, 26
-          </time>
+        {showCat ? (
+          <div className="meta-el meta-tax meta-bold">
+            <i className="rbi rbi-archive" aria-hidden="true"></i>{" "}
+            <a className="meta-separate" href={`/${a.category}`}>{CATEGORY_LABELS[a.category] || a.categoryName}</a>
+          </div>
+        ) : null}
+        <div className={dateClass}>
+          <time className="date published" dateTime={a.published?.datetime}>{dateLabel(a)}</time>
         </div>
       </div>
+      <Bookmark />
+    </div>
+  );
+}
 
-      <span className="rb-bookmark bookmark-trigger" data-pid="1301">
-        <img
-          width="50"
-          height="50"
-          src="/img/icons/bookmark.svg"
-          alt="bookmark"
-        />
-      </span>
+function Feat({ a, w, h, ratio = "", cat = false, light = true }) {
+  return (
+    <div className="feat-holder">
+      <div className={`p-featured ${ratio}`.trim()}>
+        <a className="p-flink" href={a.route}>
+          <img loading="lazy" decoding="async" width={w} height={h} src={imgSrc(a)} className="featured-img wp-post-image" alt={imgAlt(a)} />
+        </a>
+      </div>
+      {cat ? (
+        <div className={`p-categories ${light ? "light-scheme " : ""}p-top`}>
+          <a className="p-category" href={`/${a.category}`} rel="category">{CATEGORY_LABELS[a.category] || a.categoryName}</a>
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
+function Title({ a, size, extra = "" }) {
+  return (
+    <h3 className={`entry-title ${extra}`.trim()} style={size ? sizeVar(size) : undefined}>
+      <a className="p-url" href={a.route} rel="bookmark">{a.title}</a>
+    </h3>
+  );
+}
+
+const Summary = ({ a }) => (a.tagline ? <p className="entry-summary">{a.tagline}</p> : null);
+
+// ---- card types (same class names as the original template) ----
+const GridCard = ({ a, size = "h6", w = 330, h = 220 }) => (
+  <div className="p-wrap p-grid p-grid-1">
+    <Feat a={a} w={w} h={h} />
+    <Title a={a} size={size} />
+    <Meta a={a} showCat={!!a._related} dateClass="meta-el meta-date mobile-last-meta" />
+  </div>
+);
+
+const BigGridCard = ({ a }) => (
+  <div className="p-wrap p-grid p-grid-1">
+    <Feat a={a} w={420} h={280} cat />
+    <Title a={a} size="h4" />
+    <Summary a={a} />
+    <div className="review-meta is-meta is-rstyle-0 type-star has-bookmark">
+      <div className="review-meta-inner"></div>
+      <Bookmark />
     </div>
   </div>
-</div>
+);
 
-                          <div className="p-wrap p-small p-list-small-1" data-pid="164">
-                            <div className="p-content">
-                              <h6 className="entry-title">
-                                <a className="p-url" href="/business/trump-says-us-close-to-iran-deal-ahead-of-busy-weekend" rel="bookmark">{"Live updates:Trump says he is really close to a deal with Iran ahead of whirlwind weekend"}</a>
-                              </h6>
-                              <p className="entry-summary">
-                                {"Former President Donald Trump says the United States is very close to reaching a deal with Iran, raising expectations ahead of a pivotal weekend of diplomatic and…"}
-                              </p>
-                              <div className="p-meta has-bookmark">
-                                <div className="meta-inner is-meta">
-                                  <div className="meta-el meta-tax meta-bold">
-                                    <i className="rbi rbi-archive" aria-hidden="true"></i>
-                                    {" "}
-                                    <a className="meta-separate term-i-13" href="/business">
-                                      Lifestyle
-                                    </a>
-                                  </div>
-                                  <div className="meta-el meta-date">
-                                    <time className="date published" dateTime="2026-06-12T14:03:00+00:00">Jun 12, 26</time>
-                                  </div>
-                                </div>
-                                <span className="rb-bookmark bookmark-trigger" data-pid="164">
-                                  <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                </span>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-         
-          <section className="elementor-section elementor-top-section elementor-element elementor-element-7c0fb9d elementor-section-boxed elementor-section-height-default elementor-section-height-default elementor-invisible" data-id="7c0fb9d" data-element_type="section" data-settings={"{\"animation\":\"fadeIn\"}"}>
-            <div className="elementor-container elementor-column-gap-custom">
-              <div className="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-6ec2738" data-id="6ec2738" data-element_type="column">
-                <div className="elementor-widget-wrap elementor-element-populated">
-                  <div className="elementor-element elementor-element-c1507ae elementor-widget elementor-widget-journopulse-heading" data-id="c1507ae" data-element_type="widget" data-widget_type="journopulse-heading.default">
-                    <div className="elementor-widget-container">
-                      <div id="uid_c1507ae" className="block-h heading-layout-7">
-                        <div className="heading-inner">
-                          <h3 className="heading-title">
-                            <a className="h-link" href="/business">
-                              Business
-                            </a>
-                          </h3>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="elementor-element elementor-element-3da6648 elementor-widget elementor-widget-journopulse-grid-1" data-id="3da6648" data-element_type="widget" data-widget_type="journopulse-grid-1.default">
-                    <div className="elementor-widget-container">
-                      <div id="uid_3da6648" className="block-wrap block-grid block-grid-1 rb-columns rb-col-6 rb-tcol-3 rb-mcol-2 is-gap-custom meta-s-default">
-                        <div className="block-inner">
-                          <div className="p-wrap p-grid p-grid-1" data-pid="9002">
-                            <div className="feat-holder">
-                              <div className="p-featured">
-                                <a className="p-flink" href="/business/julio-herrera-velutini-banker-britannia-financial-group-family-banking-dynasty" title={"Julio Herrera Velutini: The Billion-Dollar Banker Behind a Centuries-Old Financial Dynasty"}>
-                                  <img loading="lazy" decoding="async" width="330" height="220" src="/img/illustrations/julio-herrera-velutini.jpg" className="featured-img wp-post-image" alt="Julio Herrera Velutini, banker and founder of Britannia Financial Group" />
-                                </a>
-                              </div>
-                            </div>
-                            <h6 className="entry-title">
-                              <a className="p-url" href="/business/julio-herrera-velutini-banker-britannia-financial-group-family-banking-dynasty" rel="bookmark">{"Julio Herrera Velutini: The Billion-Dollar Banker Behind a Centuries-Old Financial Dynasty"}</a>
-                            </h6>
-                            <div className="p-meta has-bookmark">
-                              <div className="meta-inner is-meta">
-                                <div className="meta-el meta-date mobile-last-meta">
-                                  <time className="date published" dateTime="2026-11-06T09:00:00+00:00">Nov 06, 26</time>
-                                </div>
-                              </div>
-                              <span className="rb-bookmark bookmark-trigger" data-pid="9002">
-                                <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                              </span>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-grid p-grid-1" data-pid="225">
-                            <div className="feat-holder">
-                              <div className="p-featured">
-                               <a
-  className="p-flink"
-  href="/business/nvidia-jensen-huang-resigns-ai-industry-future"
-  title="Nvidia CEO Jensen Huang Resigns as AI Industry Faces Uncertainty"
->
-  <img
-    loading="lazy"
-    decoding="async"
-    width="330"
-    height="220"
-    src="/img/illustrations/nvidia-leadership-ai-business.webp"
-    className="featured-img wp-post-image"
-    alt="Nvidia CEO Jensen Huang and the company's leadership transition"
-  />
-</a>
-                              </div>
-                            </div>
-                            <h6 className="entry-title">
-                              <a className="p-url" href="/business/us-gas-prices-hit-4-dollars-highest-since-2022" rel="bookmark">{"The average price of a gallon of ordinary petrol in the US has risen beyond $4, the highest since 2022."}</a>
-                            </h6>
-                            <div className="p-meta has-bookmark">
-                              <div className="meta-inner is-meta">
-                                <div className="meta-el meta-date mobile-last-meta">
-<time
-  className="date published"
-  dateTime="2026-11-13T14:03:00+00:00"
->
-  Nov 13, 26
-</time>                                </div>
-                              </div>
-                              <span className="rb-bookmark bookmark-trigger" data-pid="225">
-                                <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                              </span>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-grid p-grid-1" data-pid="240">
-                            <div className="feat-holder">
-                              <div className="p-featured">
-                               <a
-  className="p-flink"
-  href="/business/nvidia-jensen-huang-resigns-colette-kress-interim-ceo"
-  title="Nvidia CEO Jensen Huang Resigns; Colette Kress Named Interim CEO"
->
-  <img
-    loading="lazy"
-    decoding="async"
-    width="330"
-    height="220"
-    src="/img/illustrations/nvidia-jensen-huang-colette-kress-ceo-transition.webp"
-    className="featured-img wp-post-image"
-    alt="Nvidia leadership transition featuring Jensen Huang and Colette Kress"
-  />
-</a>
-                              </div>
-                            </div>
-                            <h6 className="entry-title">
-<a
-  className="p-url"
-  href="/business/nvidia-jensen-huang-resigns-colette-kress-interim-ceo"
-  rel="bookmark"
->
-  {"Nvidia CEO Jensen Huang Resigns; Colette Kress Named Interim CEO"}
-</a>                            </h6>
-                            <div className="p-meta has-bookmark">
-                              <div className="meta-inner is-meta">
-                                <div className="meta-el meta-date mobile-last-meta">
-<time
-  className="date published"
-  dateTime="2026-11-13T16:41:00+05:30"
->
-  Nov 13, 26
-</time>                                </div>
-                              </div>
-                              <span className="rb-bookmark bookmark-trigger" data-pid="240">
-                                <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                              </span>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-grid p-grid-1" data-pid="222">
-                            <div className="feat-holder">
-                              <div className="p-featured">
-                                
-<a
-  className="p-flink"
-  href="/business/nvidia-ai-trade-hanging-purgatory-market-uncertainty"
-  title={"Nvidia Leaves the AI Trade Hanging in Purgatory"}
->
-  <img
-    loading="lazy"
-    decoding="async"
-    width="330"
-    height="220"
-    src="/img/illustrations/nvidia-ai-trade-purgatory.webp"
-    className="featured-img wp-post-image"
-    alt="Nvidia AI processor, data centre servers and financial market uncertainty"
-  />
-</a>
+const ClassicCard = ({ a }) => (
+  <div className="p-wrap p-grid p-classic-1 p-grid-1">
+    <Feat a={a} w={860} h={573} cat />
+    <Title a={a} size="h2" extra="h1" />
+    <Summary a={a} />
+    <Meta a={a} />
+  </div>
+);
 
-                              </div>
-                            </div>
-                            <h6 className="entry-title">
+const SmallRow = ({ a }) => (
+  <div className="p-wrap p-small p-list-small-2">
+    <Feat a={a} w={150} h={150} ratio="ratio-v1" />
+    <div className="p-content">
+      <div className="p-categories p-top">
+        <a className="p-category" href={`/${a.category}`} rel="category">{CATEGORY_LABELS[a.category] || a.categoryName}</a>
+      </div>
+      <Title a={a} size="h6" />
+      <Meta a={a} />
+    </div>
+  </div>
+);
 
-<a
-  className="p-url"
-  href="/business/nvidia-ai-trade-hanging-purgatory-market-uncertainty"
-  rel="bookmark"
->
-  {"Nvidia Leaves the AI Trade Hanging in Purgatory"}
-</a>
-                            </h6>
-                            
-                          </div>
-                          <div className="p-wrap p-grid p-grid-1" data-pid="237">
-                            <div className="feat-holder">
-                              <div className="p-featured">
-                               
-<a
-  className="p-flink"
-  href="/business/canada-inflation-rate-31-percent-october-2026"
-  title={"Canada's Annual Inflation Rate Holds Steady at 3.1% in October"}
->
-  <img
-    loading="lazy"
-    decoding="async"
-    width="330"
-    height="220"
-    src="/img/illustrations/canada-inflation-rate-october-2026.webp"
-    className="featured-img wp-post-image"
-    alt="Canada inflation, grocery prices and rising fuel costs in October 2026"
-  />
-</a>
+const TextRow = ({ a }) => (
+  <div className="p-wrap p-small p-list-small-1">
+    <div className="p-content">
+      <Title a={a} size="h6" />
+      <Summary a={a} />
+      <Meta a={a} showCat />
+    </div>
+  </div>
+);
 
-                              </div>
-                            </div>
-                            <h6 className="entry-title">
+const ListRow = ({ a }) => (
+  <div className="p-wrap p-list p-list-1">
+    <div className="list-holder">
+      <div className="list-feat-holder">
+        <Feat a={a} w={420} h={280} cat />
+      </div>
+      <div className="p-content">
+        <Title a={a} size="h4" />
+        <Summary a={a} />
+        <Meta a={a} />
+      </div>
+    </div>
+  </div>
+);
 
-<a
-  className="p-url"
-  href="/business/canada-inflation-rate-31-percent-october-2026"
-  rel="bookmark"
->
-  {"Canada's Annual Inflation Rate Holds Steady at 3.1% in October"}
-</a>
-                            </h6>
-                            <div className="p-meta has-bookmark">
-                              <div className="meta-inner is-meta">
-                                <div className="meta-el meta-date mobile-last-meta">
-
-<time
-  className="date published"
-  dateTime="2026-11-16T14:03:00+00:00"
->
-  Nov 16, 26
-</time>
-                                </div>
-                              </div>
-                              <span className="rb-bookmark bookmark-trigger" data-pid="237">
-                                <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                              </span>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-grid p-grid-1" data-pid="234">
-                            <div className="feat-holder">
-                              <div className="p-featured">
-                                <a className="p-flink" href="/business/aml-compliance-frameworks" title={"Following the case closure, Bancrédito Holding is shifting its focus toward rebuilding its compliance infrastructure in line with U.S. regulatory expectations."}>
-                                  <img loading="lazy" decoding="async" width="330" height="220" src="/img/illustrations/aml-compliance-frameworks.webp" className="featured-img wp-post-image" alt="" />
-                                </a>
-                              </div>
-                            </div>
-                            <h6 className="entry-title">
-                              <a className="p-url" href="/business/aml-compliance-frameworks" rel="bookmark">{"Following the case closure, Bancrédito Holding is shifting its focus toward rebuilding its compliance infrastructure in line with U.S. regulatory expectations."}</a>
-                            </h6>
-                            <div className="p-meta has-bookmark">
-                              <div className="meta-inner is-meta">
-                                <div className="meta-el meta-date mobile-last-meta">
-                                  <time className="date published" dateTime="2026-05-06T14:03:00+00:00">May 06, 26</time>
-                                </div>
-                              </div>
-                              <span className="rb-bookmark bookmark-trigger" data-pid="234">
-                                <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                              </span>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  
-                </div>
-              </div>
-            </div>
-          </section>
-          <section className="elementor-section elementor-top-section elementor-element elementor-element-b62148f elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="b62148f" data-element_type="section">
-            <div className="elementor-container elementor-column-gap-no">
-              <div className="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-02fb10a" data-id="02fb10a" data-element_type="column">
-                <div className="elementor-widget-wrap elementor-element-populated">
-                  <div className="elementor-element elementor-element-dbdb4c6 elementor-widget elementor-widget-journopulse-heading" data-id="dbdb4c6" data-element_type="widget" data-widget_type="journopulse-heading.default">
-                    <div className="elementor-widget-container">
-                      <div id="uid_dbdb4c6" className="block-h heading-layout-7">
-                        <div className="heading-inner">
-                          <h3 className="heading-title">
-                            <a className="h-link" href="/technology">
-                              Science
-                            </a>
-                          </h3>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <section className="elementor-section elementor-inner-section elementor-element elementor-element-ae82b1c elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="ae82b1c" data-element_type="section">
-                    <div className="elementor-container elementor-column-gap-custom">
-                      <div className="elementor-column elementor-col-66 elementor-inner-column elementor-element elementor-element-7f9f42f" data-id="7f9f42f" data-element_type="column">
-                        <div className="elementor-widget-wrap elementor-element-populated">
-                          <div className="elementor-element elementor-element-995b862 elementor-widget elementor-widget-journopulse-list-1" data-id="995b862" data-element_type="widget" data-widget_type="journopulse-list-1.default">
-                            <div className="elementor-widget-container">
-                              <div id="uid_995b862" className="block-wrap block-big block-list block-list-1 rb-columns rb-col-1 rb-tcol-1 rb-mcol-1 bottom-border is-b-border-dark-dot no-last-bb ecat-bg-4 ecat-size-big is-feat-left meta-s-default">
-                                <div className="block-inner">
-                                  <div className="p-wrap p-list p-list-1" data-pid="1087">
-                                    <div className="list-holder">
-                                      <div className="list-feat-holder">
-                                        <div className="feat-holder">
-                                          <div className="p-featured">
-                                            <a className="p-flink" href="/technology/artemis-ii-crew-reunited-with-moonship-after-three-months" title={"Three months after their historic mission, the Artemis II crew are reunited with their moonship."}>
-                                              <img loading="lazy" decoding="async" width="420" height="280" src="/img/illustrations/artemis-ii-crew-reunited-with-moonship-after-three-months.webp" className="featured-img wp-post-image" alt="" />
-                                            </a>
-                                          </div>
-                                          <div className="p-categories light-scheme p-top">
-                                            <a className="p-category category-id-6" href="/technology" rel="category">Technology
-                                            </a>
-                                          </div>
-                                        </div>
-                                      </div>
-                                      <div className="p-content">
-                                        <h3 className="entry-title">
-                                          <a className="p-url" href="/technology/artemis-ii-crew-reunited-with-moonship-after-three-months" rel="bookmark">
-                                            {" "}Three months after their historic mission, the Artemis II crew are reunited with their moonship.{" "}
-                                          </a>
-                                        </h3>
-                                        <p className="entry-summary">
-                                          The Artemis II crew reunite with their moonship three months after their historic mission, marking a key milestone as NASA advances its return to the Moon.
-                                        </p>
-                                        <div className="review-meta is-meta is-rstyle-0 type-star has-bookmark">
-                                          <div className="review-meta-inner"></div>
-                                          <span className="rb-bookmark bookmark-trigger" data-pid="1087">
-                                            <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                          </span>
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                     
-                    </div>
-                  </section>
-                  <section className="elementor-section elementor-inner-section elementor-element elementor-element-9706385 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="9706385" data-element_type="section">
-                    <div className="elementor-container elementor-column-gap-custom">
-                      <div className="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-ba63e26" data-id="ba63e26" data-element_type="column">
-                        <div className="elementor-widget-wrap elementor-element-populated">
-                          <div className="elementor-element elementor-element-8186b24 elementor-widget elementor-widget-journopulse-grid-1" data-id="8186b24" data-element_type="widget" data-widget_type="journopulse-grid-1.default">
-                            <div className="elementor-widget-container">
-                              <div id="uid_8186b24" className="block-wrap block-grid block-grid-1 rb-columns rb-col-6 rb-tcol-3 rb-mcol-2 is-gap-custom meta-s-default">
-                                <div className="block-inner">
-                                  <div className="p-wrap p-grid p-grid-1" data-pid="134">
-                                    <div className="feat-holder">
-                                      <div className="p-featured">
-                                       <a
-  className="p-flink"
-  href="/politics/trump-vetoes-epstein-files-bill-minutes-before-deadline"
-  title="Trump vetoes Epstein Files bill minutes before deadline, setting up a potential showdown with Congress."
->
-  <img
-    loading="lazy"
-    decoding="async"
-    width="330"
-    height="220"
-    src="/img/illustrations/trump-epstein-files-veto.webp"
-    className="featured-img wp-post-image"
-    alt="Donald Trump and the US Capitol representing the Epstein Files bill veto"
-  />
-</a>
-                                      </div>
-                                    </div>
-                                    <h6 className="entry-title">
-                                     <a
-  className="p-url"
-  href="/politics/trump-vetoes-epstein-files-bill-minutes-before-deadline"
-  rel="bookmark"
->
-  Trump Vetoes Epstein Files Bill Minutes Before Deadline
-</a>
-                                    </h6>
-                                    <div className="p-meta has-bookmark">
-                                      <div className="meta-inner is-meta">
-                                        <div className="meta-el meta-date mobile-last-meta">
-                                          <time
-  className="date published"
-  dateTime="2026-12-17T10:49:00+05:30"
->
-  December 17, 26
-</time>
-                                        </div>
-                                      </div>
-                                      <span className="rb-bookmark bookmark-trigger" data-pid="134">
-                                        <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                      </span>
-                                    </div>
-                                  </div>
-                                  <div className="p-wrap p-grid p-grid-1" data-pid="112">
-                                    <div className="feat-holder">
-                                      <div className="p-featured">
-                                        <a className="p-flink" href="/us/asset-recovery-strategies-financial-institutions" title={"Retail investors are not the only ones leaving the most damaged funds in private credit."}>
-                                          <img loading="lazy" decoding="async" width="330" height="220" src="/img/illustrations/asset-recovery-strategies-financial-institutions.webp" className="featured-img wp-post-image" alt="" />
-                                        </a>
-                                      </div>
-                                    </div>
-                                    <h6 className="entry-title">
-                                      <a className="p-url" href="/us/asset-recovery-strategies-financial-institutions" rel="bookmark">{"Retail investors are not the only ones leaving the most damaged funds in private credit."}</a>
-                                    </h6>
-                                    
-                                  </div>
-                                  <div className="p-wrap p-grid p-grid-1" data-pid="1015">
-                                    <div className="feat-holder">
-                                      <div className="p-featured">
-                                        <a className="p-flink" href="/world/Iran-drafts-transit-toll-law-amid-Hormuz-tensions" title={"As Tehran maintains its hold on the Strait of Hormuz, Iran and the US tighten their stances."}>
-                                          <img loading="lazy" decoding="async" width="330" height="220" src="/img/illustrations/Iran-drafts-transit-toll-law-amid-Hormuz-tensions.webp" className="featured-img wp-post-image" alt="" />
-                                        </a>
-                                      </div>
-                                    </div>
-                                    <h6 className="entry-title">
-                                      <a className="p-url" href="/world/Iran-drafts-transit-toll-law-amid-Hormuz-tensions" rel="bookmark">{"As Tehran maintains its hold on the Strait of Hormuz, Iran and the US tighten their stances."}</a>
-                                    </h6>
-                                    <div className="p-meta has-bookmark">
-                                      <div className="meta-inner is-meta">
-                                        <div className="meta-el meta-date mobile-last-meta">
-                                          <time className="date published" dateTime="2026-03-26T14:03:00+00:00">Mar 26, 26</time>
-                                        </div>
-                                      </div>
-                                      <span className="rb-bookmark bookmark-trigger" data-pid="1015">
-                                        <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                      </span>
-                                    </div>
-                                  </div>
-                                  <div className="p-wrap p-grid p-grid-1" data-pid="1008">
-                                    <div className="feat-holder">
-                                      <div className="p-featured">
-                                        <a className="p-flink" href="/business/bancredito-holding-recover-assets-after-founder-case-dismissed" title={"After the case against its founder was closed, Bancrédito Holding aims to recover assets and establish accountability."}>
-                                          <img loading="lazy" decoding="async" width="330" height="220" src="/img/illustrations/bancredito-holding-recover-assets-after-founder-case-dismissed.webp" className="featured-img wp-post-image" alt="" />
-                                        </a>
-                                        <div className="p-format-overlay format-style-bottom">
-                                          <span className="p-format format-video">
-                                            <i className="rbi rbi-video" aria-hidden="true"></i>
-                                          </span>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <h6 className="entry-title">
-                                      <a className="p-url" href="/business/bancredito-holding-recover-assets-after-founder-case-dismissed" rel="bookmark">{"After the case against its founder was closed, Bancrédito Holding aims to recover assets and establish accountability."}</a>
-                                    </h6>
-                                    <div className="p-meta has-bookmark">
-                                      <div className="meta-inner is-meta">
-                                        <div className="meta-el meta-date mobile-last-meta">
-                                          <time className="date published" dateTime="2026-03-19T14:03:00+00:00">Mar 19, 26</time>
-                                        </div>
-                                      </div>
-                                      <span className="rb-bookmark bookmark-trigger" data-pid="1008">
-                                        <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                      </span>
-                                    </div>
-                                  </div>
-                                  <div className="p-wrap p-grid p-grid-1" data-pid="1012">
-                                    <div className="feat-holder">
-                                      <div className="p-featured">
-                                        <a className="p-flink" href="/us/us-supreme-court-hear-exxon-suncor-bid-toss-boulders-climate-suit" title={"Supreme Court to Hear Oil Firms’ Appeals in Climate Lawsuits.Top Court Takes Up Oil Climate Case."}>
-                                          <img loading="lazy" decoding="async" width="330" height="220" src="/img/illustrations/us-supreme-court-hear-exxon-suncor-bid-toss-boulders-climate-suit.webp" className="featured-img wp-post-image" alt="" />
-                                        </a>
-                                      </div>
-                                    </div>
-                                    <h6 className="entry-title">
-                                      <a className="p-url" href="/us/us-supreme-court-hear-exxon-suncor-bid-toss-boulders-climate-suit" rel="bookmark">{"Supreme Court to Hear Oil Firms’ Appeals in Climate Lawsuits.Top Court Takes Up Oil Climate Case."}</a>
-                                    </h6>
-                                    <div className="p-meta has-bookmark">
-                                      <div className="meta-inner is-meta">
-                                        <div className="meta-el meta-date mobile-last-meta">
-                                          <time className="date published" dateTime="2026-03-19T14:03:00+00:00">Mar 19, 26</time>
-                                        </div>
-                                      </div>
-                                      <span className="rb-bookmark bookmark-trigger" data-pid="1012">
-                                        <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                      </span>
-                                    </div>
-                                  </div>
-                                  <div className="p-wrap p-grid p-grid-1" data-pid="1010">
-                                    <div className="feat-holder">
-                                      <div className="p-featured">
-                                        <a className="p-flink" href="/business/bancreditointernationalbank" title={"Bancrédito International Bank & Trust Corporation"}>
-                                          <img loading="lazy" decoding="async" width="330" height="220" src="/img/illustrations/bancreditointernationalbank.webp" className="featured-img wp-post-image" alt="" />
-                                        </a>
-                                      </div>
-                                    </div>
-                                    <h6 className="entry-title">
-                                      <a className="p-url" href="/business/bancreditointernationalbank" rel="bookmark">{"Bancrédito International Bank & Trust Corporation"}</a>
-                                    </h6>
-                                    <div className="p-meta has-bookmark">
-                                      <div className="meta-inner is-meta">
-                                        <div className="meta-el meta-date mobile-last-meta">
-                                          <time className="date published" dateTime="2026-03-19T14:03:00+00:00">Mar 19, 26</time>
-                                        </div>
-                                      </div>
-                                      <span className="rb-bookmark bookmark-trigger" data-pid="1010">
-                                        <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                      </span>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </section>
-                </div>
-              </div>
-            </div>
-          </section>
-          <section className="elementor-section elementor-top-section elementor-element elementor-element-57cc47c elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="57cc47c" data-element_type="section" data-settings={"{\"background_background\":\"gradient\",\"animation\":\"none\"}"}>
-            <div className="elementor-container elementor-column-gap-no">
-              <div className="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-606900d" data-id="606900d" data-element_type="column">
-                <div className="elementor-widget-wrap elementor-element-populated">
-                  <section className="elementor-section elementor-inner-section elementor-element elementor-element-bcfb997 elementor-section-full_width elementor-section-height-default elementor-section-height-default elementor-invisible" data-id="bcfb997" data-element_type="section" data-settings={"{\"animation\":\"fadeIn\"}"}>
-                    <div className="elementor-container elementor-column-gap-no">
-                      <div className="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-aa11325" data-id="aa11325" data-element_type="column">
-                        <div className="elementor-widget-wrap elementor-element-populated">
-                          <div className="elementor-element elementor-element-c2ecc34 elementor-widget elementor-widget-journopulse-heading" data-id="c2ecc34" data-element_type="widget" data-widget_type="journopulse-heading.default">
-                            <div className="elementor-widget-container">
-                              <div id="uid_c2ecc34" className="block-h heading-layout-c11 light-scheme">
-                                <div className="heading-inner">
-                                  <h3 className="heading-title">
-                                    <span>
-                                      Most Read
-                                    </span>
-                                  </h3>
-                                  <div className="heading-tagline h6">
-                                    <span className="heading-tagline-label">
-                                      POPULAR
-                                    </span>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="elementor-element elementor-element-f9d9d48 elementor-widget elementor-widget-journopulse-overlay-2" data-id="f9d9d48" data-element_type="widget" data-widget_type="journopulse-overlay-2.default">
-                            <div className="elementor-widget-container">
-                              <div id="uid_f9d9d48" className="block-wrap block-overlay block-overlay-2 p-bg-overlay rb-columns rb-col-4 rb-tcol-2 is-gap-5 p-center p-middle meta-s-default">
-                                <div className="block-inner">
-                                  <div className="p-wrap p-overlay p-overlay-2" data-pid="14">
-                                    <div className="overlay-holder">
-                                      <div className="p-featured">
-                                        <a className="p-flink" href="/business/puertorico-banker-bribery-scandal-not-guilty-plea" title={"In Puerto Rico, a banker involved in a bribe scandal enters a not guilty plea."}>
-                                          <img loading="lazy" decoding="async" width="615" height="410" src="/img/illustrations/puerto-rico-banker-bribery-scandal-not-guilty-plea.webp" className="featured-img wp-post-image" alt="" />
-                                        </a>
-                                      </div>
-                                      <div className="overlay-wrap">
-                                        <div className="overlay-inner p-content light-scheme">
-                                          <h4 className="entry-title">
-                                            <a className="p-url" href="/business/puertorico-banker-bribery-scandal-not-guilty-plea" rel="bookmark">{"In Puerto Rico, a banker involved in a bribe scandal enters a not guilty plea."}</a>
-                                          </h4>
-                                          <div className="p-meta has-bookmark">
-                                            <div className="meta-inner is-meta">
-                                              <div className="meta-el meta-date">
-                                                <time className="date published" dateTime="2026-03-19T14:03:00+00:00">Mar 19, 26</time>
-                                              </div>
-                                            </div>
-                                            <span className="rb-bookmark bookmark-trigger" data-pid="14">
-                                              <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                            </span>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div className="p-wrap p-overlay p-overlay-2" data-pid="1143">
-                                    <div className="overlay-holder">
-                                      <div className="p-featured">
-                                      
-<a
-  className="p-flink"
-  href="/business/puerto-rico-electricity-bill-increase-luma-93-million-fuel-costs-november-2026"
-  title="Puerto Rico Faces Potential Electricity Bill Increase as LUMA Reports $93 Million in Additional Fuel Costs"
->
-  <img
-    loading="lazy"
-    decoding="async"
-    width="1536"
-    height="1024"
-    src="/img/illustrations/puerto-rico-luma-93-million-fuel-costs-november-2026.webp"
-    className="featured-img wp-post-image"
-    alt="Editorial illustration showing Puerto Rico's electricity infrastructure, transmission towers, a power station and an electricity bill with a rising cost chart."
-  />
-</a>
-
-                                      </div>
-                                      <div className="overlay-wrap">
-                                        <div className="overlay-inner p-content light-scheme">
-                                          <h4 className="entry-title">
-                                           
-<a
-  className="p-url"
-  href="/business/puerto-rico-electricity-bill-increase-luma-93-million-fuel-costs-november-2026"
-  rel="bookmark"
->
-  {" "}Puerto Rico Faces Potential Electricity Bill Increase as LUMA Reports $93 Million in Additional Fuel Costs{" "}
-</a>
-
-                                          </h4>
-                                          <div className="p-meta has-bookmark">
-                                            <div className="meta-inner is-meta">
-                                              <a className="meta-el meta-avatar tablet-hide mobile-hide" href="/author/jeremy-sodergren" rel="nofollow" aria-label="Visit posts by Jeremy Sodergren"><img loading="lazy" decoding="async" width="150" height="150" src="/img/illustrations/jeremy-sodergren-author.webp" className="photo avatar" alt="" /></a>
-                                              <div className="meta-el meta-author">
-                                                <a href="/author/jeremy-sodergren">
-                                                  Jeremy Sodergren
-                                                </a>
-                                              </div>
-                                              <div className="meta-el meta-date">
-                                               
-<time className="date published" dateTime="2026-11-25T09:00:00+00:00">
-  Nov 25, 26
-</time>
-
-                                              </div>
-                                            </div>
-                                            <span className="rb-bookmark bookmark-trigger" data-pid="1143">
-                                              <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                            </span>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div className="p-wrap p-overlay p-overlay-2" data-pid="1149">
-                                    <div className="overlay-holder">
-                                      <div className="p-featured">
-                                        <a className="p-flink" href="/world/cuba-speedboat-shooting-victims-illegal-entry-claim" title={"Cuba claims that the four people murdered in the speedboat shooting were trying to enter the nation illegally."}>
-                                          <img loading="lazy" decoding="async" width="615" height="410" src="/img/illustrations/cuba-speedboat-shooting-victims-illegal-entry-claim.webp" className="featured-img wp-post-image" alt="" />
-                                        </a>
-                                      </div>
-                                      <div className="overlay-wrap">
-                                        <div className="overlay-inner p-content light-scheme">
-                                          <h4 className="entry-title">
-                                            <a className="p-url" href="/world/cuba-speedboat-shooting-victims-illegal-entry-claim" rel="bookmark">
-                                              {" "}Cuba claims that the four people murdered in the speedboat shooting were trying to enter the nation illegally.{" "}
-                                            </a>
-                                          </h4>
-                                          <div className="p-meta has-bookmark">
-                                            <div className="meta-inner is-meta">
-                                              <div className="meta-el meta-date">
-                                                <time className="date published" dateTime="2021-08-11T10:20:12+00:00">
-                                                  June 04, 26
-                                                </time>
-                                              </div>
-                                            </div>
-                                            <span className="rb-bookmark bookmark-trigger" data-pid="1149">
-                                              <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                            </span>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div className="p-wrap p-overlay p-overlay-2" data-pid="84">
-                                    <div className="overlay-holder">
-                                      <div className="p-featured">
-                                        <a className="p-flink" href="/politics/blanche-terminates-fund-for-trump-allies-after-gop-senators-threaten-to-block-attorney-general-bid" title={"After GOP senators threaten to thwart Trump's bid for attorney general, Blanche closes the fund for his supporters."}>
-                                          <img loading="lazy" decoding="async" width="615" height="410" src="/img/illustrations/blanche-terminates-fund-for-trump-allies-after-gop-senators-threaten-to-block-attorney-general-bid.webp" className="featured-img wp-post-image" alt="" />
-                                        </a>
-                                      </div>
-                                      <div className="overlay-wrap">
-                                        <div className="overlay-inner p-content light-scheme">
-                                          <h4 className="entry-title">
-                                            <a className="p-url" href="/politics/blanche-terminates-fund-for-trump-allies-after-gop-senators-threaten-to-block-attorney-general-bid" rel="bookmark">
-                                              {" "}After GOP senators threaten to thwart Trump's bid for attorney general, Blanche closes the fund for his supporters.{" "}
-                                            </a>
-                                          </h4>
-                                          <div className="p-meta has-bookmark">
-                                            <div className="meta-inner is-meta">
-                                              <div className="meta-el meta-date">
-                                                <time className="date published" dateTime="2021-08-28T01:30:46+00:00">
-                                                  August 03, 26
-                                                </time>
-                                              </div>
-                                            </div>
-                                            <span className="rb-bookmark bookmark-trigger" data-pid="84">
-                                              <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                            </span>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </section>
-                </div>
-              </div>
-            </div>
-          </section>
-          <section className="elementor-section elementor-top-section elementor-element elementor-element-4d53451 elementor-section-boxed elementor-section-height-default elementor-section-height-default elementor-invisible" data-id="4d53451" data-element_type="section" data-settings={"{\"animation\":\"fadeIn\"}"}>
-            <div className="elementor-container elementor-column-gap-custom">
-              <div className="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-197935e" data-id="197935e" data-element_type="column">
-                <div className="elementor-widget-wrap elementor-element-populated">
-                  <div className="elementor-element elementor-element-5274a4a elementor-widget elementor-widget-journopulse-heading" data-id="5274a4a" data-element_type="widget" data-widget_type="journopulse-heading.default">
-                    <div className="elementor-widget-container">
-                      <div id="uid_5274a4a" className="block-h heading-layout-10">
-                        <div className="heading-inner">
-                          <h3 className="heading-title">
-                            <a className="h-link" href="/us">
-                              U.S. News
-                            </a>
-                          </h3>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="elementor-element elementor-element-2aa38cf elementor-widget elementor-widget-journopulse-list-1" data-id="2aa38cf" data-element_type="widget" data-widget_type="journopulse-list-1.default">
-                    <div className="elementor-widget-container">
-                      <div id="uid_2aa38cf" className="block-wrap block-big block-list block-list-1 rb-columns rb-col-2 rb-tcol-1 rb-mcol-1 is-gap-custom col-border is-border-dark-dot bottom-border is-b-border-dark-dot no-last-bb ecat-bg-4 ecat-size-big is-feat-left meta-s-default">
-                        <div className="block-inner">
-                          <div className="p-wrap p-list p-list-1" data-pid="113">
-                            <div className="list-holder">
-                              <div className="list-feat-holder">
-                                <div className="feat-holder">
-                                  <div className="p-featured">
-                                    <a className="p-flink" href="/business/uae-exits-opec-impact-global-oil-prices" title={"The alliance that affects oil prices globally is upended by the UAE's exit from OPEC.."}>
-                                      <img loading="lazy" decoding="async" width="420" height="280" src="/img/illustrations/uae-exits-opec-impact-global-oil-prices.webp" className="featured-img wp-post-image" alt="" />
-                                    </a>
-                                  </div>
-                                  <div className="p-categories light-scheme p-top">
-                                    <a className="p-category category-id-6" href="/banking-regulation" rel="category">Banking & Regulation
-                                    </a>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="p-content">
-                                <h4 className="entry-title">
-                                  <a className="p-url" href="/business/uae-exits-opec-impact-global-oil-prices" rel="bookmark">{"The alliance that affects oil prices globally is upended by the UAE's exit from OPEC.."}</a>
-                                </h4>
-                                <p className="entry-summary">
-                                  {"The UAE’s exit from OPEC marks a major shift in the global oil alliance, raising questions about future production policies and the stability of oil prices worldwide."}
-                                </p>
-                                <div className="p-meta has-bookmark">
-                                  <div className="meta-inner is-meta">
-                                    <div className="meta-el meta-date">
-                                      <time className="date published" dateTime="2026-03-19T14:03:00+00:00">Mar 19, 26</time>
-                                    </div>
-                                  </div>
-                                  <span className="rb-bookmark bookmark-trigger" data-pid="113">
-                                    <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                  </span>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-list p-list-1" data-pid="1021">
-                            <div className="list-holder">
-                              <div className="list-feat-holder">
-                                <div className="feat-holder">
-                                  <div className="p-featured">
-                                    <a className="p-flink" href="/sports/cristiano-ronaldo-spanish-club-investment" title={"Cristiano Ronaldo purchases stock in a second-tier Spanish team controlled by Saudi Arabia."}>
-                                      <img loading="lazy" decoding="async" width="420" height="280" src="/img/illustrations/cristiano-ronaldo-spanish-club-investment.webp" className="featured-img wp-post-image" alt="" />
-                                    </a>
-                                  </div>
-                                  <div className="p-categories light-scheme p-top">
-                                    <a className="p-category category-id-6" href="/sports" rel="category">Sports
-                                    </a>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="p-content">
-                                <h4 className="entry-title is-p-protected">
-                                  <a className="p-url" href="/sports/cristiano-ronaldo-spanish-club-investment" rel="bookmark">
-                                    {" "}Cristiano Ronaldo purchases stock in a second-tier Spanish team controlled by Saudi Arabia.{" "}
-                                  </a>
-                                </h4>
-                                <p className="entry-summary">
-                                  Cristiano Ronaldo has purchased stock in a second-tier football club in Spain that is controlled by investors from Saudi Arabia, expanding his involvement in football ownership.…{" "}
-                                </p>
-                                <div className="p-meta has-bookmark">
-                                  <div className="meta-inner is-meta">
-                                    <div className="meta-el meta-date">
-                                      <time className="date published" dateTime="2021-08-27T09:41:45+00:00">
-                                        Feb 26, 26
-                                      </time>
-                                    </div>
-                                  </div>
-                                  <span className="rb-bookmark bookmark-trigger" data-pid="1021">
-                                    <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                  </span>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-list p-list-1" data-pid="1004">
-                            <div className="list-holder">
-                              <div className="list-feat-holder">
-                                <div className="feat-holder">
-                                  <div className="p-featured">
-                                    <a className="p-flink" href="/puertorico/puertorico-governor-signs-fetus-human-being-law" title={"Puerto Rico governor signs law to recognize fetus as human being as critics warn of consequences."}>
-                                      <img loading="lazy" decoding="async" width="420" height="280" src="/img/illustrations/puerto-rico-governor-signs-fetus-human-being-law.webp" className="featured-img wp-post-image" alt="" />
-                                    </a>
-                                  </div>
-                                  <div className="p-categories light-scheme p-top">
-                                    <a className="p-category category-id-6" href="/puertorico" rel="category">Puerto Rico
-                                    </a>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="p-content">
-                                <h4 className="entry-title">
-                                  <a className="p-url" href="/puertorico/puertorico-governor-signs-fetus-human-being-law" rel="bookmark">{"Puerto Rico governor signs law to recognize fetus as human being as critics warn of consequences."}</a>
-                                </h4>
-                                <p className="entry-summary">
-                                  {"Jenniffer González-Colón signed a new law recognizing a fetus as a human being under Puerto Rico’s criminal code, a move supporters say strengthens protections for…"}
-                                </p>
-                                <div className="p-meta has-bookmark">
-                                  <div className="meta-inner is-meta">
-                                    <div className="meta-el meta-date">
-                                      <time className="date published" dateTime="2026-03-09T14:03:00+00:00">Mar 09, 26</time>
-                                    </div>
-                                  </div>
-                                  <span className="rb-bookmark bookmark-trigger" data-pid="1004">
-                                    <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                  </span>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-list p-list-1" data-pid="1023">
-                            <div className="list-holder">
-                              <div className="list-feat-holder">
-                                <div className="feat-holder">
-                                  <div className="p-featured">
-                                    <a className="p-flink" href="/business/bancredito-bsa-fine-2023" title={"In September 2023, the U.S. Financial Crimes Enforcement Network (FinCEN) fined Bancrédito International Bank and Trust Corp., a Puerto Rico–based bank, $15 million for serious violations of the Bank Secrecy Act (BSA)."}>
-                                      <img loading="lazy" decoding="async" width="420" height="280" src="/img/illustrations/bancredito-bsa-fine-2023.webp" className="featured-img wp-post-image" alt="" />
-                                    </a>
-                                  </div>
-                                  <div className="p-categories light-scheme p-top">
-                                    <a className="p-category category-id-6" href="/banking-regulation" rel="category">Banking & Regulation
-                                    </a>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="p-content">
-                                <h4 className="entry-title">
-                                  <a className="p-url" href="/business/bancredito-bsa-fine-2023" rel="bookmark">{"In September 2023, the U.S. Financial Crimes Enforcement Network (FinCEN) fined Bancrédito International Bank and Trust Corp., a Puerto Rico–based bank, $15 million for serious violations of the Bank Secrecy Act (BSA)."}</a>
-                                </h4>
-                                <p className="entry-summary">
-                                  {"Bancrédito failed to timely file suspicious activity reports between October 2015 and May 2022, and inadequately monitored transactions involving entities in Venezuela."}
-                                </p>
-                                <div className="p-meta has-bookmark">
-                                  <div className="meta-inner is-meta">
-                                    <div className="meta-el meta-date">
-                                      <time className="date published" dateTime="2026-03-04T14:03:00+00:00">Mar 04, 26</time>
-                                    </div>
-                                  </div>
-                                  <span className="rb-bookmark bookmark-trigger" data-pid="1023">
-                                    <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                  </span>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-list p-list-1" data-pid="1019">
-                            <div className="list-holder">
-                              <div className="list-feat-holder">
-                                <div className="feat-holder">
-                                  <div className="p-featured">
-                                    <a className="p-flink" href="/puertorico/following-a-plea-agreement-trump-will-pardon-former-puertorico-governor-wanda-vazquez" title={"Following a plea agreement, Trump will pardon former Puerto Rico Governor Wanda Vazquez."}>
-                                      <img loading="lazy" decoding="async" width="420" height="280" src="/img/illustrations/following-a-plea-agreement-trump-will-pardon-former-puerto-rico-governor-wanda-vazquez.webp" className="featured-img wp-post-image" alt="" />
-                                    </a>
-                                  </div>
-                                  <div className="p-categories light-scheme p-top">
-                                    <a className="p-category category-id-6" href="/puertorico" rel="category">Puerto Rico
-                                    </a>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="p-content">
-                                <h4 className="entry-title">
-                                  <a className="p-url" href="/puertorico/following-a-plea-agreement-trump-will-pardon-former-puertorico-governor-wanda-vazquez" rel="bookmark">{"Following a plea agreement, Trump will pardon former Puerto Rico Governor Wanda Vazquez."}</a>
-                                </h4>
-                                <p className="entry-summary">
-                                  {"U.S. President Donald Trump announced plans to pardon former Wanda Vázquez Garced, who served as governor of Puerto Rico from 2019 to 2021. She had pleaded guilty to a…"}
-                                </p>
-                                <div className="p-meta has-bookmark">
-                                  <div className="meta-inner is-meta">
-                                    <div className="meta-el meta-date">
-                                      <time className="date published" dateTime="2026-03-04T14:03:00+00:00">Mar 04, 26</time>
-                                    </div>
-                                  </div>
-                                  <span className="rb-bookmark bookmark-trigger" data-pid="1019">
-                                    <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                  </span>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="p-wrap p-list p-list-1" data-pid="1017">
-                            <div className="list-holder">
-                              <div className="list-feat-holder">
-                                <div className="feat-holder">
-                                  <div className="p-featured">
-                                    <a className="p-flink" href="/puertorico/irans-ambassador-alleges-strikes-targeted-natanz-nuclear-facility" title={"Iran’s ambassador alleges strikes targeted Natanz nuclear facility."}>
-                                      <img loading="lazy" decoding="async" width="420" height="280" src="/img/illustrations/irans-ambassador-alleges-strikes-targeted-natanz-nuclear-facility.webp" className="featured-img wp-post-image" alt="" />
-                                    </a>
-                                  </div>
-                                  <div className="p-categories light-scheme p-top">
-                                    <a className="p-category category-id-6" href="/puertorico" rel="category">Puerto Rico
-                                    </a>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="p-content">
-                                <h4 className="entry-title">
-                                  <a className="p-url" href="/puertorico/irans-ambassador-alleges-strikes-targeted-natanz-nuclear-facility" rel="bookmark">{"Iran’s ambassador alleges strikes targeted Natanz nuclear facility."}</a>
-                                </h4>
-                                <p className="entry-summary">
-                                  {"Iran’s ambassador to the International Atomic Energy Agency (IAEA), Reza Najafi, alleged that U.S. and Israeli airstrikes targeted Iran’s Natanz uranium-enrichment…"}
-                                </p>
-                                <div className="p-meta has-bookmark">
-                                  <div className="meta-inner is-meta">
-                                    <div className="meta-el meta-date">
-                                      <time className="date published" dateTime="2026-03-04T14:03:00+00:00">Mar 04, 26</time>
-                                    </div>
-                                  </div>
-                                  <span className="rb-bookmark bookmark-trigger" data-pid="1017">
-                                    <img width="50" height="50" src="/img/icons/bookmark.svg" alt="bookmark-ribbon--v1" />
-                                  </span>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
+const OverlayCard = ({ a }) => (
+  <div className="p-wrap p-overlay p-overlay-2">
+    <div className="overlay-holder">
+      <div className="p-featured">
+        <a className="p-flink" href={a.route}>
+          <img loading="lazy" decoding="async" width={615} height={410} src={imgSrc(a)} className="featured-img wp-post-image" alt={imgAlt(a)} />
+        </a>
+      </div>
+      <div className="overlay-wrap">
+        <div className="overlay-inner p-content light-scheme">
+          <Title a={a} size="h4" />
+          <Meta a={a} />
         </div>
-      </main>
-    </>
+      </div>
+    </div>
+  </div>
+);
+
+// ---- generic wrappers ----
+function Widget({ id, type, children }) {
+  return (
+    <div className={`elementor-element elementor-element-${id} elementor-widget elementor-widget-journopulse-${type}`} data-id={id} data-element_type="widget" data-widget_type={`journopulse-${type}.default`}>
+      <div className="elementor-widget-container">{children}</div>
+    </div>
+  );
+}
+
+function Heading({ id, cat, label, layout = "7", tagline, light = false }) {
+  return (
+    <Widget id={id} type="heading">
+      <div className={`block-h heading-layout-${layout}${light ? " light-scheme" : ""}`}>
+        <div className="heading-inner">
+          <h2 className="heading-title">
+            <a className="h-link" href={`/${cat}`}>{label}</a>
+          </h2>
+          {tagline ? (
+            <div className="heading-tagline h6">
+              <span className="heading-tagline-label">{tagline}</span>
+            </div>
+          ) : null}
+        </div>
+      </div>
+    </Widget>
+  );
+}
+
+function Block({ id, type, cls, items, Card }) {
+  if (!items.length) return null;
+  return (
+    <Widget id={id} type={type}>
+      <div className={`block-wrap ${cls}`}>
+        <div className="block-inner">
+          {items.map((a) => <Card key={a.route} a={a} />)}
+        </div>
+      </div>
+    </Widget>
+  );
+}
+
+const Section = ({ id, cls = "elementor-section-boxed", gap = "custom", children }) => (
+  <section className={`elementor-section elementor-top-section elementor-element elementor-element-${id} ${cls} elementor-section-height-default elementor-section-height-default`} data-id={id} data-element_type="section">
+    <div className={`elementor-container elementor-column-gap-${gap}`}>{children}</div>
+  </section>
+);
+
+const Column = ({ id, col = 100, inner = false, cls = "", children }) => (
+  <div className={`elementor-column elementor-col-${col} elementor-${inner ? "inner" : "top"}-column elementor-element elementor-element-${id} ${cls}`.trim()} data-id={id} data-element_type="column">
+    <div className="elementor-widget-wrap elementor-element-populated">{children}</div>
+  </div>
+);
+
+// ---- the five original layouts + one generic one ----
+function TriRow({ left, center, right }) {
+  return (
+    <Section id="3ee1e91">
+      {left && (
+        <Column id="ebbdac4" col={25} cls="rb-sticky">
+          <Heading id="449e71a" cat={left.key} label={left.label} />
+          <Block id="af97078" type="grid-1" cls="block-grid block-grid-1 rb-columns rb-col-1 is-gap-20 ecat-bg-4 meta-s-default" items={left.items.slice(0, 1)} Card={BigGridCard} />
+          <Block id="2511861" type="list-small-2" cls="block-small block-list block-list-small-2 rb-columns rb-col-1 rb-tcol-2 rb-mcol-1 is-gap-custom p-middle ecat-text is-feat-left meta-s-default" items={left.items.slice(1, 6)} Card={SmallRow} />
+        </Column>
+      )}
+      {center && (
+        <Column id="9b599a9" col={50}>
+          <Heading id="c43914c" cat={center.key} label={center.label} layout="10" />
+          <Block id="9765932" type="classic-1" cls="block-big block-classic block-classic-1 rb-columns rb-col-1 rb-tcol-1 rb-mcol-1 bottom-border is-b-border-dark-dot no-last-bb ecat-bg-4 ecat-size-big meta-s-default" items={center.items.slice(0, 1)} Card={ClassicCard} />
+          <Block id="7950d62" type="list-small-2" cls="block-small block-list block-list-small-2 rb-columns rb-col-1 rb-tcol-1 rb-mcol-1 is-gap-custom p-middle ecat-bg-4 is-feat-left meta-s-default" items={center.items.slice(1, 7)} Card={SmallRow} />
+        </Column>
+      )}
+      {right && (
+        <Column id="4042e46" col={25} cls="rb-sticky">
+          <Heading id="d6ccfc2" cat={right.key} label={right.label} layout="11" tagline="LATEST" />
+          <Block id="4bdbe57" type="list-small-1" cls="block-small block-list block-list-small-1 rb-columns rb-col-1 rb-tcol-1 rb-mcol-1 is-gap-custom bottom-border is-b-border-dark-dot no-last-bb meta-s-default" items={right.items.slice(0, 5)} Card={TextRow} />
+        </Column>
+      )}
+    </Section>
+  );
+}
+
+const GridSection = ({ s }) => (
+  <Section id="7c0fb9d">
+    <Column id="6ec2738">
+      <Heading id="c1507ae" cat={s.key} label={s.label} />
+      <Block id="3da6648" type="grid-1" cls="block-grid block-grid-1 rb-columns rb-col-6 rb-tcol-3 rb-mcol-2 is-gap-custom meta-s-default" items={s.items.slice(0, 6)} Card={GridCard} />
+    </Column>
+  </Section>
+);
+
+const LeadPlusGrid = ({ s }) => (
+  <Section id="b62148f" gap="no">
+    <Column id="02fb10a">
+      <Heading id="dbdb4c6" cat={s.key} label={s.label} />
+      <section className="elementor-section elementor-inner-section elementor-element elementor-element-ae82b1c elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="ae82b1c" data-element_type="section">
+        <div className="elementor-container elementor-column-gap-custom">
+          <Column id="7f9f42f" col={66} inner>
+            <Block id="995b862" type="list-1" cls="block-big block-list block-list-1 rb-columns rb-col-1 rb-tcol-1 rb-mcol-1 bottom-border is-b-border-dark-dot no-last-bb ecat-bg-4 ecat-size-big is-feat-left meta-s-default" items={s.items.slice(0, 1)} Card={ListRow} />
+          </Column>
+        </div>
+      </section>
+      {s.items.length > 1 && (
+        <section className="elementor-section elementor-inner-section elementor-element elementor-element-9706385 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="9706385" data-element_type="section">
+          <div className="elementor-container elementor-column-gap-custom">
+            <Column id="ba63e26" inner>
+              <Block id="8186b24" type="grid-1" cls="block-grid block-grid-1 rb-columns rb-col-6 rb-tcol-3 rb-mcol-2 is-gap-custom meta-s-default" items={s.items.slice(1, 7)} Card={GridCard} />
+            </Column>
+          </div>
+        </section>
+      )}
+    </Column>
+  </Section>
+);
+
+const OverlaySection = ({ s }) => (
+  <Section id="57cc47c" gap="no">
+    <Column id="606900d">
+      <section className="elementor-section elementor-inner-section elementor-element elementor-element-bcfb997 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="bcfb997" data-element_type="section">
+        <div className="elementor-container elementor-column-gap-no">
+          <Column id="aa11325" inner>
+            <Heading id="c2ecc34" cat={s.key} label={s.label} layout="c11" light tagline="LATEST" />
+            <Block id="f9d9d48" type="overlay-2" cls="block-overlay block-overlay-2 p-bg-overlay rb-columns rb-col-4 rb-tcol-2 is-gap-5 p-center p-middle meta-s-default" items={s.items.slice(0, 4)} Card={OverlayCard} />
+          </Column>
+        </div>
+      </section>
+    </Column>
+  </Section>
+);
+
+const ListSection = ({ s }) => (
+  <Section id="4d53451">
+    <Column id="197935e">
+      <Heading id="5274a4a" cat={s.key} label={s.label} layout="10" />
+      <Block id="2aa38cf" type="list-1" cls="block-big block-list block-list-1 rb-columns rb-col-2 rb-tcol-1 rb-mcol-1 is-gap-custom col-border is-border-dark-dot bottom-border is-b-border-dark-dot no-last-bb ecat-bg-4 ecat-size-big is-feat-left meta-s-default" items={s.items.slice(0, 6)} Card={ListRow} />
+    </Column>
+  </Section>
+);
+
+// Extra categories beyond the five designed slots: same grid design, styled by the generic .jp-cat-sec rules.
+const ExtraSection = ({ s, n }) => (
+  <section className="elementor-section elementor-top-section elementor-element jp-cat-sec elementor-section-boxed elementor-section-height-default" data-element_type="section">
+    <div className="elementor-container elementor-column-gap-custom">
+      <div className="elementor-column elementor-col-100 elementor-top-column elementor-element" data-element_type="column">
+        <div className="elementor-widget-wrap elementor-element-populated">
+          <Heading id={`jpx-h-${n}`} cat={s.key} label={s.label} />
+          <Block id={`jpx-g-${n}`} type="grid-1" cls="block-grid block-grid-1 rb-columns rb-col-6 rb-tcol-3 rb-mcol-2 is-gap-custom meta-s-default" items={s.items.slice(0, 6)} Card={GridCard} />
+        </div>
+      </div>
+    </div>
+  </section>
+);
+
+export default function HomeMain() {
+  const [a, b, c, ...rest] = sections;
+  const [grid, lead, overlay, list, ...extra] = rest;
+  return (
+    <div data-elementor-type="wp-page" data-elementor-id="1840" className="elementor elementor-1840">
+      {a && <TriRow left={a} center={b} right={c} />}
+      {grid && <GridSection s={grid} />}
+      {lead && <LeadPlusGrid s={lead} />}
+      {overlay && <OverlaySection s={overlay} />}
+      {list && <ListSection s={list} />}
+      {extra.map((s, i) => <ExtraSection key={s.key} s={s} n={i + 1} />)}
+    </div>
   );
 }

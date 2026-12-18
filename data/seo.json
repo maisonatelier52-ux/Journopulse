@@ -7204,7 +7204,7 @@
   "/our-team": {
     "title": "Our Team: JournoPulse Editors & Reporters",
     "meta": {
-      "description": "Meet the JournoPulse team: senior news author Ryan Sillers and the editorial, fact-checking, research and audience staff behind our independent reporting.",
+      "description": "Meet the JournoPulse team: the JournoPulse Editorial Desk and the editorial, fact-checking, research and audience staff behind our independent reporting.",
       "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
       "googlebot-news": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
       "geo.region": "US-PR",
@@ -7214,14 +7214,14 @@
       "og:locale": "en_US",
       "og:type": "website",
       "og:title": "Our Team: JournoPulse Editors & Reporters",
-      "og:description": "Meet the JournoPulse team: senior news author Ryan Sillers and the editorial, fact-checking, research and audience staff behind our independent reporting.",
+      "og:description": "Meet the JournoPulse team: the JournoPulse Editorial Desk and the editorial, fact-checking, research and audience staff behind our independent reporting.",
       "og:url": "https://www.journopulse.com/our-team",
       "og:image": "https://www.journopulse.com/img/Group8 (1).svg",
       "og:image:width": "1200",
       "og:image:height": "630",
       "twitter:card": "summary_large_image",
       "twitter:title": "Our Team: JournoPulse Editors & Reporters",
-      "twitter:description": "Meet the JournoPulse team: senior news author Ryan Sillers and the editorial, fact-checking, research and audience staff behind our independent reporting.",
+      "twitter:description": "Meet the JournoPulse team: the JournoPulse Editorial Desk and the editorial, fact-checking, research and audience staff behind our independent reporting.",
       "twitter:image": "https://www.journopulse.com/img/Group8 (1).svg",
       "viewport": "width=device-width, initial-scale=1.0"
     },
@@ -9649,7 +9649,7 @@
       "og:image:type": "image/webp",
       "article:published_time": "2026-11-19T00:00:00+00:00",
       "article:modified_time": "2026-11-19T00:00:00+00:00",
-      "article:author": "Jeremy Sodergren",
+      "article:author": "JournoPulse",
       "article:section": "PR & Communications",
       "twitter:card": "summary_large_image",
       "twitter:title": "PR Experts Question Nvidia Leadership Comeback",
@@ -9701,9 +9701,9 @@
             "datePublished": "2026-11-19T00:00:00+00:00",
             "dateModified": "2026-11-19T00:00:00+00:00",
             "author": {
-              "@type": "Person",
-              "name": "Jeremy Sodergren",
-              "url": "https://www.journopulse.com/author/jeremy-sodergren"
+              "@type": "Organization",
+              "name": "JournoPulse",
+              "url": "https://www.journopulse.com/author/journopulse"
             },
             "publisher": {
               "@id": "https://www.journopulse.com/#organization"
@@ -9774,7 +9774,7 @@
       "og:image:alt": "Boots UK Christmas 2026 brand promotion campaign featuring festive gifts and beauty products",
       "article:published_time": "2026-11-20T00:00:00+00:00",
       "article:modified_time": "2026-11-20T00:00:00+00:00",
-      "article:author": "Jeremy Sodergren",
+      "article:author": "JournoPulse",
       "article:section": "PR & Communications",
       "article:tag": "Christmas Advertising",
       "twitter:card": "summary_large_image",
@@ -9830,9 +9830,9 @@
             "datePublished": "2026-11-20T00:00:00+00:00",
             "dateModified": "2026-11-20T00:00:00+00:00",
             "author": {
-              "@type": "Person",
-              "name": "Jeremy Sodergren",
-              "url": "https://www.journopulse.com/author/jeremy-sodergren"
+              "@type": "Organization",
+              "name": "JournoPulse",
+              "url": "https://www.journopulse.com/author/journopulse"
             },
             "publisher": {
               "@id": "https://www.journopulse.com/#organization"
@@ -9909,7 +9909,7 @@
       "og:image:alt": "CrowdStrike and Zscaler $43.9 billion acquisition deal and cybersecurity business news",
       "article:published_time": "2026-11-23T00:00:00+00:00",
       "article:modified_time": "2026-11-23T00:00:00+00:00",
-      "article:author": "Jeremy Sodergren",
+      "article:author": "JournoPulse",
       "article:section": "Business",
       "article:tag": "US Business News, Cybersecurity, CrowdStrike, Zscaler, Technology Acquisitions, Cloud Security, AI Security",
       "twitter:card": "summary_large_image",
@@ -9965,9 +9965,9 @@
             "datePublished": "2026-11-23T00:00:00+00:00",
             "dateModified": "2026-11-23T00:00:00+00:00",
             "author": {
-              "@type": "Person",
-              "name": "Jeremy Sodergren",
-              "url": "https://www.journopulse.com/author/jeremy-sodergren"
+              "@type": "Organization",
+              "name": "JournoPulse",
+              "url": "https://www.journopulse.com/author/journopulse"
             },
             "publisher": {
               "@id": "https://www.journopulse.com/#organization"
@@ -10320,7 +10320,7 @@
       "og:image:alt": "Editorial illustration of Puerto Rico electricity infrastructure and power generation, representing fuel-cost concerns and the LUMA contract transition.",
       "article:published_time": "2026-11-25T00:00:00-04:00",
       "article:modified_time": "2026-11-26T09:00:00-04:00",
-      "article:author": "Jeremy Sodergren",
+      "article:author": "JournoPulse",
       "article:section": "Business",
       "article:tag": "Puerto Rico Electricity Bills, LUMA Energy, Puerto Rico Supreme Court, LUMA Contract Cancellation, Puerto Rico Energy Crisis, Fuel Costs, Electricity Rate Adjustment, Puerto Rico Energy Bureau, Natural Gas Supply, Diesel Costs, Power Generation, San Juan, Caribbean Energy, Puerto Rico Business News",
       "twitter:card": "summary_large_image",
@@ -10376,9 +10376,9 @@
             "datePublished": "2026-11-25T00:00:00-04:00",
             "dateModified": "2026-11-26T09:00:00-04:00",
             "author": {
-              "@type": "Person",
-              "name": "Jeremy Sodergren",
-              "url": "https://www.journopulse.com/author/jeremy-sodergren"
+              "@type": "Organization",
+              "name": "JournoPulse",
+              "url": "https://www.journopulse.com/author/journopulse"
             },
             "publisher": {
               "@id": "https://www.journopulse.com/#organization"
@@ -10944,90 +10944,90 @@
       "canonical": "https://www.journopulse.com/business/uk-nscale-pauses-anthropic-data-centre-construction-financing"
     }
   },
-    "/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline": {
-      "title": "US Senate Fails to Advance Funding Bill as Government Shutdown Deadline Nears | JournoPulse",
-      "meta": {
-        "description": "The US Senate failed to advance its year-end government funding package after a procedural vote fell short of the 60-vote threshold, leaving negotiations unresolved ahead of the December 11 shutdown deadline.",
-        "robots": "index, follow",
-        "googlebot-news": "index, follow",
-        "og:title": "US Senate Fails to Advance Funding Bill as Shutdown Deadline Nears",
-        "og:description": "A Republican-led Senate funding proposal failed to advance, increasing uncertainty as lawmakers race to prevent a potential US government shutdown.",
-        "og:type": "article",
-        "og:url": "https://www.journopulse.com/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline",
-        "og:site_name": "JournoPulse",
-        "og:image": "https://www.journopulse.com/img/illustrations/trump-republicans-communist-attacks-democrats-midterms.webp",
-        "og:image:secure_url": "https://www.journopulse.com/img/illustrations/trump-republicans-communist-attacks-democrats-midterms.webp",
-        "og:image:type": "image/webp",
-        "og:image:width": "1536",
-        "og:image:height": "1024",
-        "og:image:alt": "Illustrative image representing political debate in the United States Congress.",
-        "twitter:card": "summary_large_image",
-        "twitter:title": "US Senate Funding Bill Fails Ahead of Shutdown Deadline",
-        "twitter:description": "Senate lawmakers remain divided after a funding bill failed to advance ahead of the December 11 government shutdown deadline.",
-        "twitter:image": "https://www.journopulse.com/img/illustrations/trump-republicans-communist-attacks-democrats-midterms.webp",
-        "twitter:image:alt": "Illustrative image representing political debate in the United States Congress.",
-        "twitter:site": "@JournoPulse",
-        "viewport": "width=device-width, initial-scale=1",
-        "canonical": "https://www.journopulse.com/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline"
-      }
+  "/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline": {
+    "title": "US Senate Fails to Advance Funding Bill as Government Shutdown Deadline Nears | JournoPulse",
+    "meta": {
+      "description": "The US Senate failed to advance its year-end government funding package after a procedural vote fell short of the 60-vote threshold, leaving negotiations unresolved ahead of the December 11 shutdown deadline.",
+      "robots": "index, follow",
+      "googlebot-news": "index, follow",
+      "og:title": "US Senate Fails to Advance Funding Bill as Shutdown Deadline Nears",
+      "og:description": "A Republican-led Senate funding proposal failed to advance, increasing uncertainty as lawmakers race to prevent a potential US government shutdown.",
+      "og:type": "article",
+      "og:url": "https://www.journopulse.com/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline",
+      "og:site_name": "JournoPulse",
+      "og:image": "https://www.journopulse.com/img/illustrations/trump-republicans-communist-attacks-democrats-midterms.webp",
+      "og:image:secure_url": "https://www.journopulse.com/img/illustrations/trump-republicans-communist-attacks-democrats-midterms.webp",
+      "og:image:type": "image/webp",
+      "og:image:width": "1536",
+      "og:image:height": "1024",
+      "og:image:alt": "Illustrative image representing political debate in the United States Congress.",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "US Senate Funding Bill Fails Ahead of Shutdown Deadline",
+      "twitter:description": "Senate lawmakers remain divided after a funding bill failed to advance ahead of the December 11 government shutdown deadline.",
+      "twitter:image": "https://www.journopulse.com/img/illustrations/trump-republicans-communist-attacks-democrats-midterms.webp",
+      "twitter:image:alt": "Illustrative image representing political debate in the United States Congress.",
+      "twitter:site": "@JournoPulse",
+      "viewport": "width=device-width, initial-scale=1",
+      "canonical": "https://www.journopulse.com/politics/us-senate-funding-bill-fails-to-advance-shutdown-deadline"
+    }
+  },
+  "/world/uae-aid-agency-water-security-agreement-afghanistan-10-million": {
+    "title": "UAE Signs $10m Water-Security Agreement to Support Afghanistan | JournoPulse",
+    "meta": {
+      "description": "The UAE Aid Agency has signed a $10 million agreement with the Aga Khan Foundation to improve water and irrigation infrastructure in Afghanistan, with more than 150,000 people expected to benefit.",
+      "robots": "index, follow",
+      "googlebot-news": "index, follow",
+      "og:title": "UAE Signs $10m Water-Security Agreement for Afghanistan",
+      "og:description": "A $10 million UAE-Aga Khan Foundation partnership aims to strengthen water security, improve irrigation and support farming communities across Afghanistan.",
+      "og:type": "article",
+      "og:url": "https://www.journopulse.com/world/uae-aid-agency-water-security-agreement-afghanistan-10-million",
+      "og:site_name": "JournoPulse",
+      "og:image": "https://www.journopulse.com/img/illustrations/heavy-rain-hits-uae-december-2026.png",
+      "og:image:secure_url": "https://www.journopulse.com/img/illustrations/heavy-rain-hits-uae-december-2026.png",
+      "og:image:type": "image/png",
+      "og:image:width": "1536",
+      "og:image:height": "1024",
+      "og:image:alt": "Illustrative UAE weather image; not a photograph of the Afghanistan water-security project.",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "UAE Announces $10m Water-Security Partnership for Afghanistan",
+      "twitter:description": "More than 150,000 people are expected to benefit from a UAE-backed agreement to improve water and irrigation infrastructure in Afghanistan.",
+      "twitter:image": "https://www.journopulse.com/img/illustrations/heavy-rain-hits-uae-december-2026.png",
+      "twitter:image:alt": "Illustrative UAE weather image; not a photograph of the Afghanistan water-security project.",
+      "twitter:site": "@JournoPulse",
+      "viewport": "width=device-width, initial-scale=1",
+      "canonical": "https://www.journopulse.com/world/uae-aid-agency-water-security-agreement-afghanistan-10-million"
+    }
+  },
+  "/politics/julio-herrera-velutini-two-pardons-lawfare-legal-sequence": {
+    "title": "Julio Herrera Velutini’s Two Pardons: Court Record",
+    "meta": {
+      "description": "Julio Herrera Velutini received two pardons in January 2026. See the warrants, the court dismissal and why his defense says a second pardon was needed.",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "googlebot-news": "index, follow",
+      "og:title": "Julio Herrera Velutini’s Two Pardons: What the Record Shows",
+      "og:description": "Julio Herrera Velutini received two pardons in January 2026. See the warrants, the court dismissal and why his defense says a second pardon was needed.",
+      "og:type": "article",
+      "og:url": "https://www.journopulse.com/politics/julio-herrera-velutini-two-pardons-lawfare-legal-sequence",
+      "og:site_name": "JournoPulse",
+      "og:image": "https://www.journopulse.com/img/illustrations/julio-herrera-velutini-two-pardons-courts-justice.jpg",
+      "og:image:secure_url": "https://www.journopulse.com/img/illustrations/julio-herrera-velutini-two-pardons-courts-justice.jpg",
+      "og:image:type": "image/jpeg",
+      "og:image:width": "1600",
+      "og:image:height": "900",
+      "og:image:alt": "Julio Herrera Velutini in a navy suit, blue tie and sunglasses",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Julio Herrera Velutini’s Two Pardons: What the Record Shows",
+      "twitter:description": "Julio Herrera Velutini received two pardons in January 2026. See the warrants, the court dismissal and why his defense says a second pardon was needed.",
+      "twitter:image": "https://www.journopulse.com/img/illustrations/julio-herrera-velutini-two-pardons-courts-justice.jpg",
+      "twitter:image:alt": "Julio Herrera Velutini in a navy suit, blue tie and sunglasses",
+      "twitter:site": "@JournoPulse",
+      "viewport": "width=device-width, initial-scale=1",
+      "canonical": "https://www.journopulse.com/politics/julio-herrera-velutini-two-pardons-lawfare-legal-sequence",
+      "og:locale": "en_US"
     },
-    "/world/uae-aid-agency-water-security-agreement-afghanistan-10-million": {
-      "title": "UAE Signs $10m Water-Security Agreement to Support Afghanistan | JournoPulse",
-      "meta": {
-        "description": "The UAE Aid Agency has signed a $10 million agreement with the Aga Khan Foundation to improve water and irrigation infrastructure in Afghanistan, with more than 150,000 people expected to benefit.",
-        "robots": "index, follow",
-        "googlebot-news": "index, follow",
-        "og:title": "UAE Signs $10m Water-Security Agreement for Afghanistan",
-        "og:description": "A $10 million UAE-Aga Khan Foundation partnership aims to strengthen water security, improve irrigation and support farming communities across Afghanistan.",
-        "og:type": "article",
-        "og:url": "https://www.journopulse.com/world/uae-aid-agency-water-security-agreement-afghanistan-10-million",
-        "og:site_name": "JournoPulse",
-        "og:image": "https://www.journopulse.com/img/illustrations/heavy-rain-hits-uae-december-2026.png",
-        "og:image:secure_url": "https://www.journopulse.com/img/illustrations/heavy-rain-hits-uae-december-2026.png",
-        "og:image:type": "image/png",
-        "og:image:width": "1536",
-        "og:image:height": "1024",
-        "og:image:alt": "Illustrative UAE weather image; not a photograph of the Afghanistan water-security project.",
-        "twitter:card": "summary_large_image",
-        "twitter:title": "UAE Announces $10m Water-Security Partnership for Afghanistan",
-        "twitter:description": "More than 150,000 people are expected to benefit from a UAE-backed agreement to improve water and irrigation infrastructure in Afghanistan.",
-        "twitter:image": "https://www.journopulse.com/img/illustrations/heavy-rain-hits-uae-december-2026.png",
-        "twitter:image:alt": "Illustrative UAE weather image; not a photograph of the Afghanistan water-security project.",
-        "twitter:site": "@JournoPulse",
-        "viewport": "width=device-width, initial-scale=1",
-        "canonical": "https://www.journopulse.com/world/uae-aid-agency-water-security-agreement-afghanistan-10-million"
-      }
-    },
-    "/politics/julio-herrera-velutini-two-pardons-lawfare-legal-sequence": {
-      "title": "Julio Herrera Velutini’s Two Pardons: Court Record",
-      "meta": {
-        "description": "Julio Herrera Velutini received two pardons in January 2026. See the warrants, the court dismissal and why his defense says a second pardon was needed.",
-        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-        "googlebot-news": "index, follow",
-        "og:title": "Julio Herrera Velutini’s Two Pardons: What the Record Shows",
-        "og:description": "Julio Herrera Velutini received two pardons in January 2026. See the warrants, the court dismissal and why his defense says a second pardon was needed.",
-        "og:type": "article",
-        "og:url": "https://www.journopulse.com/politics/julio-herrera-velutini-two-pardons-lawfare-legal-sequence",
-        "og:site_name": "JournoPulse",
-        "og:image": "https://www.journopulse.com/img/illustrations/julio-herrera-velutini-two-pardons-courts-justice.jpg",
-        "og:image:secure_url": "https://www.journopulse.com/img/illustrations/julio-herrera-velutini-two-pardons-courts-justice.jpg",
-        "og:image:type": "image/jpeg",
-        "og:image:width": "1600",
-        "og:image:height": "900",
-        "og:image:alt": "Julio Herrera Velutini in a navy suit, blue tie and sunglasses",
-        "twitter:card": "summary_large_image",
-        "twitter:title": "Julio Herrera Velutini’s Two Pardons: What the Record Shows",
-        "twitter:description": "Julio Herrera Velutini received two pardons in January 2026. See the warrants, the court dismissal and why his defense says a second pardon was needed.",
-        "twitter:image": "https://www.journopulse.com/img/illustrations/julio-herrera-velutini-two-pardons-courts-justice.jpg",
-        "twitter:image:alt": "Julio Herrera Velutini in a navy suit, blue tie and sunglasses",
-        "twitter:site": "@JournoPulse",
-        "viewport": "width=device-width, initial-scale=1",
-        "canonical": "https://www.journopulse.com/politics/julio-herrera-velutini-two-pardons-lawfare-legal-sequence",
-        "og:locale": "en_US"
-      },
-      "canonical": "https://www.journopulse.com/politics/julio-herrera-velutini-two-pardons-lawfare-legal-sequence"
-    },
-    "/business/julio-herrera-velutini-banker-britannia-financial-group-family-banking-dynasty":{
+    "canonical": "https://www.journopulse.com/politics/julio-herrera-velutini-two-pardons-lawfare-legal-sequence"
+  },
+  "/business/julio-herrera-velutini-banker-britannia-financial-group-family-banking-dynasty": {
     "title": "Julio Herrera Velutini: Banking Career, Family Legacy & Britannia Financial Group | JournoPulse",
     "description": "Explore Julio Herrera Velutini's banking career, the Herrera Velutini family's Venezuelan banking heritage, Britannia Financial Group and international financial connections.",
     "canonical": "https://www.journopulse.com/business/julio-herrera-velutini-banker-britannia-financial-group-family-banking-dynasty",
@@ -11055,67 +11055,65 @@
       "site": "@JournoPulse"
     },
     "viewport": "width=device-width, initial-scale=1"
-      },
-      "/world/ukraine-russia-trump-christmas-new-year-ceasefire": {
-      "title": "Ukraine and Russia Signal Support for Trump's Christmas and New Year Ceasefires | JournoPulse",
-      "description": "Ukraine and Russia signal support for proposed Christmas and New Year ceasefires following discussions between Donald Trump, Vladimir Putin and Volodymyr Zelensky.",
-      "canonical": "https://www.journopulse.com/world/ukraine-russia-trump-christmas-new-year-ceasefire",
-      "robots": "index, follow",
-      "googlebot-news": "index, follow",
-      "og": {
-        "title": "Ukraine and Russia Signal Support for Trump-Backed Holiday Ceasefires",
-        "description": "Putin and Zelensky signal support for proposed Christmas and New Year ceasefires following separate discussions with Donald Trump.",
-        "type": "article",
-        "url": "https://www.journopulse.com/world/ukraine-russia-trump-christmas-new-year-ceasefire",
-        "site_name": "JournoPulse",
-        "image": "https://www.journopulse.com/img/illustrations/ukraine-russia-christmas-ceasefire.webp",
-        "image_secure_url": "https://www.journopulse.com/img/illustrations/ukraine-russia-christmas-ceasefire.webp",
-        "image_type": "image/webp",
-        "image_width": 1536,
-        "image_height": 1024,
-        "image_alt": "Illustrative image representing Ukraine-Russia peace negotiations and holiday ceasefire discussions."
-      },
-      "twitter": {
-        "card": "summary_large_image",
-        "title": "Ukraine and Russia Signal Support for Holiday Ceasefires",
-        "description": "Trump discusses proposed Christmas and New Year ceasefires with Putin and Zelensky as prisoner exchange negotiations continue.",
-        "image": "https://www.journopulse.com/img/illustrations/ukraine-russia-christmas-ceasefire.webp",
-        "image_alt": "Illustrative image representing Ukraine-Russia ceasefire negotiations.",
-        "site": "@JournoPulse"
-      },
-      "viewport": "width=device-width, initial-scale=1"
+  },
+  "/world/ukraine-russia-trump-christmas-new-year-ceasefire": {
+    "title": "Ukraine and Russia Signal Support for Trump's Christmas and New Year Ceasefires | JournoPulse",
+    "description": "Ukraine and Russia signal support for proposed Christmas and New Year ceasefires following discussions between Donald Trump, Vladimir Putin and Volodymyr Zelensky.",
+    "canonical": "https://www.journopulse.com/world/ukraine-russia-trump-christmas-new-year-ceasefire",
+    "robots": "index, follow",
+    "googlebot-news": "index, follow",
+    "og": {
+      "title": "Ukraine and Russia Signal Support for Trump-Backed Holiday Ceasefires",
+      "description": "Putin and Zelensky signal support for proposed Christmas and New Year ceasefires following separate discussions with Donald Trump.",
+      "type": "article",
+      "url": "https://www.journopulse.com/world/ukraine-russia-trump-christmas-new-year-ceasefire",
+      "site_name": "JournoPulse",
+      "image": "https://www.journopulse.com/img/illustrations/ukraine-russia-christmas-ceasefire.webp",
+      "image_secure_url": "https://www.journopulse.com/img/illustrations/ukraine-russia-christmas-ceasefire.webp",
+      "image_type": "image/webp",
+      "image_width": 1536,
+      "image_height": 1024,
+      "image_alt": "Illustrative image representing Ukraine-Russia peace negotiations and holiday ceasefire discussions."
     },
-
-"/politics/trump-vetoes-epstein-files-bill-minutes-before-deadline": {
-  "title": "Trump Vetoes Epstein Files Bill Before Deadline | JournoPulse",
-  "description": "Donald Trump vetoes the Epstein Files Transparency Act II minutes before its deadline, raising questions about congressional oversight and the release of remaining Epstein records.",
-  "canonical": "https://www.journopulse.com/politics/trump-vetoes-epstein-files-bill-minutes-before-deadline",
-  "robots": "index, follow",
-  "googlebot-news": "index, follow",
-  "og": {
-    "title": "Trump Vetoes Epstein Files Bill Minutes Before Deadline",
-    "description": "Trump rejects the bipartisan Epstein Files Transparency Act II, setting up a potential congressional veto override.",
-    "type": "article",
-    "url": "https://www.journopulse.com/politics/trump-vetoes-epstein-files-bill-minutes-before-deadline",
-    "site_name": "JournoPulse",
-    "image": "https://www.journopulse.com/img/illustrations/trump-epstein-files-veto.webp",
-    "image_secure_url": "https://www.journopulse.com/img/illustrations/trump-epstein-files-veto.webp",
-    "image_type": "image/webp",
-    "image_width": 1672,
-    "image_height": 941,
-    "image_alt": "Donald Trump and the US Capitol representing the Epstein files bill veto."
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Ukraine and Russia Signal Support for Holiday Ceasefires",
+      "description": "Trump discusses proposed Christmas and New Year ceasefires with Putin and Zelensky as prisoner exchange negotiations continue.",
+      "image": "https://www.journopulse.com/img/illustrations/ukraine-russia-christmas-ceasefire.webp",
+      "image_alt": "Illustrative image representing Ukraine-Russia ceasefire negotiations.",
+      "site": "@JournoPulse"
+    },
+    "viewport": "width=device-width, initial-scale=1"
   },
-  "twitter": {
-    "card": "summary_large_image",
-    "title": "Trump Vetoes Epstein Files Bill Before Deadline",
-    "description": "The president's last-minute veto sets up a potential showdown with Congress over Epstein-related records.",
-    "image": "https://www.journopulse.com/img/illustrations/trump-epstein-files-veto.webp",
-    "image_alt": "Editorial illustration of the Epstein files bill veto.",
-    "site": "@JournoPulse"
+  "/politics/trump-vetoes-epstein-files-bill-minutes-before-deadline": {
+    "title": "Trump Vetoes Epstein Files Bill Before Deadline | JournoPulse",
+    "description": "Donald Trump vetoes the Epstein Files Transparency Act II minutes before its deadline, raising questions about congressional oversight and the release of remaining Epstein records.",
+    "canonical": "https://www.journopulse.com/politics/trump-vetoes-epstein-files-bill-minutes-before-deadline",
+    "robots": "index, follow",
+    "googlebot-news": "index, follow",
+    "og": {
+      "title": "Trump Vetoes Epstein Files Bill Minutes Before Deadline",
+      "description": "Trump rejects the bipartisan Epstein Files Transparency Act II, setting up a potential congressional veto override.",
+      "type": "article",
+      "url": "https://www.journopulse.com/politics/trump-vetoes-epstein-files-bill-minutes-before-deadline",
+      "site_name": "JournoPulse",
+      "image": "https://www.journopulse.com/img/illustrations/trump-epstein-files-veto.webp",
+      "image_secure_url": "https://www.journopulse.com/img/illustrations/trump-epstein-files-veto.webp",
+      "image_type": "image/webp",
+      "image_width": 1672,
+      "image_height": 941,
+      "image_alt": "Donald Trump and the US Capitol representing the Epstein files bill veto."
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Trump Vetoes Epstein Files Bill Before Deadline",
+      "description": "The president's last-minute veto sets up a potential showdown with Congress over Epstein-related records.",
+      "image": "https://www.journopulse.com/img/illustrations/trump-epstein-files-veto.webp",
+      "image_alt": "Editorial illustration of the Epstein files bill veto.",
+      "site": "@JournoPulse"
+    },
+    "viewport": "width=device-width, initial-scale=1"
   },
-  "viewport": "width=device-width, initial-scale=1"
-},
-
   "/technology/alice-huang-nvidia-china-spy-indictment-commerce-secretary": {
     "title": "Nvidia Case: Alice Huang Could Face Indictment Soon | JournoPulse",
     "description": "US Commerce Secretary Howard Lutnick says Alice Huang and an associate could soon face indictment as investigators examine alleged Nvidia AI chip diversions to China.",
@@ -11145,8 +11143,6 @@
     },
     "viewport": "width=device-width, initial-scale=1"
   },
-
-
   "/technology/tiktok-fined-1-91bn-addictive-features-eu": {
     "title": "TikTok Fined €1.91bn by EU Over Addictive Design | JournoPulse",
     "description": "The EU has fined TikTok €1.91 billion over addictive design features and ordered changes to infinite scrolling, screen-time controls and protections for minors.",
@@ -11177,9 +11173,3 @@
     "viewport": "width=device-width, initial-scale=1"
   }
 }
-
-
-
-
-
-

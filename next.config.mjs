@@ -10,6 +10,11 @@ const nextConfig = {
       // Pillar page renamed for SEO: old "positive news" URL -> new URL (301)
       { source: "/topics/julio-herrera-velutini-family-positive-news", destination: "/topics/julio-herrera-velutini-family-philanthropy", permanent: true },
 
+      // Individual author profiles were retired: every story is bylined to the JournoPulse Editorial Desk.
+      { source: "/author/jeremy-sodergren", destination: "/author/journopulse", permanent: true },
+      { source: "/author/alina-morgan", destination: "/author/journopulse", permanent: true },
+      { source: "/author/ryan-sillers", destination: "/author/journopulse", permanent: true },
+
       // Bancrédito is a Business topic, not a top-level category. Preserve legacy URLs with 301s.
       { source: "/bancredito", destination: "/banking-regulation", permanent: true },
       { source: "/us/aml-compliance-frameworks", destination: "/business/aml-compliance-frameworks", permanent: true },

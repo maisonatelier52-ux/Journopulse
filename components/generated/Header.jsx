@@ -57,8 +57,8 @@ import { socialIcons } from "@/lib/social";
                               <div className="mega-dropdown-inner">
                                 <div className="mega-col mega-col-intro">
                                   <div className="h3">
-                                    <a className="p-url" href="#">
-                                      U.S News
+                                    <a className="p-url" href="/us">
+                                      U.S. News
                                     </a>
                                   </div>
                                   <div className="category-hero-wrap">
@@ -94,7 +94,7 @@ import { socialIcons } from "@/lib/social";
                                       <div className="p-wrap p-small p-list-small-2" data-pid="56">
                                         <div className="feat-holder">
                                           <div className="p-featured ratio-v1">
-                                            <a className="p-flink" href="/us/us-supreme-court-hear-exxon-suncor-bid-toss-boulders-climate-suit" title={"Supreme Court to Hear Oil Firms’ Appeals in Climate Lawsuits.Top Court Takes Up Oil Climate Case."}>
+                                            <a className="p-flink" aria-hidden="true" tabIndex={-1} href="/us/us-supreme-court-hear-exxon-suncor-bid-toss-boulders-climate-suit" title={"Supreme Court to Hear Oil Firms’ Appeals in Climate Lawsuits.Top Court Takes Up Oil Climate Case."}>
                                               <img loading="lazy" width="150" height="150" src="/img/illustrations/us-supreme-court-hear-exxon-suncor-bid-toss-boulders-climate-suit.webp" className="featured-img wp-post-image" alt="" decoding="async" />
                                             </a>
                                           </div>
@@ -119,7 +119,7 @@ import { socialIcons } from "@/lib/social";
                                       <div className="p-wrap p-small p-list-small-2" data-pid="199">
                                         <div className="feat-holder">
                                           <div className="p-featured ratio-v1">
-                                            <a className="p-flink" href="/us/southern-california-officials-trying-to-prevent-explosion-or-leak-from-damaged-chemical-tank" title={"Authorities in Southern California are attempting to stop a chemical tank explosion or leak."}>
+                                            <a className="p-flink" aria-hidden="true" tabIndex={-1} href="/us/southern-california-officials-trying-to-prevent-explosion-or-leak-from-damaged-chemical-tank" title={"Authorities in Southern California are attempting to stop a chemical tank explosion or leak."}>
                                               <img loading="lazy" width="150" height="150" src="/img/illustrations/southern-california-officials-trying-to-prevent-explosion-or-leak-from-damaged-chemical-tank.webp" className="featured-img wp-post-image" alt="" decoding="async" />
                                             </a>
                                           </div>
@@ -140,7 +140,7 @@ import { socialIcons } from "@/lib/social";
                                       <div className="p-wrap p-small p-list-small-2" data-pid="216">
                                         <div className="feat-holder">
                                           <div className="p-featured ratio-v1">
-                                            <a className="p-flink" href="/business/aml-compliance-frameworks" title={"Following the case closure, Bancrédito Holding is shifting its focus toward rebuilding its compliance infrastructure in line with U.S. regulatory expectations."}>
+                                            <a className="p-flink" aria-hidden="true" tabIndex={-1} href="/business/aml-compliance-frameworks" title={"Following the case closure, Bancrédito Holding is shifting its focus toward rebuilding its compliance infrastructure in line with U.S. regulatory expectations."}>
                                               <img loading="lazy" width="150" height="150" src="/img/illustrations/aml-compliance-frameworks.webp" className="featured-img wp-post-image" alt="" decoding="async" />
                                             </a>
                                           </div>
@@ -266,7 +266,7 @@ import { socialIcons } from "@/lib/social";
                                     <div className="p-wrap p-grid p-grid-small-1" data-pid="1350">
                                       <div className="feat-holder">
                                         <div className="p-featured">
-                                          <a className="p-flink" href="/technology/artemis-ii-crew-reunited-with-moonship-after-three-months" title={"Three months after their historic mission, the Artemis II crew are reunited with their moonship."}>
+                                          <a className="p-flink" aria-hidden="true" tabIndex={-1} href="/technology/artemis-ii-crew-reunited-with-moonship-after-three-months" title={"Three months after their historic mission, the Artemis II crew are reunited with their moonship."}>
                                             <img loading="lazy" width="330" height="220" src="/img/illustrations/artemis-ii-crew-reunited-with-moonship-after-three-months.webp" className="featured-img wp-post-image" alt="" decoding="async" />
                                           </a>
                                         </div>
@@ -287,7 +287,7 @@ import { socialIcons } from "@/lib/social";
                                     <div className="p-wrap p-grid p-grid-small-1" data-pid="1079">
                                       <div className="feat-holder">
                                         <div className="p-featured">
-                                          <a className="p-flink" href="/technology/why-americans-love-iphones-but-wish-they-didnt-need-them" title={"Americans love their iPhones though sometimes they wish they could live without them."}>
+                                          <a className="p-flink" aria-hidden="true" tabIndex={-1} href="/technology/why-americans-love-iphones-but-wish-they-didnt-need-them" title={"Americans love their iPhones though sometimes they wish they could live without them."}>
                                             <img loading="lazy" width="330" height="220" src="/img/illustrations/why-americans-love-iphones-but-wish-they-didnt-need-them.webp" className="featured-img wp-post-image" alt="" decoding="async" />
                                           </a>
                                         </div>
@@ -314,7 +314,7 @@ import { socialIcons } from "@/lib/social";
                                     <div className="p-wrap p-grid p-grid-small-1" data-pid="163">
                                       <div className="feat-holder">
                                         <div className="p-featured">
-                                          <a className="p-flink" href="/technology/trump-tariffs-us-stocks-plummet-ai-losers" title={"Trump's increased tariffs cause US stocks to plummet, as investors dump possible AI losers.."}>
+                                          <a className="p-flink" aria-hidden="true" tabIndex={-1} href="/technology/trump-tariffs-us-stocks-plummet-ai-losers" title={"Trump's increased tariffs cause US stocks to plummet, as investors dump possible AI losers.."}>
                                             <img loading="lazy" width="330" height="220" src="/img/illustrations/trump-tariffs-us-stocks-plummet-ai-losers.webp" className="featured-img wp-post-image" alt="" decoding="async" />
                                           </a>
                                         </div>
@@ -339,7 +339,7 @@ import { socialIcons } from "@/lib/social";
                                     <div className="p-wrap p-grid p-grid-small-1" data-pid="155">
                                       <div className="feat-holder">
                                         <div className="p-featured">
-                                          <a className="p-flink" href="/technology/india-joins-us-effort-safe-technologies-supply-chains" title={"India joins the US-led effort to create supply chains for safe technologies.."}>
+                                          <a className="p-flink" aria-hidden="true" tabIndex={-1} href="/technology/india-joins-us-effort-safe-technologies-supply-chains" title={"India joins the US-led effort to create supply chains for safe technologies.."}>
                                             <img loading="lazy" width="330" height="220" src="/img/illustrations/india-joins-us-effort-safe-technologies-supply-chains.webp" className="featured-img wp-post-image" alt="" decoding="async" />
                                           </a>
                                         </div>
@@ -356,7 +356,7 @@ import { socialIcons } from "@/lib/social";
                                     <div className="p-wrap p-grid p-grid-small-1" data-pid="1316">
                                       <div className="feat-holder">
                                         <div className="p-featured">
-                                          <a className="p-flink" href="/technology/love-my-woke-pope-leo-first-encyclical-viral-papal-approach" title={"Love my woke pope': Why Leo’s first encyclical went viral and how it speaks to his papal approach."}>
+                                          <a className="p-flink" aria-hidden="true" tabIndex={-1} href="/technology/love-my-woke-pope-leo-first-encyclical-viral-papal-approach" title={"Love my woke pope': Why Leo’s first encyclical went viral and how it speaks to his papal approach."}>
                                             <img loading="lazy" width="330" height="220" src="/img/illustrations/love-my-woke-pope-leo-first-encyclical-viral-papal-approach.webp" className="featured-img wp-post-image" alt="" decoding="async" />
                                           </a>
                                         </div>
@@ -404,7 +404,7 @@ import { socialIcons } from "@/lib/social";
                             </span>
                           </a>
                         </li>
-                        <li id="menu-item-1789" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-1789">
+                        <li id="menu-item-1789-2" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-1789">
                           <a href="/puertorico">
                             <span>
                               Puerto Rico
@@ -495,7 +495,7 @@ import { socialIcons } from "@/lib/social";
                         </span>
                       </a>
                     </li>
-                    <li id="menu-item-1789" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-1789">
+                    <li id="menu-item-1789-3" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-1789">
                       <a href="/puertorico">
                         <span>
                           Puerto Rico
@@ -526,7 +526,7 @@ import { socialIcons } from "@/lib/social";
                     <nav className="mobile-menu-wrap edge-padding">
                       <ul id="mobile-menu" className="mobile-menu">
                         <li id="menu-item-1832" className="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor current-menu-parent menu-item-has-children menu-item-1832">
-                          <a href="#">
+                          <a href="#" role="button" aria-expanded="false" aria-label="Home menu">
                             <span></span>
                           </a>
                           <ul className="sub-menu">
@@ -540,7 +540,7 @@ import { socialIcons } from "@/lib/social";
                           </ul>
                         </li>
                         <li id="menu-item-1547" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-1547">
-                          <a href="#">
+                          <a href="#" role="button" aria-expanded="false">
                             <span>
                               Categories
                             </span>
@@ -582,7 +582,7 @@ import { socialIcons } from "@/lib/social";
                                 </span>
                               </a>
                             </li>
-                            <li id="menu-item-1789" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-1789">
+                            <li id="menu-item-1789-4" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-1789">
                               <a href="/puertorico">
                                 <span>
                                   Puerto Rico
@@ -629,7 +629,7 @@ import { socialIcons } from "@/lib/social";
                           {" "}Have an existing account?{" "}
                         </span>
                         {" "}
-                        <a href="#" className="login-toggle is-login is-btn" rel="nofollow">
+                        <a href="#" role="button" className="login-toggle is-login is-btn" rel="nofollow">
                           Sign In
                         </a>
                       </div>

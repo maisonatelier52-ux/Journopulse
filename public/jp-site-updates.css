@@ -43,7 +43,8 @@
 .jp-article-toc ol,.jp-article-sources ul { margin:0; padding-left:20px; }
 .jp-article-toc li,.jp-article-sources li { margin:6px 0; color:#596477; font:400 13px/1.6 Arial,sans-serif; }
 .jp-article-toc a,.jp-article-sources a { color:#b91622; text-decoration:none; }
-.jp-article-sidebar { min-width:0; }
+.jp-article-sidebar { min-width:0;position: sticky;
+    top: 1px; }
 .jp-article-sidebar .jp-popular { position:sticky; top:95px; }
 .jp-sidebar-clean { padding:0; }
 .jp-site-footer { background:#111827; color:#c3cad5; margin-top:55px; }

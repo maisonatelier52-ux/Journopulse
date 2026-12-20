@@ -1,4 +1,124 @@
 [
+
+{
+  "slug": "israel-eisenkot-government-will-not-surrender-protests-turn-violent",
+  "category": "world",
+  "route": "/world/israel-eisenkot-government-will-not-surrender-protests-turn-violent",
+  "categoryName": "World News",
+  "title": "Israeli PM Eisenkot Says Government 'Will Not Surrender' as Protests Turn Violent",
+  "tagline": "Israeli Prime Minister Gadi Eisenkot faces mounting political unrest as thousands protest in Tel Aviv, clashes with police leave officers injured and authorities warn against violence targeting Arab citizens.",
+  "metaTitle": "Israel Protests Turn Violent as Eisenkot Government Stands Firm",
+  "metaDescription": "Israeli Prime Minister Gadi Eisenkot faces escalating protests as demonstrators clash with police in Tel Aviv, leaving 43 officers injured and 45 people arrested.",
+  "keywords": [
+    "Israel protests",
+    "Gadi Eisenkot",
+    "Benjamin Netanyahu",
+    "Tel Aviv protests",
+    "Israel political crisis",
+    "Israeli government",
+    "Yair Golan",
+    "Israel breaking news"
+  ],
+  "image": {
+    "src": "/img/illustrations/israel-protests-eisenkot-government-will-not-surrender.webp",
+    "alt": "Illustration of Israeli protests in Tel Aviv with Israeli flags, police barricades and fires near a government building.",
+    "width": 1536,
+    "height": 1024,
+    "attribution": "JournoPulse Editorial Illustration",
+    "caption": "Political unrest intensifies in Israel as protesters clash with police and challenge the new government.",
+    "source": ""
+  },
+  "imageCaption": "Protests against Prime Minister Gadi Eisenkot's government escalate in Tel Aviv amid political tensions.",
+  "published": {
+    "text": "Published: December 20, 2026",
+    "datetime": "2026-12-20T13:00:00+00:00"
+  },
+  "updated": {
+    "text": "Last updated: December 20, 2026",
+    "datetime": "2026-12-20T14:00:00+00:00"
+  },
+  "bodyHtml": "<p class=\"has-drop-cap\"><strong>Israeli Prime Minister Gadi Eisenkot is facing mounting political pressure as thousands of demonstrators take to the streets, with protests in Tel Aviv turning violent and clashes with police intensifying the country's political crisis.</strong> The demonstrations represent the largest rally against Eisenkot's government since he took office earlier this month.</p>\n<p><strong>Protests escalate in Tel Aviv:</strong> Thousands of demonstrators gathered in Tel Aviv, blocking a major highway, lighting fires and confronting police officers. The unrest followed calls by former Prime Minister Benjamin Netanyahu for supporters to continue protesting against the newly formed government.</p>\n<p>Police reported that 43 officers were injured and 45 people were arrested. Authorities said demonstrators threw stones and other objects, launched fireworks and started fires. Police used water cannons to disperse crowds.</p>\n<p><strong>Eisenkot government stands firm:</strong> Eisenkot has condemned violence against both Jewish and Arab citizens and warned that attempts to inflame tensions could lead to serious consequences. He has also pledged to protect citizens and uphold public order amid the growing unrest.</p>\n<p><strong>Golan criticises Netanyahu:</strong> Public Security Minister Yair Golan accused former Prime Minister Benjamin Netanyahu of fuelling hatred, violence and political instability. Golan said the government would not allow Netanyahu to drag Israel into a civil war simply because he could not accept losing power. His remarks came after violent clashes and growing concerns over attacks targeting Arab citizens.</p>\n<p><strong>Political divisions deepen:</strong> Netanyahu has encouraged demonstrations against Eisenkot's government, questioning its political legitimacy because of parliamentary support from Arab-led parties. These tensions have contributed to increasingly hostile rhetoric and confrontations involving protesters and Arab citizens.</p>\n<p><strong>Concerns over attacks on Arab citizens:</strong> Authorities have warned against racist violence during the demonstrations. Some protesters reportedly shouted anti-Arab slogans, while incidents involving motorists and members of Arab communities raised further concerns about public safety.</p>\n<p><strong>Government faces a critical test:</strong> The latest unrest presents a significant challenge for Eisenkot's administration as it attempts to maintain stability and prevent further violence. The government faces pressure to protect public safety while preserving the right to peaceful protest.</p>\n<p>The political confrontation between Eisenkot and Netanyahu continues to shape Israel's domestic agenda, with further demonstrations expected as tensions remain high.</p>",
+  "sources": [
+    {
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/e297850b3e5ef2697bd247180a929dd9"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-2026-12-19/"
+    }
+  ],
+  "categoryHref": "/world",
+  "url": "https://www.journopulse.com/world/israel-eisenkot-government-will-not-surrender-protests-turn-violent",
+  "dateSource": "published.text (editor-visible date)",
+  "author": {
+    "name": "JournoPulse",
+    "job": "Editorial Desk",
+    "slug": "journopulse"
+  }
+},
+
+{
+  "slug": "congress-approves-sweeping-overhaul-college-sports",
+  "category": "sports",
+  "route": "/sports/congress-approves-sweeping-overhaul-college-sports",
+  "categoryName": "Sports",
+  "title": "Congress Approves Sweeping Overhaul of College Sports, Sending It to Trump",
+  "tagline": "The US Senate has approved the Protect College Sports Act by a 71-27 vote, introducing major changes to athlete compensation, transfer rules, NIL deals and NCAA regulations. The legislation now heads to President Donald Trump.",
+  "metaTitle": "Congress Approves College Sports Overhaul, Sends Bill to Trump",
+  "metaDescription": "Congress approves the Protect College Sports Act, setting new rules for college athlete pay, NIL deals, transfers and international player limits.",
+  "keywords": [
+    "College sports overhaul",
+    "Protect College Sports Act",
+    "College athlete compensation",
+    "NCAA regulations",
+    "Student athlete pay",
+    "NIL deals",
+    "Donald Trump",
+    "Ted Cruz",
+    "Maria Cantwell",
+    "US college sports"
+  ],
+  "image": {
+    "src": "/img/illustrations/congress-approves-college-sports-overhaul.webp",
+    "alt": "Editorial illustration showing the US Capitol, White House, college football players and the Protect College Sports Act.",
+    "width": 1672,
+    "height": 941,
+    "attribution": "JournoPulse Editorial Illustration",
+    "caption": "Congress approves the Protect College Sports Act, sending the sweeping college athletics legislation to President Donald Trump.",
+    "source": ""
+  },
+  "imageCaption": "The Protect College Sports Act introduces new federal rules for athlete compensation and college athletics.",
+  "published": {
+    "text": "Published: December 20, 2026",
+    "datetime": "2026-12-20T12:00:00+00:00"
+  },
+  "updated": {
+    "text": "Last updated: December 20, 2026",
+    "datetime": "2026-12-20T14:00:00+00:00"
+  },
+  "bodyHtml": "<p class=\"has-drop-cap\"><strong>Congress has approved a sweeping overhaul of American college sports, sending the Protect College Sports Act to President Donald Trump after the US Senate passed the legislation by a 71-27 vote.</strong> The measure establishes national rules governing athlete compensation, transfers and name, image and likeness (NIL) agreements, marking a major federal intervention in college athletics.</p>\n<p><strong>A major legislative breakthrough:</strong> The Senate vote followed weeks of negotiations and changes to the legislation. Republican Senator Ted Cruz of Texas and Democratic Senator Maria Cantwell of Washington led the bipartisan effort to secure support for the bill. Trump has backed the legislation and is expected to sign it.</p>\n<p><strong>New rules for athlete compensation:</strong> The legislation builds on the 2025 House settlement, which allows colleges to share a portion of their revenues directly with student-athletes. Schools will be permitted to spend an additional $27.5 million annually on athlete retention, including $5 million allocated to compensation for athletes in non-revenue sports such as women's and Olympic sports.</p>\n<p><strong>NIL agreements face tighter restrictions:</strong> College athletes will retain the ability to earn money through their name, image and likeness. However, endorsement agreements must represent genuine commercial arrangements rather than disguised pay-for-play payments. The legislation also introduces restrictions on booster-funded collectives and limits certain agent activities.</p>\n<p><strong>Transfer eligibility and international players:</strong> The legislation generally provides athletes with five years of eligibility and one transfer without sitting out a season. Another significant provision limits international athletes to 20% of most Division I team rosters beginning in 2029, a measure that has attracted criticism from several sports organisations and lawmakers.</p>\n<p><strong>Greater protection for the NCAA:</strong> The bill provides the NCAA and athletic conferences with a limited antitrust exemption, giving them additional legal protection when enforcing certain compensation and transfer regulations. It also introduces restrictions on coaches' contract buyouts and certain conference mergers.</p>\n<p><strong>Critics raise concerns over athlete rights:</strong> Opponents argue that the legislation could restrict athletes' earning potential while strengthening the influence of universities and sports governing organisations. Some lawmakers have also raised concerns about the limits on athlete compensation and the potential impact on unionisation and international student-athletes.</p>\n<p><strong>What happens next?</strong> The legislation now moves to President Donald Trump for consideration. His expected support could bring significant changes to the way American college sports operate, although questions surrounding athlete employment status and compensation rights remain unresolved.</p>\n<p>The Protect College Sports Act represents a major turning point for American collegiate athletics, balancing the commercial interests of universities and sports organisations against the financial rights and opportunities of student-athletes.</p>",
+  "sources": [
+    {
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/college-sports-act-senate-athlete-pay-rules-97d175c45cdc117b49c986e8622997bf"
+    }
+  ],
+  "categoryHref": "/sports",
+  "url": "https://www.journopulse.com/sports/congress-approves-sweeping-overhaul-college-sports",
+  "dateSource": "published.text (editor-visible date)",
+  "author": {
+    "name": "JournoPulse",
+    "job": "Editorial Desk",
+    "slug": "journopulse"
+  }
+},
+
+
  {
   "slug": "analysis-trump-faces-congress-onslaught-preview-of-what-is-to-come",
   "category": "politics",
@@ -4057,6 +4177,62 @@
    "slug": "journopulse"
   }
  },
+ {
+  "slug": "atkinson-strikes-for-england-after-root-injury-scare",
+  "category": "sports",
+  "route": "/sports/atkinson-strikes-for-england-after-root-injury-scare",
+  "categoryName": "Sports",
+  "title": "Atkinson Strikes for England After Root Injury Scare",
+  "tagline": "England strengthened their grip on the first Test against South Africa as Gus Atkinson contributed to the bowling effort, while Joe Root's apparent ankle injury raised concerns after his outstanding century.",
+  "metaTitle": "Atkinson Strikes for England After Root Injury Scare",
+  "metaDescription": "England dominate South Africa in Johannesburg as Joe Root scores 148 not out before an ankle injury scare. Gus Atkinson leads the bowling attack.",
+  "keywords": [
+    "Gus Atkinson",
+    "Joe Root injury",
+    "England cricket",
+    "South Africa vs England",
+    "England Test cricket",
+    "Johannesburg Test",
+    "Wanderers Stadium"
+  ],
+  "image": {
+    "src": "/img/illustrations/atkinson-strikes-for-england-after-root-injury-scare.webp",
+    "alt": "England cricketers Gus Atkinson and Joe Root during the Test match against South Africa",
+    "width": 1536,
+    "height": 1024,
+    "attribution": "",
+    "caption": "England maintained control of the Johannesburg Test as Root's injury scare became a concern.",
+    "source": ""
+  },
+  "imageCaption": "Gus Atkinson and England remain in control of the first Test against South Africa at the Wanderers.",
+  "published": {
+    "text": "Published: December 19, 2026",
+    "datetime": "2026-12-19T16:00:00+00:00"
+  },
+  "updated": {
+    "text": "Last updated: December 19, 2026",
+    "datetime": "2026-12-19T19:00:00+00:00"
+  },
+  "bodyHtml": "<p class=\"has-drop-cap\"><strong>England strengthened their commanding position against South Africa in the opening Test at Johannesburg, with Gus Atkinson contributing to the bowling effort as concerns emerged over an apparent injury to Joe Root.</strong> The visitors dominated proceedings at the Wanderers, putting South Africa under significant pressure.</p>\n<p><strong>Root delivers another milestone:</strong> Joe Root produced a remarkable unbeaten 148 in England's second innings. His 42nd Test century moved him ahead of Ricky Ponting on the all-time list of Test hundreds, leaving only Sachin Tendulkar and Jacques Kallis ahead of him.</p>\n<p>Root's innings helped England declare at 328 for eight, extending their overall lead to 550 runs and setting South Africa a challenging target of 551 to win.</p>\n<p><strong>Atkinson contributes as England push forward:</strong> Gus Atkinson featured in England's bowling attack as the visitors maintained pressure on South Africa. England had earlier dismissed the hosts for 150 in their first innings, establishing a substantial advantage. The pace attack, supported by disciplined bowling from the rest of the team, played an important role in restricting South Africa.</p>\n<p><strong>Root injury raises concerns:</strong> England's celebrations were tempered by concern when Root appeared to twist his ankle while fielding during South Africa's second innings. He left the field with assistance from the team physiotherapist, raising questions about his availability for the remainder of the match. Further medical assessment will be important in determining the extent of the problem.</p>\n<p><strong>South Africa face a difficult challenge:</strong> Chasing 551, South Africa began their second innings under considerable pressure. England's substantial lead and the conditions at the Wanderers left the home side facing a formidable task. The visitors will look to maintain their bowling discipline and secure a strong result in the opening match of the series.</p>\n<p><strong>What comes next:</strong> England will monitor Root's condition while continuing their effort to finish the match strongly. His fitness could become an important factor as the Test series progresses.</p>",
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/19/south-africa-v-england-first-cricket-test-day-three-live-score-updates"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/sports/cricket/root-fifty-puts-england-commanding-position-first-test-2026-12-19/"
+    }
+  ],
+  "categoryHref": "/sports",
+  "url": "https://www.journopulse.com/sports/atkinson-strikes-for-england-after-root-injury-scare",
+  "dateSource": "published.text (editor-visible date)",
+  "author": {
+    "name": "JournoPulse",
+    "job": "Editorial Desk",
+    "slug": "journopulse"
+  }
+},
  {
   "slug": "blizzard-prompts-boston-globe-halt-printing-first-time-153-years",
   "category": "us",

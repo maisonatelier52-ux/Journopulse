@@ -11171,5 +11171,92 @@
       "site": "@JournoPulse"
     },
     "viewport": "width=device-width, initial-scale=1"
-  }
+  },
+  "/sports/atkinson-strikes-for-england-after-root-injury-scare": {
+  "title": "Atkinson Strikes for England After Root Injury Scare | JournoPulse",
+  "description": "Gus Atkinson makes an impact for England against South Africa as Joe Root suffers an ankle injury scare after scoring an unbeaten 148 in the Johannesburg Test.",
+  "canonical": "https://www.journopulse.com/sports/atkinson-strikes-for-england-after-root-injury-scare",
+  "robots": "index, follow",
+  "googlebot-news": "index, follow",
+  "og": {
+    "title": "Atkinson Strikes for England After Root Injury Scare",
+    "description": "England strengthen their position against South Africa as Gus Atkinson strikes and Joe Root's ankle injury scare raises concerns at the Johannesburg Test.",
+    "type": "article",
+    "url": "https://www.journopulse.com/sports/atkinson-strikes-for-england-after-root-injury-scare",
+    "site_name": "JournoPulse",
+    "image": "https://www.journopulse.com/img/illustrations/atkinson-strikes-for-england-after-root-injury-scare.webp",
+    "image_secure_url": "https://www.journopulse.com/img/illustrations/atkinson-strikes-for-england-after-root-injury-scare.webp",
+    "image_type": "image/webp",
+    "image_width": 1672,
+    "image_height": 941,
+    "image_alt": "England cricketer Gus Atkinson celebrates as Joe Root receives attention during the South Africa Test match."
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Atkinson Strikes for England After Root Injury Scare",
+    "description": "Gus Atkinson makes an impact for England while Joe Root's ankle injury scare adds concern during the Johannesburg Test against South Africa.",
+    "image": "https://www.journopulse.com/img/illustrations/atkinson-strikes-for-england-after-root-injury-scare.webp",
+    "image_alt": "Gus Atkinson and Joe Root during England's Test against South Africa.",
+    "site": "@JournoPulse"
+  },
+  "viewport": "width=device-width, initial-scale=1"
+},
+"/world/israel-eisenkot-government-will-not-surrender-protests-turn-violent": {
+  "title": "Israel Protests Turn Violent as Eisenkot Government Stands Firm | JournoPulse",
+  "description": "Israeli Prime Minister Gadi Eisenkot faces escalating protests as demonstrators clash with police in Tel Aviv, leaving 43 officers injured and 45 people arrested.",
+  "canonical": "https://www.journopulse.com/world/israel-eisenkot-government-will-not-surrender-protests-turn-violent",
+  "robots": "index, follow",
+  "googlebot-news": "index, follow",
+  "og": {
+    "title": "Israel Protests Turn Violent as Eisenkot Government Stands Firm",
+    "description": "Thousands protest against Israel's new government as clashes with police intensify political tensions in Tel Aviv.",
+    "type": "article",
+    "url": "https://www.journopulse.com/world/israel-eisenkot-government-will-not-surrender-protests-turn-violent",
+    "site_name": "JournoPulse",
+    "image": "https://www.journopulse.com/img/illustrations/israel-protests-eisenkot-government-will-not-surrender.webp",
+    "image_secure_url": "https://www.journopulse.com/img/illustrations/israel-protests-eisenkot-government-will-not-surrender.webp",
+    "image_type": "image/webp",
+    "image_width": 1536,
+    "image_height": 1024,
+    "image_alt": "Israeli protests, national flags, police barricades and fires in Tel Aviv."
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Israel Protests Turn Violent as Eisenkot Government Stands Firm",
+    "description": "Political unrest grows in Israel as protesters clash with police and challenge Prime Minister Gadi Eisenkot's government.",
+    "image": "https://www.journopulse.com/img/illustrations/israel-protests-eisenkot-government-will-not-surrender.webp",
+    "image_alt": "Editorial illustration showing protests and political unrest in Israel.",
+    "site": "@JournoPulse"
+  },
+  "viewport": "width=device-width, initial-scale=1"
+},
+"/sports/congress-approves-sweeping-overhaul-college-sports": {
+  "title": "Congress Approves College Sports Overhaul, Sends Bill to Trump | JournoPulse",
+  "description": "Congress approves the Protect College Sports Act, introducing new rules for college athlete compensation, NIL agreements, transfers and NCAA regulations.",
+  "canonical": "https://www.journopulse.com/sports/congress-approves-sweeping-overhaul-college-sports",
+  "robots": "index, follow",
+  "googlebot-news": "index, follow",
+  "og": {
+    "title": "Congress Approves Sweeping College Sports Overhaul, Sending It to Trump",
+    "description": "The Senate approves the Protect College Sports Act by a 71-27 vote, introducing major changes to athlete pay, transfers and college athletics.",
+    "type": "article",
+    "url": "https://www.journopulse.com/sports/congress-approves-sweeping-overhaul-college-sports",
+    "site_name": "JournoPulse",
+    "image": "https://www.journopulse.com/img/illustrations/congress-approves-college-sports-overhaul.webp",
+    "image_secure_url": "https://www.journopulse.com/img/illustrations/congress-approves-college-sports-overhaul.webp",
+    "image_type": "image/webp",
+    "image_width": 1672,
+    "image_height": 941,
+    "image_alt": "US Capitol, White House and college athletes illustrating the Protect College Sports Act."
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Congress Approves College Sports Overhaul, Sends Bill to Trump",
+    "description": "The Protect College Sports Act introduces new federal rules for athlete compensation, NIL deals and college sports transfers.",
+    "image": "https://www.journopulse.com/img/illustrations/congress-approves-college-sports-overhaul.webp",
+    "image_alt": "Editorial illustration of Congress approving a major college sports reform bill.",
+    "site": "@JournoPulse"
+  },
+  "viewport": "width=device-width, initial-scale=1"
+}
 }

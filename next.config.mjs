@@ -4,6 +4,13 @@ const nextConfig = {
   poweredByHeader: false,
   async redirects() {
     return [
+      // Legacy URLs still shown by Google
+      { source: "/bancredito/latest", destination: "/banking-regulation", permanent: true },
+      { source: "/puertorico/puerto-rico.html", destination: "/puertorico", permanent: true },
+      // Slugs that did not match their article
+      { source: "/us/trump-gives-iran-10-15-days-deadline-agreement", destination: "/us/trump-state-of-the-union-economy-midterm-elections", permanent: true },
+      { source: "/us/fact-focus-us-israel-strike-iran-false-images-circulate", destination: "/us/education-department-duties-delegated-other-agencies", permanent: true },
+
       // Canonical host: one hop from the bare domain to https://www
       { source: "/:path*", has: [{ type: "host", value: "journopulse.com" }], destination: "https://www.journopulse.com/:path*", permanent: true },
 

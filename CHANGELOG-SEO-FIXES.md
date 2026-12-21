@@ -62,3 +62,12 @@ Based on `JournoPulse_Complete_SEO_Audit_2026-11-27.pdf`. Nothing here guarantee
 - Removed the three India-focused draft additions; retained the original news archive.
 - Removed Bancrédito from the top-level category registry. Its four banking/legal stories now sit under Business → Banking & Regulation; the OPEC story sits under Business → Economy & Markets.
 - Added permanent redirects for all five former `/bancredito/...` article URLs and the former category/latest paths. Existing article content and slugs remain in the project.
+
+## Audit follow-up – 2026-12-21
+- Removed 39 block quotes with no listed source (39 articles), with a dated editor's note. Originals: `data/_archive/removed-quotes-2026-12-21.json`.
+- Held (noindex): hantavirus article and the two articles whose slugs did not match. New slugs with permanent redirects.
+- Added redirects for /bancredito/latest and /puertorico/puerto-rico.html.
+- Added canonicals to /faq and /blog-standards; byline wording now matches the Editorial Desk byline.
+- Removed template image caption/credit from 48 articles.
+- `npm run validate` now fails on unsourced block quotes and placeholder names.
+- Open: sources for 71 articles (`docs/articles-needing-sources.csv`), ownership details, wire licensing, replacement images for the held URL-mismatch articles.

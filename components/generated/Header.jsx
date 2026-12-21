@@ -201,7 +201,7 @@ import { socialIcons } from "@/lib/social";
                                       <div className="p-wrap p-small p-list-small-1" data-pid="216">
                                         <div className="p-content">
                                           <div className="entry-title h4">
-                                            <a className="p-url" href="/us/fact-focus-us-israel-strike-iran-false-images-circulate" rel="bookmark">
+                                            <a className="p-url" href="/us/education-department-duties-delegated-other-agencies" rel="bookmark">
                                               {" "}FACT FOCUS: After the US and Israel strike Iran, false pictures circulate.
                                             </a>
                                           </div>

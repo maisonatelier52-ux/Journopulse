@@ -431,3 +431,14 @@ console.log(
 );
 
 process.exit(errors.length ? 1 : 0);
+
+// Editorial guard (2026-12-21): stop unsourced block quotes and placeholder names from being published again.
+{
+  const { readFileSync } = await import("node:fs");
+  const recs = JSON.parse(readFileSync(new URL("../data/articles.json", import.meta.url), "utf8"));
+  const bad = recs.filter((a) => /Jane Doe|John Doe/.test(a.bodyHtml) || (/<blockquote/i.test(a.bodyHtml) && !a.sources?.length));
+  if (bad.length) {
+    console.error("Unsourced quote or placeholder name:\n" + bad.map((a) => "  /" + a.category + "/" + a.slug).join("\n"));
+    process.exit(1);
+  }
+}

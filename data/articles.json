@@ -1,5 +1,72 @@
 [
   {
+  "slug": "hormuz-ship-attacks-reach-new-weekly-record",
+  "category": "world",
+  "route": "/world/hormuz-ship-attacks-reach-new-weekly-record",
+  "categoryName": "World News",
+  "title": "Hormuz Ship Attacks Reach New Weekly Record Amid Rising Gulf Tensions",
+  "tagline": "Attacks on commercial shipping across the Gulf have intensified, with maritime intelligence reporting 15 vessels struck between December 12 and 18. The escalation threatens one of the world's most important energy shipping routes.",
+  "metaTitle": "Hormuz Ship Attacks Reach New Weekly Record | JournoPulse",
+  "metaDescription": "Ship attacks across the Gulf reach a new weekly high as 15 vessels are reported struck, raising concerns over Strait of Hormuz shipping and global oil supplies.",
+  "keywords": [
+    "Strait of Hormuz",
+    "Hormuz ship attacks",
+    "Gulf shipping crisis",
+    "Iran maritime attacks",
+    "commercial shipping security",
+    "oil tanker attacks",
+    "Persian Gulf",
+    "global oil supply",
+    "maritime security",
+    "Middle East conflict"
+  ],
+  "image": {
+    "src": "/img/illustrations/hormuz-ship-attacks-new-weekly-record.webp",
+    "alt": "Editorial illustration of commercial vessels and naval patrol ships in the Strait of Hormuz amid rising maritime security tensions.",
+    "width": 1536,
+    "height": 1024,
+    "attribution": "JournoPulse Editorial Illustration",
+    "caption": "Rising attacks on commercial shipping increase security concerns across the Strait of Hormuz and the wider Gulf.",
+    "source": ""
+  },
+  "imageCaption": "Commercial shipping faces growing security risks as attacks increase across the Gulf region.",
+  "published": {
+    "text": "Published: December 21, 2026",
+    "datetime": "2026-12-21T15:00:00+00:00"
+  },
+  "updated": {
+    "text": "Last updated: December 21, 2026",
+    "datetime": "2026-12-21T16:00:00+00:00"
+  },
+  "bodyHtml": "<p class=\"has-drop-cap\"><strong>Attacks on commercial shipping across the Gulf have reached their highest reported weekly level of the current conflict, raising fresh concerns about maritime security and international energy supplies.</strong> Maritime intelligence assessments recorded 15 vessels struck between December 12 and 18, highlighting the growing risks facing commercial operators in the region.</p>\n<p><strong>Weekly attacks reach a new high:</strong> According to maritime risk intelligence firm Orbital Risk Intelligence, seven vessels were struck on December 16 alone, marking the highest number of reported vessel strikes in a single day this year. The incidents extended across the Strait of Hormuz, Fujairah anchorage, waters near Ras al Khafji and the Basra loading area.</p>\n<p>The wider regional escalation follows earlier waves of attacks on commercial vessels. Maritime security reporting indicates that the latest December surge exceeded previous four-day periods recorded during the conflict.</p>\n<p><strong>Strait of Hormuz faces growing pressure:</strong> The Strait of Hormuz remains a critical international shipping corridor connecting the Persian Gulf with global markets. Disruption to commercial traffic has affected tanker movements and increased uncertainty for shipping companies, energy traders and insurers.</p>\n<p><strong>Two more vessels reported hit:</strong> On December 20, the United Kingdom Maritime Trade Operations agency reported that two vessels had been struck by unidentified projectiles in separate incidents in the Strait of Hormuz. A bulk carrier suffered a fire, while a tanker also reported a fire that was subsequently extinguished. No casualties or environmental damage were reported in the initial assessment.</p>\n<p><strong>Shipping traffic remains disrupted:</strong> UKMTO reported that verified commercial transits through the Strait remained approximately 80% below pre-conflict levels in its December 18 assessment. The reduced traffic reflects continuing security concerns and the challenges facing operators attempting to maintain normal shipping schedules.</p>\n<p><strong>Global energy markets face uncertainty:</strong> The Strait of Hormuz is a major route for international oil and liquefied natural gas shipments. Continued disruption could increase freight costs, insurance premiums and energy-market volatility, particularly for countries heavily dependent on Gulf energy exports.</p>\n<p><strong>Security concerns continue:</strong> Maritime authorities and international monitoring organisations continue to assess threats to commercial vessels. While some attacks have been attributed to Iran by intelligence analysts, individual incidents involving unidentified projectiles have not always had confirmed perpetrators.</p>\n<p><strong>What comes next:</strong> Shipping companies, energy traders and governments are monitoring the situation closely. The latest incidents underline the difficulty of maintaining safe commercial navigation through one of the world's most strategically important waterways.</p>",
+  "sources": [
+    {
+      "name": "Stars and Stripes",
+      "url": "https://www.stripes.com/branches/navy/2026-12-18/iran-attacks-strait-hormuz-us-23796292.html"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/bulk-carrier-struck-by-projectile-strait-hormuz-ukmto-says-2026-12-20/"
+    },
+    {
+      "name": "UK Maritime Trade Operations",
+      "url": "https://www.ukmto.org/"
+    },
+    {
+      "name": "SeaTrade Maritime",
+      "url": "https://www.seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict"
+    }
+  ],
+  "categoryHref": "/world",
+  "url": "https://www.journopulse.com/world/hormuz-ship-attacks-reach-new-weekly-record",
+  "dateSource": "published.text (editor-visible date)",
+  "author": {
+    "name": "JournoPulse",
+    "job": "Editorial Desk",
+    "slug": "journopulse"
+  }
+},
+  {
     "slug": "israel-eisenkot-government-will-not-surrender-protests-turn-violent",
     "category": "world",
     "route": "/world/israel-eisenkot-government-will-not-surrender-protests-turn-violent",

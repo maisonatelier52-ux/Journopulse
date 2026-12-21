@@ -11258,5 +11258,34 @@
     "site": "@JournoPulse"
   },
   "viewport": "width=device-width, initial-scale=1"
+},
+"/world/hormuz-ship-attacks-reach-new-weekly-record": {
+  "title": "Hormuz Ship Attacks Reach New Weekly Record | JournoPulse",
+  "description": "Ship attacks across the Gulf reach a new weekly high as 15 vessels are reported struck, raising concerns over Strait of Hormuz shipping and global oil supplies.",
+  "canonical": "https://www.journopulse.com/world/hormuz-ship-attacks-reach-new-weekly-record",
+  "robots": "index, follow",
+  "googlebot-news": "index, follow",
+  "og": {
+    "title": "Hormuz Ship Attacks Reach New Weekly Record Amid Gulf Tensions",
+    "description": "Maritime intelligence reports 15 vessels struck in the wider Gulf region between December 12 and 18 as shipping security concerns intensify.",
+    "type": "article",
+    "url": "https://www.journopulse.com/world/hormuz-ship-attacks-reach-new-weekly-record",
+    "site_name": "JournoPulse",
+    "image": "https://www.journopulse.com/img/illustrations/hormuz-ship-attacks-new-weekly-record.webp",
+    "image_secure_url": "https://www.journopulse.com/img/illustrations/hormuz-ship-attacks-new-weekly-record.webp",
+    "image_type": "image/webp",
+    "image_width": 1536,
+    "image_height": 1024,
+    "image_alt": "Commercial vessels and naval patrol ships in the Strait of Hormuz amid rising maritime tensions."
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Hormuz Ship Attacks Reach New Weekly Record",
+    "description": "Rising attacks on commercial vessels across the Gulf threaten shipping security and increase concerns over global energy supplies.",
+    "image": "https://www.journopulse.com/img/illustrations/hormuz-ship-attacks-new-weekly-record.webp",
+    "image_alt": "Editorial illustration of shipping security tensions in the Strait of Hormuz.",
+    "site": "@JournoPulse"
+  },
+  "viewport": "width=device-width, initial-scale=1"
 }
 }

@@ -1,11 +1,38 @@
 [
   {
+  "id": 11,
+  "slug": "philip-young-jailed-minimum-24-years-for-abusing-wife-joanne",
+  "category": "world",
+  "categoryName": "World News",
+  "route": "/world/philip-young-jailed-minimum-24-years-for-abusing-wife-joanne",
+  "title": "Philip Young Jailed for Minimum 24 Years for Drugging and Raping Wife Joanne",
+  "tagline": "A UK court sentenced Philip Young to life imprisonment with a minimum 24-year term for drugging and raping his former wife and arranging for other men to abuse her.",
+  "readTime": "1 min read",
+  "metaTitle": "Philip Young Jailed for Minimum 24 Years in Joanne Young Abuse Case",
+  "metaDescription": "Philip Young receives a life sentence with a minimum 24-year term for drugging and raping his former wife Joanne and arranging sexual abuse by other men.",
+  "image": {
+    "src": "/img/illustrations/philip-young-courtroom.webp",
+    "alt": "A judge's gavel inside a courtroom representing the sentencing of Philip Young",
+    "caption": "A UK court sentenced Philip Young to life imprisonment with a minimum term of 24 years.",
+    "width": 1536,
+    "height": 1024
+  },
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "author": {
+    "name": "JournoPulse Desk",
+    "slug": "journopulse-desk"
+  },
+  "bodyHtml": "<p>A British court has sentenced Philip Young to life imprisonment, with a minimum term of 24 years, for drugging and repeatedly raping his former wife, Joanne Young, and arranging for other men to sexually abuse her.</p><p>The case was heard at Winchester Crown Court. Young admitted 56 offences, including rape, administering substances to incapacitate his former wife, voyeurism and other sexual offences.</p><p>Prosecutors said he secretly drugged Joanne and used online platforms to arrange for other men to abuse her without her knowledge or consent. The abuse continued over more than a decade.</p><p>Joanne waived her right to anonymity and spoke publicly about the lasting impact of the crimes. The case has drawn comparisons with the Gisèle Pelicot case in France and renewed attention to drug-facilitated sexual violence.</p><p><em>Source: Reuters, The Guardian.</em></p>"
+},
+  {
   "slug": "hormuz-ship-attacks-reach-new-weekly-record",
   "category": "world",
   "route": "/world/hormuz-ship-attacks-reach-new-weekly-record",
   "categoryName": "World News",
   "title": "Hormuz Ship Attacks Reach New Weekly Record Amid Rising Gulf Tensions",
   "tagline": "Attacks on commercial shipping across the Gulf have intensified, with maritime intelligence reporting 15 vessels struck between December 12 and 18. The escalation threatens one of the world's most important energy shipping routes.",
+  "readTime": "5 min read",
   "metaTitle": "Hormuz Ship Attacks Reach New Weekly Record | JournoPulse",
   "metaDescription": "Ship attacks across the Gulf reach a new weekly high as 15 vessels are reported struck, raising concerns over Strait of Hormuz shipping and global oil supplies.",
   "keywords": [

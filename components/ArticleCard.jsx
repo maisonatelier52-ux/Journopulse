@@ -85,6 +85,12 @@ export default function ArticleCard({ a, as: Heading = "h3" }) {
             {author?.name ? "| " : ""}
             {formatDate(a)}
           </span>
+          {a.readTime && (
+  <span className="cat-sec-grid-layout-readtime">
+    <i className="fa-regular fa-clock"></i>
+    {a.readTime}
+  </span>
+)}
 
         </div>
 

@@ -11317,5 +11317,33 @@
     "site": "@JournoPulse"
   },
   "viewport": "width=device-width, initial-scale=1"
-}
+},
+
+  "/world/philip-young-jailed-minimum-24-years-for-abusing-wife-joanne": {
+    "title": "Philip Young Jailed for Minimum 24 Years in Joanne Young Abuse Case",
+    "description": "Philip Young receives a life sentence with a minimum 24-year term for drugging and raping his former wife Joanne and arranging abuse by other men.",
+    "canonical": "https://www.journopulse.com/world/philip-young-jailed-minimum-24-years-for-abusing-wife-joanne",
+    "robots": "index, follow",
+    "googlebot-news": "index, follow",
+    "og": {
+      "type": "article",
+      "site_name": "JournoPulse",
+      "title": "Philip Young Jailed for Minimum 24 Years in Joanne Young Abuse Case",
+      "description": "A UK court sentences Philip Young to life imprisonment with a minimum term of 24 years.",
+      "url": "https://www.journopulse.com/world/philip-young-jailed-minimum-24-years-for-abusing-wife-joanne",
+      "image": "https://www.journopulse.com/img/illustrations/philip-young-courtroom.webp",
+      "image_secure_url": "https://www.journopulse.com/img/illustrations/philip-young-courtroom.webp",
+      "image_type": "image/webp",
+      "image_width": 1536,
+      "image_height": 1024,
+      "image_alt": "Courtroom gavel representing Philip Young's sentencing"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Philip Young Jailed for Minimum 24 Years",
+      "description": "Philip Young receives a life sentence for drugging and raping his former wife Joanne.",
+      "image": "https://www.journopulse.com/img/illustrations/philip-young-courtroom.webp"
+    },
+    "viewport": "width=device-width, initial-scale=1"
+  }
 }

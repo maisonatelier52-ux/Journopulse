@@ -11287,5 +11287,35 @@
     "site": "@JournoPulse"
   },
   "viewport": "width=device-width, initial-scale=1"
+},
+
+"/world/massive-storm-threatens-christmas-travel-across-eastern-us": {
+  "title": "Massive Storm Threatens Christmas Travel Across Eastern US | JournoPulse",
+  "description": "A major US storm threatens Christmas travel with snow, heavy rain, strong winds and flight delays across the eastern United States ahead of December 25.",
+  "canonical": "https://www.journopulse.com/world/massive-storm-threatens-christmas-travel-across-eastern-us",
+  "robots": "index, follow",
+  "googlebot-news": "index, follow",
+  "og": {
+    "title": "Massive Storm Threatens Christmas Travel Across Eastern Half of US",
+    "description": "Millions of Americans face possible flight delays, cancellations, heavy rain and snowfall as a powerful storm approaches before Christmas.",
+    "type": "article",
+    "url": "https://www.journopulse.com/world/massive-storm-threatens-christmas-travel-across-eastern-us",
+    "site_name": "JournoPulse",
+    "image": "https://www.journopulse.com/img/illustrations/us-christmas-storm-travel-disruptions.webp",
+    "image_secure_url": "https://www.journopulse.com/img/illustrations/us-christmas-storm-travel-disruptions.webp",
+    "image_type": "image/webp",
+    "image_width": 1536,
+    "image_height": 1024,
+    "image_alt": "Winter storm, snow-covered roads and airport travel disruptions across the United States."
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Massive Storm Threatens Christmas Travel Across US",
+    "description": "Heavy snow, rain and strong winds threaten holiday flights and road travel across the eastern United States.",
+    "image": "https://www.journopulse.com/img/illustrations/us-christmas-storm-travel-disruptions.webp",
+    "image_alt": "US Christmas winter storm threatening airports and holiday travel.",
+    "site": "@JournoPulse"
+  },
+  "viewport": "width=device-width, initial-scale=1"
 }
 }

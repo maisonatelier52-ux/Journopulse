@@ -11374,7 +11374,36 @@
       "image": "https://www.journopulse.com/img/illustrations/clint-eastwood-tribute.webp"
     },
     "viewport": "width=device-width, initial-scale=1"
+  },
+  
+  "/world/sydney-welcomes-2027-new-year-fireworks-rain": {
+    "title": "Sydney Welcomes 2027 With Spectacular New Year Fireworks",
+    "description": "Sydney welcomed 2027 with a spectacular 12-minute Harbour fireworks display as crowds braved wet weather to watch more than nine tonnes of fireworks light up the city.",
+    "canonical": "https://www.journopulse.com/world/sydney-welcomes-2027-new-year-fireworks-rain",
+    "robots": "index, follow",
+    "googlebot-news": "index, follow",
+    "og": {
+      "type": "article",
+      "site_name": "JournoPulse",
+      "title": "Sydney Welcomes 2027 With Incredible Harbour Fireworks",
+      "description": "Crowds braved wet weather as Sydney Harbour celebrated the arrival of 2027 with a spectacular midnight fireworks display.",
+      "url": "https://www.journopulse.com/world/sydney-welcomes-2027-new-year-fireworks-rain",
+      "image": "https://www.journopulse.com/img/illustrations/sydney-welcomes-2027-fireworks.webp",
+      "image_secure_url": "https://www.journopulse.com/img/illustrations/sydney-welcomes-2027-fireworks.webp",
+      "image_type": "image/webp",
+      "image_width": 1536,
+      "image_height": 1024,
+      "image_alt": "Sydney Harbour Bridge and Opera House illuminated by colourful New Year fireworks as crowds watch in rainy weather"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Sydney Welcomes 2027 With Spectacular Fireworks",
+      "description": "Sydney rings in 2027 with an incredible Harbour fireworks spectacular despite wet weather.",
+      "image": "https://www.journopulse.com/img/illustrations/sydney-welcomes-2027-fireworks.webp"
+    },
+    "viewport": "width=device-width, initial-scale=1"
   }
 }
+
 
 

@@ -11402,8 +11402,39 @@
       "image": "https://www.journopulse.com/img/illustrations/sydney-welcomes-2027-fireworks.webp"
     },
     "viewport": "width=device-width, initial-scale=1"
+  },
+  
+  
+  "/world/seyi-vibez-surrenders-police-lagos-concert-deaths": {
+    "title": "Seyi Vibez Surrenders to Police After Deadly Lagos Concert Unrest",
+    "description": "Nigerian singer Seyi Vibez has surrendered to Lagos police after concert unrest left three people dead and five injured. Investigations into the incident continue.",
+    "canonical": "https://www.journopulse.com/world/seyi-vibez-surrenders-police-lagos-concert-deaths",
+    "robots": "index, follow",
+    "googlebot-news": "index, follow",
+    "og": {
+      "type": "article",
+      "site_name": "JournoPulse",
+      "title": "Seyi Vibez Surrenders to Police After Lagos Concert Tragedy",
+      "description": "Three people died and five were injured following deadly unrest at a Lagos concert. Nigerian Afrobeats singer Seyi Vibez has surrendered to police.",
+      "url": "https://www.journopulse.com/world/seyi-vibez-surrenders-police-lagos-concert-deaths",
+      "image": "https://www.journopulse.com/img/illustrations/seyi-vibez-lagos-concert-unrest.webp",
+      "image_secure_url": "https://www.journopulse.com/img/illustrations/seyi-vibez-lagos-concert-unrest.webp",
+      "image_type": "image/webp",
+      "image_width": 1536,
+      "image_height": 1024,
+      "image_alt": "Editorial illustration of a crowded Lagos concert venue with an empty stage following concert unrest"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Seyi Vibez Surrenders After Deadly Lagos Concert Unrest",
+      "description": "Three people died and five were injured following concert unrest in Lagos. Seyi Vibez has surrendered to police as investigations continue.",
+      "image": "https://www.journopulse.com/img/illustrations/seyi-vibez-lagos-concert-unrest.webp"
+    },
+    "viewport": "width=device-width, initial-scale=1"
   }
 }
+
+
 
 
 

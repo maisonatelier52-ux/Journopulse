@@ -1,10 +1,9 @@
 [
   {
-  "id": 12,
   "slug": "clint-eastwood-hollywood-legend-dies-aged-96",
-  "category": "entertainment",
-  "categoryName": "Entertainment",
-  "route": "/entertainment/clint-eastwood-hollywood-legend-dies-aged-96",
+  "category": "world",
+  "categoryName": "World",
+  "route": "/world/clint-eastwood-hollywood-legend-dies-aged-96",
   "title": "Hollywood Legend Clint Eastwood Dies Aged 96 as Tributes Pour In",
   "tagline": "The Oscar-winning actor and filmmaker leaves behind a remarkable legacy spanning more than six decades in Hollywood.",
   "readTime": "1 min read",
@@ -12,7 +11,7 @@
   "metaDescription": "Hollywood icon Clint Eastwood has died aged 96. The Oscar-winning actor and director was celebrated for Dirty Harry, Unforgiven and Million Dollar Baby.",
   "image": {
     "src": "/img/illustrations/clint-eastwood-tribute.webp",
-    "alt": "AI-generated tribute-style illustration of an elderly filmmaker on a cinematic film set",
+    "alt": "AI-generated editorial tribute illustration depicting Clint Eastwood as an elderly filmmaker on a cinematic Hollywood film set.",
     "caption": "A tribute to Clint Eastwood, the legendary actor and Oscar-winning filmmaker.",
     "width": 1536,
     "height": 1024
@@ -22,14 +21,14 @@
     "datetime": "2026-12-23T15:00:00+00:00"
   },
   "updated": {
-    "text": "Last updated: December 23, 2026",
-    "datetime": "2026-12-23T16:00:00+00:00"
+    "text": "Last updated: December 31, 2026",
+    "datetime": "2026-12-31T08:30:00+00:00"
   },
   "author": {
     "name": "JournoPulse Desk",
     "slug": "journopulse-desk"
   },
-  "bodyHtml": "<p>Hollywood is mourning the loss of legendary actor and filmmaker Clint Eastwood, who has died aged 96. His death was confirmed by family spokesperson Susie Arons, who said he died of natural causes at his ranch in Carmel, California, on December 22, 2026.</p><p>Eastwood became an international star through his performances in Western films, particularly Sergio Leone's Dollars trilogy, before gaining further recognition as the iconic police detective in <em>Dirty Harry</em>.</p><p>He later established himself as one of Hollywood's most respected directors. His films <em>Unforgiven</em> and <em>Million Dollar Baby</em> earned him Academy Awards for directing and producing.</p><p>His career also included acclaimed films such as <em>Mystic River</em>, <em>Gran Torino</em> and <em>American Sniper</em>. Eastwood continued directing into his nineties, with <em>Juror #2</em> among his final films.</p><p>His death marks the end of an extraordinary chapter in cinema, leaving behind a lasting influence as both an actor and filmmaker.</p><p><em>Source: Associated Press, Reuters.</em></p>"
+  "bodyHtml": "<p>Hollywood is mourning the loss of legendary actor and filmmaker Clint Eastwood, who died aged 96 on December 22, 2026. His death was confirmed by family spokesperson Susie Arons, who said he died of natural causes at his ranch in Carmel, California.</p><p>Eastwood became an international star through Sergio Leone's Dollars trilogy before gaining further recognition as the iconic police detective in <em>Dirty Harry</em>.</p><p>He later established himself as one of Hollywood's most respected directors. His films <em>Unforgiven</em> and <em>Million Dollar Baby</em> earned him Academy Awards for directing and producing.</p><p>His career also included acclaimed films such as <em>Mystic River</em>, <em>Gran Torino</em> and <em>American Sniper</em>. His final feature as a director was <em>Juror #2</em>, released in 2024.</p><p>His death marks the end of an extraordinary chapter in cinema, leaving behind a lasting influence as both an actor and filmmaker.</p><p><em>Sources: Associated Press and Reuters.</em></p>"
 },
   {
  

@@ -11431,7 +11431,36 @@
       "image": "https://www.journopulse.com/img/illustrations/seyi-vibez-lagos-concert-unrest.webp"
     },
     "viewport": "width=device-width, initial-scale=1"
+  },
+  
+  "/sports/daniel-farke-signs-new-leeds-united-deal-until-2029": {
+    "title": "Daniel Farke Signs New Leeds United Contract Until 2029",
+    "description": "Daniel Farke has signed a new Leeds United contract until 2029 after guiding the club back to the Premier League and overseeing continued progress at Elland Road.",
+    "canonical": "https://www.journopulse.com/sports/daniel-farke-signs-new-leeds-united-deal-until-2029",
+    "robots": "index, follow",
+    "googlebot-news": "index, follow",
+    "og": {
+      "type": "article",
+      "site_name": "JournoPulse",
+      "title": "Daniel Farke Signs New Leeds United Deal Until 2029",
+      "description": "Leeds United secure Daniel Farke's future with a new contract after the German manager's successful work at Elland Road.",
+      "url": "https://www.journopulse.com/sports/daniel-farke-signs-new-leeds-united-deal-until-2029",
+      "image": "https://www.journopulse.com/img/illustrations/daniel-farke-leeds-contract-2029.webp",
+      "image_secure_url": "https://www.journopulse.com/img/illustrations/daniel-farke-leeds-contract-2029.webp",
+      "image_type": "image/webp",
+      "image_width": 1536,
+      "image_height": 1024,
+      "image_alt": "Editorial illustration of Daniel Farke at Elland Road representing his new Leeds United contract until 2029"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Daniel Farke Signs Leeds United Deal Until 2029",
+      "description": "Leeds United manager Daniel Farke commits his future to the club with a new contract running until 2029.",
+      "image": "https://www.journopulse.com/img/illustrations/daniel-farke-leeds-contract-2029.webp"
+    },
+    "viewport": "width=device-width, initial-scale=1"
   }
+
 }
 
 

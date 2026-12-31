@@ -11345,5 +11345,34 @@
       "image": "https://www.journopulse.com/img/illustrations/philip-young-courtroom.webp"
     },
     "viewport": "width=device-width, initial-scale=1"
+  },
+  
+  "/entertainment/clint-eastwood-hollywood-legend-dies-aged-96": {
+    "title": "Clint Eastwood Dies Aged 96 | Hollywood Legend Remembered",
+    "description": "Hollywood icon Clint Eastwood has died aged 96. Remembering the Oscar-winning actor and director behind Dirty Harry, Unforgiven and Million Dollar Baby.",
+    "canonical": "https://www.journopulse.com/entertainment/clint-eastwood-hollywood-legend-dies-aged-96",
+    "robots": "index, follow",
+    "googlebot-news": "index, follow",
+    "og": {
+      "type": "article",
+      "site_name": "JournoPulse",
+      "title": "Hollywood Legend Clint Eastwood Dies Aged 96",
+      "description": "The legendary actor and Oscar-winning filmmaker leaves behind a remarkable legacy in Hollywood.",
+      "url": "https://www.journopulse.com/entertainment/clint-eastwood-hollywood-legend-dies-aged-96",
+      "image": "https://www.journopulse.com/img/illustrations/clint-eastwood-tribute.webp",
+      "image_secure_url": "https://www.journopulse.com/img/illustrations/clint-eastwood-tribute.webp",
+      "image_type": "image/webp",
+      "image_width": 1536,
+      "image_height": 1024,
+      "image_alt": "AI-generated tribute-style illustration of Clint Eastwood as a filmmaker"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Clint Eastwood Dies Aged 96",
+      "description": "Remembering Hollywood legend Clint Eastwood and his extraordinary film career.",
+      "image": "https://www.journopulse.com/img/illustrations/clint-eastwood-tribute.webp"
+    },
+    "viewport": "width=device-width, initial-scale=1"
   }
 }
+

@@ -11464,7 +11464,7 @@
 
   "/world/russian-attacks-killed-six-ukraine-new-year-ceasefire": {
     "title": "Russian Attacks Kill Six in Ukraine During New Year Ceasefire, Kyiv Says",
-    "description": "Six civilians were killed and 15 injured in Russian attacks during a New Year ceasefire, according to Ukraine's military, as Kyiv and Moscow exchanged accusations of truce violations.",
+    "description": "Ukraine reports six deaths and 15 injuries during a New Year ceasefire as Kyiv and Moscow exchange accusations of truce violations.",
     "canonical": "https://www.journopulse.com/world/russian-attacks-killed-six-ukraine-new-year-ceasefire",
     "robots": "index, follow",
     "googlebot-news": "index, follow",
@@ -11472,20 +11472,20 @@
       "type": "article",
       "site_name": "JournoPulse",
       "title": "Russian Attacks Kill Six in Ukraine During New Year Ceasefire",
-      "description": "Ukraine reports six civilian deaths and 15 injuries as Russia and Ukraine trade accusations over New Year ceasefire violations.",
+      "description": "Kyiv reports six deaths and 15 injuries as Russia and Ukraine exchange accusations over New Year ceasefire violations.",
       "url": "https://www.journopulse.com/world/russian-attacks-killed-six-ukraine-new-year-ceasefire",
-      "image": "https://www.journopulse.com/img/world/ukraine-new-year-ceasefire-damage.webp",
-      "image_secure_url": "https://www.journopulse.com/img/world/ukraine-new-year-ceasefire-damage.webp",
+      "image": "https://www.journopulse.com/img/illustrations/ukraine-new-year-ceasefire-damage.webp",
+      "image_secure_url": "https://www.journopulse.com/img/illustrations/ukraine-new-year-ceasefire-damage.webp",
       "image_type": "image/webp",
-      "image_width": 1536,
-      "image_height": 1024,
-      "image_alt": "Illustrative scene of a damaged Ukrainian apartment building following Russian attacks during the New Year ceasefire"
+      "image_width": 1672,
+      "image_height": 941,
+      "image_alt": "Illustrative image of a damaged Ukrainian apartment building and emergency responders"
     },
     "twitter": {
       "card": "summary_large_image",
       "title": "Six Killed in Ukraine During New Year Ceasefire",
-      "description": "Kyiv reports six deaths and 15 injuries as both sides accuse each other of violating the New Year truce.",
-      "image": "https://www.journopulse.com/img/world/ukraine-new-year-ceasefire-damage.webp"
+      "description": "Ukraine reports six deaths and 15 injuries as both sides trade accusations of ceasefire violations.",
+      "image": "https://www.journopulse.com/img/illustrations/ukraine-new-year-ceasefire-damage.webp"
     },
     "keywords": [
       "Russian attacks Ukraine",
@@ -11494,13 +11494,15 @@
       "six killed in Ukraine",
       "Ukraine ceasefire violations",
       "Kyiv latest news",
-      "15 injured in Ukraine",
       "Russia Ukraine conflict 2027",
-      "Ukraine war latest news"
+      "Ukraine war latest news",
+      "New Year ceasefire 2027"
     ],
     "viewport": "width=device-width, initial-scale=1"
   }
 }
+
+
 
 
 

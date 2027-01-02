@@ -1,48 +1,60 @@
 [
 
 
+
 {
   "slug": "russian-attacks-killed-six-ukraine-new-year-ceasefire",
   "category": "world",
   "route": "/world/russian-attacks-killed-six-ukraine-new-year-ceasefire",
-  "title": "Russian attacks killed six in Ukraine during New Year ceasefire, Kyiv says",
-  "tagline": "Ukraine reports six deaths and 15 injuries as both sides trade accusations of ceasefire violations.",
-  "metaTitle": "Ukraine Says Russian Attacks Killed Six During New Year Ceasefire",
-  "metaDescription": "Ukraine reports six deaths and 15 injuries during a New Year ceasefire as Kyiv and Moscow exchange accusations of thousands of violations.",
+  "title": "Russian Attacks Killed Six in Ukraine During New Year Ceasefire, Kyiv Says",
+  "tagline": "Kyiv reports six deaths and 15 injuries as Russia and Ukraine exchange accusations of ceasefire violations.",
+  "readTime": "2 min read",
+  "metaTitle": "Russian Attacks Kill Six in Ukraine During New Year Ceasefire",
+  "metaDescription": "Ukraine reports six deaths and 15 injuries during a New Year ceasefire as Kyiv and Moscow exchange accusations of truce violations.",
   "canonical": "https://www.journopulse.com/world/russian-attacks-killed-six-ukraine-new-year-ceasefire",
   "keywords": [
+    "Russian attacks Ukraine",
+    "Ukraine New Year ceasefire",
     "Russia Ukraine war",
-    "Ukraine ceasefire",
-    "Russian attacks",
-    "New Year ceasefire 2027",
-    "Kyiv news",
-    "Ukraine war latest",
-    "Volodymyr Zelenskyy"
+    "six killed in Ukraine",
+    "Ukraine ceasefire violations",
+    "Kyiv latest news",
+    "Russia Ukraine conflict 2027"
   ],
   "robots": "index, follow",
   "googlebot-news": "index, follow",
-  "readTime": "2 min read",
-  "image": {
-    "src": "/img/world/ukraine-new-year-ceasefire-damage.webp",
-    "alt": "Illustrative winter scene of a damaged Ukrainian apartment building and emergency responders following an attack",
-    "caption": "An illustrative depiction of destruction and emergency response amid the war in Ukraine.",
-    "width": 1648,
-    "height": 928
+  "published": {
+    "text": "January 2, 2027",
+    "datetime": "2027-01-02T10:00:00+05:30"
   },
-  "author": "JournoPulse News Desk",
-  "published": "2027-01-02T10:00:00+05:30",
-  "bodyHtml": "<p><strong>KYIV, Ukraine</strong> — Russian attacks across Ukraine killed six people and wounded 15 during a New Year ceasefire, according to Ukraine's military, as Kyiv and Moscow exchanged accusations of widespread violations of the temporary truce.</p><p>Ukraine's General Staff said Russian forces had violated the ceasefire more than 5,700 times, with most incidents involving drones and attacks along the front line. Russia's Defence Ministry separately accused Ukrainian forces of breaching the agreement more than 4,000 times.</p><h2>Both sides exchange ceasefire accusations</h2><p>The temporary ceasefire was brokered by the United States as part of efforts to reduce hostilities during the New Year holiday. It was scheduled to run until January 2, with both countries reporting incidents despite the agreement.</p><p>Ukraine maintained that its forces were observing the ceasefire while responding to attacks on their positions. Moscow also claimed its forces were respecting the truce and responding to alleged Ukrainian violations. The competing claims have not been independently verified in full.</p><h2>Energy infrastructure remains a concern</h2><p>The temporary pause followed Russian strikes on Ukrainian heating and water infrastructure shortly before the ceasefire began. Ukrainian President Volodymyr Zelenskyy said those attacks had left approximately 420,000 households without electricity amid freezing winter temperatures.</p><p>Although the truce offered some residents a brief period of relative calm, power disruptions and continued fighting along the front line underscored the fragile security situation.</p><h2>Another holiday ceasefire planned</h2><p>A further temporary ceasefire was planned for January 6 to 8 to coincide with Orthodox Christmas. However, previous holiday truces have also been accompanied by accusations of violations from both sides.</p><p>As Russia's full-scale invasion approaches its fifth anniversary in February, diplomatic efforts have yet to produce a lasting settlement. The latest ceasefire highlights the continuing challenges facing attempts to reduce the fighting.</p><p><em>Source: The Associated Press and BBC News. Figures and allegations are attributed to Ukrainian and Russian officials.</em></p>",
+  "updated": {
+    "text": "January 2, 2027",
+    "datetime": "2027-01-02T19:30:00+05:30"
+  },
+  "image": {
+    "src": "/img/illustrations/ukraine-new-year-ceasefire-damage.webp",
+    "alt": "Illustrative scene of a damaged Ukrainian apartment building and emergency responders following an attack",
+    "caption": "Illustrative depiction of destruction and emergency response amid the war in Ukraine.",
+    "width": 1672,
+    "height": 941
+  },
+  "author": {
+    "name": "JournoPulse Desk",
+    "slug": "journopulse-desk"
+  },
+  "bodyHtml": "<p><strong>KYIV, Ukraine</strong> — Russian attacks across Ukraine killed six people and wounded 15 during a New Year ceasefire, according to Ukraine's military, as Kyiv and Moscow exchanged accusations of widespread violations.</p><h2>Both sides exchange ceasefire accusations</h2><p>Ukraine's General Staff reported thousands of alleged ceasefire violations involving drones and attacks along the front line. Russia's Defence Ministry separately accused Ukrainian forces of breaching the agreement. The competing claims have not been independently verified in full.</p><p>The temporary ceasefire was intended to reduce hostilities during the New Year holiday as diplomatic efforts continued to address the conflict.</p><h2>Energy infrastructure remains a concern</h2><p>Russian strikes on Ukrainian energy infrastructure before the truce had caused electricity disruptions, leaving households facing difficult winter conditions.</p><p>Ukrainian officials continued to raise concerns about the security of energy facilities and the humanitarian consequences of the attacks.</p><h2>Uncertain prospects for peace</h2><p>The latest accusations underline the difficulties in maintaining temporary ceasefires between the two countries. Despite diplomatic efforts, fighting and disagreements over the terms of any pause in hostilities remain major obstacles to a lasting settlement.</p><p><em>Source: Associated Press and BBC News. Claims are attributed to the respective officials.</em></p>",
   "sources": [
     {
-      "name": "The Associated Press",
-      "url": "https://apnews.com/article/fb1f9355495cc735fd996a8810320e53"
+      "name": "Associated Press",
+      "url": "https://apnews.com/"
     },
     {
       "name": "BBC News",
-      "url": "https://www.bbc.com/news/articles/ckq6692g1yg4o"
+      "url": "https://www.bbc.com/news"
     }
   ]
 },
+
 
   {
   "slug": "clint-eastwood-hollywood-legend-dies-aged-96",
